@@ -4,153 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VeriLedger Assurance — Audit &amp; Compliance Suite</title>
-  <meta name="description" content="Independent local-first audit analytics, compliance readiness, and contracting assurance templates by VeriLedger Assurance." />
-.drawer-backdrop {
-  position: fixed;
-  inset: 0;
-  background: rgba(15, 23, 42, 0.48);
-  backdrop-filter: blur(2px);
-  display: none;
-  z-index: 998;
-}
-.drawer-backdrop.open { display: block; }
-
-.side-drawer {
-  position: fixed;
-  top: 0;
-  inset-inline-end: 0;
-  width: min(330px, 88vw);
-  height: 100dvh;
-  background: #FFFFFF;
-  color: #0F172A;
-  box-shadow: -10px 0 32px rgba(15, 23, 42, 0.16);
-  padding: 20px;
-  transform: translateX(100%);
-  transition: transform 0.22s ease;
-  z-index: 999;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  overflow-y: auto;
-}
-html[dir="ltr"] .side-drawer {
-  inset-inline-start: 0;
-  inset-inline-end: auto;
-  transform: translateX(-100%);
-}
-.side-drawer.open { transform: translateX(0); }
-
-.drawer-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-bottom: 1px solid #E2E8F0;
-  padding-bottom: 12px;
-}
-.drawer-meta { font-size: 0.82rem; color: #475569; margin: 0; }
-.drawer-nav { display: flex; flex-direction: column; gap: 8px; }
-.drawer-nav a {
-  padding: 11px 13px;
-  border-radius: 10px;
-  color: #0F172A;
-  text-decoration: none;
-  font-weight: 600;
-  border: 1px solid #E2E8F0;
-  background: #F8FAFC;
-}
-.drawer-nav a:hover { border-color: #0284C7; color: #0284C7; background: #FFFFFF; }
-.drawer-contact {
-  margin-top: auto;
-  border-top: 1px solid #E2E8F0;
-  padding-top: 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-.section-block { padding: 48px 0; border-top: 1px solid #E2E8F0; }
-.section-kicker {
-  color: #0284C7;
-  font-weight: 700;
-  font-size: 0.85rem;
-  letter-spacing: 0.02em;
-  margin-bottom: 6px;
-}
-.section-lead { max-width: 68ch; color: #334155; line-height: 1.75; }
-
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
-  gap: 16px;
-  margin-top: 18px;
-}
-.info-card {
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
-  border-top: 3px solid #0284C7;
-  border-radius: 14px;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-.info-card.accent-gold { border-top-color: #D97706; }
-.info-card h3 { margin: 0; font-size: 1.05rem; color: #0F172A; }
-.info-card p { margin: 0; color: #334155; line-height: 1.65; }
-.card-link {
-  margin-top: auto;
-  padding-top: 8px;
-  color: #0284C7;
-  font-weight: 700;
-  text-decoration: none;
-  font-size: 0.92rem;
-}
-
-.principles-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 12px;
-  margin-top: 18px;
-  padding: 0;
-  list-style: none;
-}
-.principles-list li {
-  background: #FFFFFF;
-  border: 1px solid #E2E8F0;
-  border-inline-start: 3px solid #D97706;
-  border-radius: 10px;
-  padding: 13px 15px;
-  color: #334155;
-  line-height: 1.55;
-}
-.principles-list strong { color: #0F172A; }
-
-.cta-strip {
-  margin-top: 22px;
-  padding: 18px 20px;
-  border-radius: 14px;
-  background: #F8FAFC;
-  border: 1px solid #E2E8F0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-}
-.contact-box { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
-.contact-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 11px 18px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: 700;
-  border: 1px solid #0284C7;
-  font-size: 0.95rem;
-}
-.contact-btn.primary { background: #0284C7; color: #FFFFFF; }
-.contact-btn.secondary { background: #FFFFFF; color: #0F172A; }
-  <style>
+  <meta name="description" content="Independent local-first audit analytics, compliance readiness, and contracting assurance templates by VeriLedger Assurance." /> 
+ <style>
     :root {
       --navy: #0F172A;
       --slate: #334155;
@@ -404,6 +259,155 @@ html[dir="ltr"] .side-drawer {
       justify-content: space-between;
       gap: 16px;
     }
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.48);
+  backdrop-filter: blur(2px);
+  display: none;
+  z-index: 998;
+}
+.drawer-backdrop.open { display: block; }
+
+.side-drawer {
+  position: fixed;
+  top: 0;
+  inset-inline-end: 0;
+  width: min(330px, 88vw);
+  height: 100dvh;
+  background: #FFFFFF;
+  color: #0F172A;
+  box-shadow: -10px 0 32px rgba(15, 23, 42, 0.16);
+  padding: 20px;
+  transform: translateX(110%);
+  transition: transform 0.22s ease;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+}
+html[dir="ltr"] .side-drawer {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+  transform: translateX(-110%);
+}
+.side-drawer.open { transform: translateX(0); }
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #E2E8F0;
+  padding-bottom: 12px;
+}
+.drawer-meta { font-size: 0.82rem; color: #475569; margin: 0; }
+.drawer-nav { display: flex; flex-direction: column; gap: 8px; }
+.drawer-nav a {
+  padding: 11px 13px;
+  border-radius: 10px;
+  color: #0F172A;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid #E2E8F0;
+  background: #F8FAFC;
+}
+.drawer-nav a:hover { border-color: #0284C7; color: #0284C7; background: #FFFFFF; }
+
+.drawer-contact {
+  margin-top: auto;
+  border-top: 1px solid #E2E8F0;
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.section-block { padding: 48px 0; border-top: 1px solid #E2E8F0; }
+.section-kicker {
+  color: #0284C7;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
+}
+.section-lead { max-width: 68ch; color: #334155; line-height: 1.75; }
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+.info-card {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-top: 3px solid #0284C7;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.info-card.accent-gold { border-top-color: #D97706; }
+.info-card h3 { margin: 0; font-size: 1.05rem; color: #0F172A; }
+.info-card p { margin: 0; color: #334155; line-height: 1.65; }
+.card-link {
+  margin-top: auto;
+  padding-top: 8px;
+  color: #0284C7;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.principles-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+  padding: 0;
+  list-style: none;
+}
+.principles-list li {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-inline-start: 3px solid #D97706;
+  border-radius: 10px;
+  padding: 13px 15px;
+  color: #334155;
+  line-height: 1.55;
+}
+.principles-list strong { color: #0F172A; }
+
+.cta-strip {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.contact-box { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  border: 1px solid #0284C7;
+  font-size: 0.95rem;
+}
+.contact-btn.primary { background: #0284C7; color: #FFFFFF; }
+.contact-btn.secondary { background: #FFFFFF; color: #0F172A; }
+</style>
+
   </style>
 </head>
  <section id="about" class="container section-block">
