@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VeriLedger Assurance — Audit & Compliance Templates</title>
-  <meta name="description" content="Independent audit analytics, compliance readiness, and contracting assurance templates by VeriLedger Assurance." />
+  <title>VeriLedger Assurance — Audit &amp; Compliance Suite</title>
+  <meta name="description" content="Independent local-first audit analytics, compliance readiness, and contracting assurance templates by VeriLedger Assurance." />
   <style>
     :root {
       --navy: #0F172A;
@@ -28,7 +28,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--navy);
-      line-height: 1.6;
+      line-height: 1.65;
     }
 
     a {
@@ -37,7 +37,7 @@
     }
 
     .container {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 0 20px;
     }
@@ -54,8 +54,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 70px;
-      gap: 16px;
+      min-height: 72px;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding: 10px 0;
     }
 
     .brand {
@@ -64,12 +66,11 @@
       gap: 10px;
       font-weight: 700;
       font-size: 1.05rem;
-      letter-spacing: 0.2px;
     }
 
     .brand-mark {
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 8px;
       background: linear-gradient(135deg, var(--navy), var(--sky));
       display: grid;
@@ -79,21 +80,44 @@
       border-bottom: 3px solid var(--gold);
     }
 
-    .nav-links {
+    .nav-controls {
       display: flex;
-      gap: 20px;
-      font-size: 0.92rem;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      padding: 7px 11px;
+      font-size: 0.82rem;
+      font-weight: 700;
       color: var(--slate);
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--navy);
+      color: #fff;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 20px;
+      padding: 11px 18px;
       border-radius: 8px;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       border: 1px solid transparent;
       cursor: pointer;
       transition: 0.2s ease;
@@ -115,7 +139,7 @@
     }
 
     .hero {
-      padding: 72px 0 56px;
+      padding: 68px 0 52px;
       background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
       border-bottom: 1px solid var(--border);
     }
@@ -129,21 +153,21 @@
       font-size: 0.82rem;
       font-weight: 700;
       margin-bottom: 18px;
-      border-left: 3px solid var(--gold);
+      border-inline-start: 3px solid var(--gold);
     }
 
     h1 {
-      font-size: clamp(2rem, 4.5vw, 3rem);
-      line-height: 1.15;
+      font-size: clamp(1.9rem, 4.3vw, 2.9rem);
+      line-height: 1.2;
       margin-bottom: 16px;
-      max-width: 780px;
+      max-width: 820px;
     }
 
     .hero p {
       color: var(--slate);
-      font-size: 1.08rem;
-      max-width: 680px;
-      margin-bottom: 28px;
+      font-size: 1.05rem;
+      max-width: 720px;
+      margin-bottom: 26px;
     }
 
     .actions {
@@ -153,16 +177,16 @@
     }
 
     section {
-      padding: 64px 0;
+      padding: 60px 0;
     }
 
     .section-head {
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
 
     .section-head h2 {
-      font-size: 1.75rem;
-      margin-bottom: 8px;
+      font-size: 1.7rem;
+      margin-bottom: 6px;
     }
 
     .section-head p {
@@ -171,7 +195,7 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 20px;
     }
 
@@ -191,22 +215,22 @@
       font-weight: 700;
       color: var(--gold);
       text-transform: uppercase;
-      letter-spacing: 0.6px;
+      letter-spacing: 0.5px;
       margin-bottom: 6px;
     }
 
     .card h3 {
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       margin-bottom: 8px;
     }
 
     .card p {
       color: var(--slate);
-      font-size: 0.94rem;
+      font-size: 0.93rem;
     }
 
     .price {
-      font-size: 1.4rem;
+      font-size: 1.38rem;
       font-weight: 800;
       color: var(--navy);
       margin-bottom: 12px;
@@ -215,7 +239,7 @@
     .notice {
       background: #FFFBEB;
       border: 1px solid #FDE68A;
-      border-left: 4px solid var(--gold);
+      border-inline-start: 4px solid var(--gold);
       border-radius: 10px;
       padding: 18px 20px;
       color: var(--slate);
@@ -224,7 +248,7 @@
 
     footer {
       border-top: 1px solid var(--border);
-      padding: 32px 0;
+      padding: 30px 0;
       color: var(--muted);
       font-size: 0.88rem;
     }
@@ -235,12 +259,6 @@
       justify-content: space-between;
       gap: 16px;
     }
-
-    @media (max-width: 680px) {
-      .nav-links {
-        display: none;
-      }
-    }
   </style>
 </head>
 <body>
@@ -250,27 +268,28 @@
         <span class="brand-mark">VL</span>
         <span>VeriLedger Assurance</span>
       </a>
-      <nav class="nav-links">
-        <a href="#templates">Templates</a>
-        <a href="#governance">Governance</a>
-        <a href="#checkout">Checkout</a>
-      </nav>
-      <a href="#templates" class="btn btn-primary">Browse Templates</a>
+      <div class="nav-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="ar">AR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        </div>
+        <a href="#templates" class="btn btn-primary" data-i18n="navCta">استعراض القوالب</a>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="hero">
       <div class="container">
-        <div class="badge">Local-First Audit &amp; Compliance Suite</div>
-        <h1>Deterministic audit workbooks and assurance frameworks for modern teams.</h1>
-        <p>
-          VeriLedger Assurance delivers structured Excel/CSV audit kits, invoice-splitting checks,
-          compliance readiness matrices, and contracting review checklists built for GCC, MENA, and global practitioners.
+        <div class="badge" data-i18n="badge">منظومة تدقيق وامتثال محلية أولاً</div>
+        <h1 data-i18n="heroTitle">أطر عمل وقوالب تدقيق حتمية للفرق المالية والرقابية.</h1>
+        <p data-i18n="heroDesc">
+          تقدّم VeriLedger Assurance حزم Excel/CSV لفحص تقسيم الفواتير، ومصفوفات الجاهزية للامتثال، وحقائب تدقيق العقود والمستخلصات وفق منطق قاعدة–معيار–نتيجة.
         </p>
         <div class="actions">
-          <a href="#templates" class="btn btn-primary">Get Assurance Kits</a>
-          <a href="#governance" class="btn btn-outline">How It Works</a>
+          <a href="#templates" class="btn btn-primary" data-i18n="primaryBtn">الحصول على الحزم</a>
+          <a href="#governance" class="btn btn-outline" data-i18n="secondaryBtn">الحوكمة والضوابط</a>
         </div>
       </div>
     </section>
@@ -278,44 +297,44 @@
     <section id="templates">
       <div class="container">
         <div class="section-head">
-          <h2>Core Digital Templates</h2>
-          <p>Replace <code>YOUR-GUMROAD-PRODUCT-URL</code> below with each published Gumroad product link.</p>
+          <h2 data-i18n="templatesTitle">القوالب الرقمية الأساسية</h2>
+          <p data-i18n="templatesSub">استبدل روابط Gumroad في الكود بروابط المنتجات الفعلية عند النشر، مع إبقاء النسخ الكاملة داخل المتجر.</p>
         </div>
 
         <div class="grid">
           <article class="card">
             <div>
-              <div class="card-tag">Forensic &amp; AP</div>
-              <h3>48-Hour Invoice-Splitting Detector</h3>
-              <p>Structured workbook and CSV schema to flag threshold-avoidance splits, duplicate vendors, and approval gaps.</p>
+              <div class="card-tag" data-i18n="t1Tag">المراجعة الجنائية والذمم</div>
+              <h3 data-i18n="t1Title">كاشف تقسيم الفواتير خلال 48 ساعة</h3>
+              <p data-i18n="t1Desc">مخطط CSV ومصنف تحليلي لرصد تجزئة الفواتير دون الحدود، وتكرار الموردين، وفجوات الاعتماد.</p>
             </div>
             <div>
               <div class="price">$49</div>
-              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-1" target="_blank" rel="noopener noreferrer">Buy on Gumroad</a>
+              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-1" target="_blank" rel="noopener noreferrer" data-i18n="buyBtn">الشراء عبر Gumroad</a>
             </div>
           </article>
 
           <article class="card">
             <div>
-              <div class="card-tag">Tax &amp; Controls</div>
-              <h3>Compliance Readiness Matrix</h3>
-              <p>Control mapping checklist covering VAT/ZATCA readiness, documentation evidence, and sign-off accountability.</p>
+              <div class="card-tag" data-i18n="t2Tag">الضرائب والضوابط</div>
+              <h3 data-i18n="t2Title">مصفوفة الجاهزية للامتثال</h3>
+              <p data-i18n="t2Desc">قائمة تحقق لضوابط ZATCA وضريبة القيمة المضافة وفحص بنود المادة 18 مع توثيق الأدلة ومسؤوليات الاعتماد.</p>
             </div>
             <div>
               <div class="price">$59</div>
-              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-2" target="_blank" rel="noopener noreferrer">Buy on Gumroad</a>
+              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-2" target="_blank" rel="noopener noreferrer" data-i18n="buyBtn">الشراء عبر Gumroad</a>
             </div>
           </article>
 
           <article class="card">
             <div>
-              <div class="card-tag">Capital Projects</div>
-              <h3>Contracting &amp; Variation Audit Kit</h3>
-              <p>Audit trail sheets for BOQ variances, interim payment certificates, retention tracking, and change orders.</p>
+              <div class="card-tag" data-i18n="t3Tag">المشاريع الرأسمالية</div>
+              <h3 data-i18n="t3Title">حقيبة تدقيق العقود والتعديلات</h3>
+              <p data-i18n="t3Desc">نماذج تتبع لانحرافات الكميات، والمستخلصات الجارية، والاستقطاعات، وأوامر التغيير وفق مسار تدقيق واضح.</p>
             </div>
             <div>
               <div class="price">$79</div>
-              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-3" target="_blank" rel="noopener noreferrer">Buy on Gumroad</a>
+              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-3" target="_blank" rel="noopener noreferrer" data-i18n="buyBtn">الشراء عبر Gumroad</a>
             </div>
           </article>
         </div>
@@ -324,19 +343,23 @@
 
     <section id="governance" style="padding-top: 0;">
       <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="govTitle">الحوكمة والامتثال</h2>
+          <p data-i18n="govSub">ضوابط مصممة لحماية خصوصية السجلات وتوضيح مرجعية كل استثناء رقابي.</p>
+        </div>
         <div class="grid">
           <div class="card">
             <div>
-              <div class="card-tag">Privacy</div>
-              <h3>Zero Cloud Data Exposure</h3>
-              <p>Templates run locally inside your spreadsheet or BI stack without uploading sensitive ledgers to third-party servers.</p>
+              <div class="card-tag">ZATCA &amp; Article 18</div>
+              <h3 data-i18n="g1Title">تغطية تنظيمية وضريبية</h3>
+              <p data-i18n="g1Desc">مواءمة فحوصات المستندات مع متطلبات جاهزية ZATCA وضوابط الفحص المرتبطة بالمادة 18.</p>
             </div>
           </div>
           <div class="card">
             <div>
-              <div class="card-tag">Traceability</div>
-              <h3>Rule-Standard-Result Logic</h3>
-              <p>Every exception links back to an explicit control objective, source reference, and reviewer disposition.</p>
+              <div class="card-tag">Append-Only &amp; Local-First</div>
+              <h3 data-i18n="g2Title">سجل غير قابل للتعديل وخصوصية محلية</h3>
+              <p data-i18n="g2Desc">حوكمة إلحاقية (append-only) لحفظ القرارات دون رفع دفاتر العملاء إلى خوادم خارجية.</p>
             </div>
           </div>
         </div>
@@ -346,8 +369,8 @@
     <section id="checkout" style="padding-top: 0;">
       <div class="container">
         <div class="notice">
-          <strong>Fulfillment &amp; Settlement Note:</strong> Digital deliveries are fulfilled automatically via Gumroad upon purchase.
-          Payout balances remain held inside Gumroad until a supported payout destination is configured.
+          <strong data-i18n="noticeTitle">ملاحظة التسليم والتسوية:</strong>
+          <span data-i18n="noticeBody">يتم تسليم الملفات الرقمية تلقائياً عبر Gumroad فور إتمام الشراء، وتبقى الأرصدة داخل المنصة مؤقتاً لحين اعتماد قناة سحب مدعومة.</span>
         </div>
       </div>
     </section>
@@ -355,9 +378,124 @@
 
   <footer>
     <div class="container footer-row">
-      <span>© 2026 VeriLedger Assurance. Independent storefront.</span>
-      <span>Prepared by Esam Al-Garadi</span>
+      <span data-i18n="footerLeft">© 2026 VeriLedger Assurance. متجر مستقل.</span>
+      <span data-i18n="footerRight">إعداد: عصام الجرادي (Esam Al-Garadi)</span>
     </div>
   </footer>
+
+  <script>
+    const translations = {
+      ar: {
+        dir: "rtl", lang: "ar",
+        navCta: "استعراض القوالب",
+        badge: "منظومة تدقيق وامتثال محلية أولاً",
+        heroTitle: "أطر عمل وقوالب تدقيق حتمية للفرق المالية والرقابية.",
+        heroDesc: "تقدّم VeriLedger Assurance حزم Excel/CSV لفحص تقسيم الفواتير، ومصفوفات الجاهزية للامتثال، وحقائب تدقيق العقود والمستخلصات وفق منطق قاعدة–معيار–نتيجة.",
+        primaryBtn: "الحصول على الحزم",
+        secondaryBtn: "الحوكمة والضوابط",
+        templatesTitle: "القوالب الرقمية الأساسية",
+        templatesSub: "استبدل روابط Gumroad في الكود بروابط المنتجات الفعلية عند النشر، مع إبقاء النسخ الكاملة داخل المتجر.",
+        t1Tag: "المراجعة الجنائية والذمم",
+        t1Title: "كاشف تقسيم الفواتير خلال 48 ساعة",
+        t1Desc: "مخطط CSV ومصنف تحليلي لرصد تجزئة الفواتير دون الحدود، وتكرار الموردين، وفجوات الاعتماد.",
+        t2Tag: "الضرائب والضوابط",
+        t2Title: "مصفوفة الجاهزية للامتثال",
+        t2Desc: "قائمة تحقق لضوابط ZATCA وضريبة القيمة المضافة وفحص بنود المادة 18 مع توثيق الأدلة ومسؤوليات الاعتماد.",
+        t3Tag: "المشاريع الرأسمالية",
+        t3Title: "حقيبة تدقيق العقود والتعديلات",
+        t3Desc: "نماذج تتبع لانحرافات الكميات، والمستخلصات الجارية، والاستقطاعات، وأوامر التغيير وفق مسار تدقيق واضح.",
+        buyBtn: "الشراء عبر Gumroad",
+        govTitle: "الحوكمة والامتثال",
+        govSub: "ضوابط مصممة لحماية خصوصية السجلات وتوضيح مرجعية كل استثناء رقابي.",
+        g1Title: "تغطية تنظيمية وضريبية",
+        g1Desc: "مواءمة فحوصات المستندات مع متطلبات جاهزية ZATCA وضوابط الفحص المرتبطة بالمادة 18.",
+        g2Title: "سجل غير قابل للتعديل وخصوصية محلية",
+        g2Desc: "حوكمة إلحاقية (append-only) لحفظ القرارات دون رفع دفاتر العملاء إلى خوادم خارجية.",
+        noticeTitle: "ملاحظة التسليم والتسوية:",
+        noticeBody: "يتم تسليم الملفات الرقمية تلقائياً عبر Gumroad فور إتمام الشراء، وتبقى الأرصدة داخل المنصة مؤقتاً لحين اعتماد قناة سحب مدعومة.",
+        footerLeft: "© 2026 VeriLedger Assurance. متجر مستقل.",
+        footerRight: "إعداد: عصام الجرادي (Esam Al-Garadi)"
+      },
+      en: {
+        dir: "ltr", lang: "en",
+        navCta: "Browse Templates",
+        badge: "Local-First Audit & Compliance Suite",
+        heroTitle: "Deterministic audit workbooks and assurance frameworks for modern teams.",
+        heroDesc: "VeriLedger Assurance delivers Excel/CSV kits for invoice-splitting checks, compliance readiness matrices, and contracting audits built on rule-standard-result logic.",
+        primaryBtn: "Get Assurance Kits",
+        secondaryBtn: "Governance & Controls",
+        templatesTitle: "Core Digital Templates",
+        templatesSub: "Replace Gumroad placeholder URLs with live product links once published; full workbooks remain delivered via Gumroad.",
+        t1Tag: "Forensic & AP",
+        t1Title: "48-Hour Invoice-Splitting Detector",
+        t1Desc: "CSV schema and workbook to flag threshold-avoidance splits, duplicate vendors, and approval gaps.",
+        t2Tag: "Tax & Controls",
+        t2Title: "Compliance Readiness Matrix",
+        t2Desc: "Control checklist covering ZATCA VAT readiness, Article 18 screening notes, evidence links, and sign-offs.",
+        t3Tag: "Capital Projects",
+        t3Title: "Contracting & Variation Audit Kit",
+        t3Desc: "Audit sheets for BOQ variances, interim payment certificates, retention tracking, and change orders.",
+        buyBtn: "Buy on Gumroad",
+        govTitle: "Governance & Compliance",
+        govSub: "Controls built to protect ledger privacy and keep every exception traceable.",
+        g1Title: "Regulatory & Tax Coverage",
+        g1Desc: "Aligns document checks with ZATCA readiness expectations and Article 18 review controls.",
+        g2Title: "Append-Only Log & Local-First Privacy",
+        g2Desc: "Append-only governance specifications with zero client ledger uploads to external servers.",
+        noticeTitle: "Fulfillment & Settlement Note:",
+        noticeBody: "Digital deliveries are fulfilled automatically via Gumroad upon purchase; balances remain inside Gumroad until a supported payout channel is configured.",
+        footerLeft: "© 2026 VeriLedger Assurance. Independent storefront.",
+        footerRight: "Prepared by Esam Al-Garadi"
+      },
+      fr: {
+        dir: "ltr", lang: "fr",
+        navCta: "Voir les modèles",
+        badge: "Suite d'audit et de conformité locale",
+        heroTitle: "Classeurs d'audit déterministes et cadres d'assurance pour équipes exigeantes.",
+        heroDesc: "VeriLedger Assurance propose des kits Excel/CSV pour détecter le fractionnement de factures, évaluer la conformité et auditer les contrats.",
+        primaryBtn: "Obtenir les kits",
+        secondaryBtn: "Gouvernance",
+        templatesTitle: "Modèles numériques principaux",
+        templatesSub: "Remplacez les liens Gumroad fictifs par vos URL finales lors de la publication ; la livraison reste gérée par Gumroad.",
+        t1Tag: "Audit & Fournisseurs",
+        t1Title: "Détecteur de fractionnement (48 h)",
+        t1Desc: "Schéma CSV et classeur pour repérer les factures fractionnées, doublons fournisseurs et écarts d'approbation.",
+        t2Tag: "Fiscalité & Contrôles",
+        t2Title: "Matrice de conformité",
+        t2Desc: "Liste de contrôle couvrant la préparation ZATCA/TVA, l'Article 18, les preuves et les validations.",
+        t3Tag: "Projets d'investissement",
+        t3Title: "Kit d'audit des contrats et avenants",
+        t3Desc: "Feuilles de suivi des écarts de bordereau, situations de travaux, retenues et ordres de service.",
+        buyBtn: "Acheter sur Gumroad",
+        govTitle: "Gouvernance et conformité",
+        govSub: "Contrôles conçus pour préserver la confidentialité des données et la traçabilité.",
+        g1Title: "Couverture réglementaire et fiscale",
+        g1Desc: "Alignement des contrôles documentaires sur les exigences ZATCA et les revues liées à l'Article 18.",
+        g2Title: "Journal append-only et confidentialité locale",
+        g2Desc: "Spécifications append-only sans envoi des grands livres clients vers des serveurs tiers.",
+        noticeTitle: "Note de livraison et règlement :",
+        noticeBody: "La livraison est automatique via Gumroad ; les soldes restent sur la plateforme jusqu'à la configuration d'un mode de retrait pris en charge.",
+        footerLeft: "© 2026 VeriLedger Assurance. Boutique indépendante.",
+        footerRight: "Préparé par Esam Al-Garadi"
+      }
+    };
+
+    function applyLang(lang) {
+      const pack = translations[lang] || translations.ar;
+      document.documentElement.lang = pack.lang;
+      document.documentElement.dir = pack.dir;
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (pack[key]) el.textContent = pack[key];
+      });
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+    }
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
+    });
+  </script>
 </body>
 </html>
