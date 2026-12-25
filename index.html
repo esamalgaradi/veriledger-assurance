@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeriLedger Assurance — Audit & Compliance Templates</title>
+  <meta name="description" content="Independent audit analytics, compliance readiness, and contracting assurance templates by VeriLedger Assurance." />
+  <style>
+    :root {
+      --navy: #0F172A;
+      --slate: #334155;
+      --muted: #64748B;
+      --sky: #0284C7;
+      --sky-dark: #0369A1;
+      --gold: #D97706;
+      --bg: #FFFFFF;
+      --surface: #F8FAFC;
+      --border: #E2E8F0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.2px;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--navy), var(--sky));
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 800;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.92rem;
+      color: var(--slate);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--sky);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--sky-dark);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--navy);
+      border-color: var(--border);
+    }
+
+    .hero {
+      padding: 72px 0 56px;
+      background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #E0F2FE;
+      color: var(--sky-dark);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      border-left: 3px solid var(--gold);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 16px;
+      max-width: 780px;
+    }
+
+    .hero p {
+      color: var(--slate);
+      font-size: 1.08rem;
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    section {
+      padding: 64px 0;
+    }
+
+    .section-head {
+      margin-bottom: 32px;
+    }
+
+    .section-head h2 {
+      font-size: 1.75rem;
+      margin-bottom: 8px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .card-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 6px;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--slate);
+      font-size: 0.94rem;
+    }
+
+    .price {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .notice {
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 18px 20px;
+      color: var(--slate);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-mark">VL</span>
+        <span>VeriLedger Assurance</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#templates">Templates</a>
+        <a href="#governance">Governance</a>
+        <a href="#checkout">Checkout</a>
+      </nav>
+      <a href="#templates" class="btn btn-primary">Browse Templates</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="badge">Local-First Audit &amp; Compliance Suite</div>
+        <h1>Deterministic audit workbooks and assurance frameworks for modern teams.</h1>
+        <p>
+          VeriLedger Assurance delivers structured Excel/CSV audit kits, invoice-splitting checks,
+          compliance readiness matrices, and contracting review checklists built for GCC, MENA, and global practitioners.
+        </p>
+        <div class="actions">
+          <a href="#templates" class="btn btn-primary">Get Assurance Kits</a>
+          <a href="#governance" class="btn btn-outline">How It Works</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="templates">
+      <div class="container">
+        <div class="section-head">
+          <h2>Core Digital Templates</h2>
+          <p>Replace <code>YOUR-GUMROAD-PRODUCT-URL</code> below with each published Gumroad product link.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <div>
+              <div class="card-tag">Forensic &amp; AP</div>
+              <h3>48-Hour Invoice-Splitting Detector</h3>
+              <p>Structured workbook and CSV schema to flag threshold-avoidance splits, duplicate vendors, and approval gaps.</p>
+            </div>
+            <div>
+              <div class="price">$49</div>
+              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-1" target="_blank" rel="noopener noreferrer">Buy on Gumroad</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-tag">Tax &amp; Controls</div>
+              <h3>Compliance Readiness Matrix</h3>
+              <p>Control mapping checklist covering VAT/ZATCA readiness, documentation evidence, and sign-off accountability.</p>
+            </div>
+            <div>
+              <div class="price">$59</div>
+              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-2" target="_blank" rel="noopener noreferrer">Buy on Gumroad</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-tag">Capital Projects</div>
+              <h3>Contracting &amp; Variation Audit Kit</h3>
+              <p>Audit trail sheets for BOQ variances, interim payment certificates, retention tracking, and change orders.</p>
+            </div>
+            <div>
+              <div class="price">$79</div>
+              <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-3" target="_blank" rel="noopener noreferrer">Buy on Gumroad</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="governance" style="padding-top: 0;">
+      <div class="container">
+        <div class="grid">
+          <div class="card">
+            <div>
+              <div class="card-tag">Privacy</div>
+              <h3>Zero Cloud Data Exposure</h3>
+              <p>Templates run locally inside your spreadsheet or BI stack without uploading sensitive ledgers to third-party servers.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div>
+              <div class="card-tag">Traceability</div>
+              <h3>Rule-Standard-Result Logic</h3>
+              <p>Every exception links back to an explicit control objective, source reference, and reviewer disposition.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="checkout" style="padding-top: 0;">
+      <div class="container">
+        <div class="notice">
+          <strong>Fulfillment &amp; Settlement Note:</strong> Digital deliveries are fulfilled automatically via Gumroad upon purchase.
+          Payout balances remain held inside Gumroad until a supported payout destination is configured.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 VeriLedger Assurance. Independent storefront.</span>
+      <span>Prepared by Esam Al-Garadi</span>
+    </div>
+  </footer>
+</body>
+</html>
