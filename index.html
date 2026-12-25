@@ -5,6 +5,151 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VeriLedger Assurance — Audit &amp; Compliance Suite</title>
   <meta name="description" content="Independent local-first audit analytics, compliance readiness, and contracting assurance templates by VeriLedger Assurance." />
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.48);
+  backdrop-filter: blur(2px);
+  display: none;
+  z-index: 998;
+}
+.drawer-backdrop.open { display: block; }
+
+.side-drawer {
+  position: fixed;
+  top: 0;
+  inset-inline-end: 0;
+  width: min(330px, 88vw);
+  height: 100dvh;
+  background: #FFFFFF;
+  color: #0F172A;
+  box-shadow: -10px 0 32px rgba(15, 23, 42, 0.16);
+  padding: 20px;
+  transform: translateX(100%);
+  transition: transform 0.22s ease;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+}
+html[dir="ltr"] .side-drawer {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+  transform: translateX(-100%);
+}
+.side-drawer.open { transform: translateX(0); }
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #E2E8F0;
+  padding-bottom: 12px;
+}
+.drawer-meta { font-size: 0.82rem; color: #475569; margin: 0; }
+.drawer-nav { display: flex; flex-direction: column; gap: 8px; }
+.drawer-nav a {
+  padding: 11px 13px;
+  border-radius: 10px;
+  color: #0F172A;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid #E2E8F0;
+  background: #F8FAFC;
+}
+.drawer-nav a:hover { border-color: #0284C7; color: #0284C7; background: #FFFFFF; }
+.drawer-contact {
+  margin-top: auto;
+  border-top: 1px solid #E2E8F0;
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.section-block { padding: 48px 0; border-top: 1px solid #E2E8F0; }
+.section-kicker {
+  color: #0284C7;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
+}
+.section-lead { max-width: 68ch; color: #334155; line-height: 1.75; }
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+.info-card {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-top: 3px solid #0284C7;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.info-card.accent-gold { border-top-color: #D97706; }
+.info-card h3 { margin: 0; font-size: 1.05rem; color: #0F172A; }
+.info-card p { margin: 0; color: #334155; line-height: 1.65; }
+.card-link {
+  margin-top: auto;
+  padding-top: 8px;
+  color: #0284C7;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.principles-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+  padding: 0;
+  list-style: none;
+}
+.principles-list li {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-inline-start: 3px solid #D97706;
+  border-radius: 10px;
+  padding: 13px 15px;
+  color: #334155;
+  line-height: 1.55;
+}
+.principles-list strong { color: #0F172A; }
+
+.cta-strip {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.contact-box { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  border: 1px solid #0284C7;
+  font-size: 0.95rem;
+}
+.contact-btn.primary { background: #0284C7; color: #FFFFFF; }
+.contact-btn.secondary { background: #FFFFFF; color: #0F172A; }
   <style>
     :root {
       --navy: #0F172A;
@@ -261,9 +406,134 @@
     }
   </style>
 </head>
+ <section id="about" class="container section-block">
+  <div class="section-kicker">هوية رقابية مستقلة</div>
+  <h2>ثقة تبدأ من وضوح الصورة.</h2>
+  <p class="section-lead">
+    في VeriLedger Assurance، ننظر إلى الرقابة بوصفها أداة قرار لا مجرد سجل فجوات. نجمع بين الدقة المهنية
+    والصياغة المباشرة لنقدّم ملاحظات قابلة للنقاش، وتوصيات يمكن تتبّعها عملياً وفق سياق كل منشأة.
+  </p>
+
+  <ul class="principles-list">
+    <li><strong>الموضوعية:</strong> تقييم مستقل للضوابط دون مجاملة أو تهويل.</li>
+    <li><strong>الوضوح:</strong> لغة عملية تربط المعيار بالنتيجة مباشرة.</li>
+    <li><strong>المسؤولية:</strong> قراءة دقيقة للمسارات المالية وحدود الصلاحيات.</li>
+    <li><strong>السرية المهنية:</strong> صون بيانات العملاء ضمن نطاق التفويض المتفق عليه.</li>
+  </ul>
+
+  <div class="cards-grid">
+    <div class="info-card accent-gold">
+      <h3>ما يميزنا عن غيرنا</h3>
+      <p>
+        خبرة ميدانية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي وتدقيق العقود والامتثال (ZATCA / VAT)،
+        مقترنة بأطر حتمية محلية أولاً (Local-First) وحوكمة إلحاقية (Append-Only) لا ترفع دفاتر العملاء إلى خوادم خارجية.
+      </p>
+    </div>
+    <div class="info-card">
+      <h3>القيمة المضافة للعملاء</h3>
+      <p>
+        نختصر زمن التحضير للفحص، ونحدّ من الانكشاف الضريبي والمالي، ونحوّل القوائم والجداول الخام إلى أدلة مراجعة
+        جاهزة للاعتماد — لتكون الخطوة التالية أكثر ثقة.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="container section-block">
+  <div class="section-kicker">نطاق العمل والضوابط</div>
+  <h2>رؤية أوضح للضوابط. قرارات أقوى للمؤسسة.</h2>
+  <p class="section-lead">
+    مسارات استشارية وأدوات تطبيقية مصمّمة لمواءمة الضوابط الداخلية مع أولويات التشغيل والامتثال.
+  </p>
+
+  <div class="cards-grid">
+    <div class="info-card">
+      <h3>المراجعة الداخلية</h3>
+      <p>فحص مستقل للعمليات والضوابط التشغيلية لتشخيص الثغرات ورفع كفاءة التنفيذ.</p>
+      <a href="#contact" class="card-link">تعرّف على المراجعة الداخلية ←</a>
+    </div>
+    <div class="info-card">
+      <h3>الضبط والرقابة المالية</h3>
+      <p>مراجعة مسارات الاعتماد، وفصل المهام، واتساق التقارير المالية قبل الإغلاق.</p>
+      <a href="#contact" class="card-link">استكشف الضبط المالي ←</a>
+    </div>
+    <div class="info-card">
+      <h3>تقييم المخاطر والضوابط</h3>
+      <p>ترتيب المخاطر حسب الأثر والاحتمال وربطها بالضوابط القائمة لتوجيه المتابعة بدقة.</p>
+      <a href="#contact" class="card-link">تعرّف على تقييم المخاطر ←</a>
+    </div>
+  </div>
+
+  <div class="cta-strip">
+    <p style="margin: 0; color: #0F172A; font-weight: 600;">
+      لكل منشأة سياقها؛ نحدّد معاً النطاق الأنسب قبل البدء.
+    </p>
+    <a href="#contact" class="contact-btn primary">اطلب استشارة</a>
+  </div>
+</section>
+
+<section id="contact" class="container section-block">
+  <div class="section-kicker">قنوات الاتصال</div>
+  <h2>تواصل مباشر</h2>
+  <p class="section-lead">
+    للاستفسار عن حزم القوالب الرقمية أو طلب تقييم نطاق مخصص لمنشأتك:
+  </p>
+  <div class="contact-box">
+    <a href="mailto:YOUR_EMAIL@example.com?subject=VeriLedger%20Assurance%20-%20Consultation" class="contact-btn primary">
+      البريد الإلكتروني
+    </a>
+    <a href="https://wa.me/967XXXXXXXXX?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20VeriLedger%20Assurance%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%82%D9%88%D8%A7%D9%84%D8%A8." target="_blank" rel="noopener" class="contact-btn secondary">
+      واتساب
+    </a>
+  </div>
+</section>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+  <div class="drawer-head">
+    <div>
+      <strong>VeriLedger Assurance</strong>
+      <p class="drawer-meta">حوكمة وضوابط حتمية</p>
+    </div>
+    <button type="button" class="btn" id="closeDrawerBtn" aria-label="إغلاق القائمة">✕</button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="#templates">القوالب الرقمية</a>
+    <a href="#about">هوية رقابية مستقلة</a>
+    <a href="#services">نطاق العمل والضوابط</a>
+    <a href="#contact">قنوات الاتصال</a>
+  </nav>
+  <div class="drawer-contact">
+    <a href="mailto:YOUR_EMAIL@example.com" class="contact-btn primary">البريد الإلكتروني</a>
+    <a href="https://wa.me/967XXXXXXXXX" target="_blank" rel="noopener" class="contact-btn secondary">واتساب</a>
+  </div>
+</aside>
+
+<script>
+  (function () {
+    const drawer = document.getElementById('sideDrawer');
+    const backdrop = document.getElementById('drawerBackdrop');
+    const openBtn = document.getElementById('openDrawerBtn');
+    const closeBtn = document.getElementById('closeDrawerBtn');
+    if (!drawer || !backdrop || !openBtn || !closeBtn) return;
+
+    const toggle = (open) => {
+      drawer.classList.toggle('open', open);
+      backdrop.classList.toggle('open', open);
+      drawer.setAttribute('aria-hidden', String(!open));
+    };
+
+    openBtn.addEventListener('click', () => toggle(true));
+    closeBtn.addEventListener('click', () => toggle(false));
+    backdrop.addEventListener('click', () => toggle(false));
+    drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => toggle(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') toggle(false); });
+  })();
+</script> 
 <body>
   <header>
-    <div class="container nav">
+    <div class="container nav"<button type="button" class="btn" id="openDrawerBtn" aria-label="فتح قائمة التنقل">☰</button>
+>
      <a href="#" class="brand">
   <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <path d="M18 4L30 9.5V18.5C30 25.6 24.9 30.8 18 33C11.1 30.8 6 25.6 6 18.5V9.5L18 4Z" fill="#0284C7" stroke="#D97706" stroke-width="2.4"/>
@@ -282,7 +552,6 @@
       </div>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="container">
@@ -297,14 +566,12 @@
         </div>
       </div>
     </section>
-
     <section id="templates">
       <div class="container">
         <div class="section-head">
           <h2 data-i18n="templatesTitle">القوالب الرقمية الأساسية</h2>
           <p data-i18n="templatesSub">استبدل روابط Gumroad في الكود بروابط المنتجات الفعلية عند النشر، مع إبقاء النسخ الكاملة داخل المتجر.</p>
         </div>
-
         <div class="grid">
           <article class="card">
             <div>
@@ -317,7 +584,6 @@
               <a class="btn btn-primary" href="https://gumroad.com/l/YOUR-GUMROAD-PRODUCT-1" target="_blank" rel="noopener noreferrer" data-i18n="buyBtn">الشراء عبر Gumroad</a>
             </div>
           </article>
-
           <article class="card">
             <div>
               <div class="card-tag" data-i18n="t2Tag">الضرائب والضوابط</div>
@@ -344,7 +610,6 @@
         </div>
       </div>
     </section>
-
     <section id="governance" style="padding-top: 0;">
       <div class="container">
         <div class="section-head">
@@ -369,7 +634,6 @@
         </div>
       </div>
     </section>
-
     <section id="checkout" style="padding-top: 0;">
       <div class="container">
         <div class="notice">
@@ -379,14 +643,23 @@
       </div>
     </section>
   </main>
-
-  <footer>
+  <footer<div class="footer-row">
+  <div style="display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+    <svg width="22" height="22" viewBox="0 0 36 36" aria-hidden="true">
+      <path d="M18 4L30 9.5V18.5C30 25.6 24.9 30.8 18 33C11.1 30.8 6 25.6 6 18.5V9.5L18 4Z" fill="#0F172A" />
+      <path d="M11.5 22L16.5 17L20 20.5L26 13" stroke="#38BDF8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M22.5 13H26V16.5" stroke="#D97706" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    <span>© 2026 منصة VeriLedger Assurance — أطر وقوالب رقابية حتمية.</span>
+  </div>
+  <span>إعداد: عصام الجرادي (Esam Al-Garadi)</span>
+</div>
+>
     <div class="container footer-row">
       <span data-i18n="footerLeft">© 2026 VeriLedger Assurance. متجر مستقل.</span>
       <span data-i18n="footerRight">إعداد: عصام الجرادي (Esam Al-Garadi)</span>
     </div>
   </footer>
-
   <script>
     const translations = {
       ar: {
@@ -496,7 +769,6 @@
         btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
       });
     }
-
     document.querySelectorAll(".lang-btn").forEach((btn) => {
       btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
     });
