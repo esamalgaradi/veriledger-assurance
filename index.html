@@ -18,15 +18,20 @@
       --border: #E2E8F0;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Kufi Arabic", sans-serif;
       background: var(--bg);
       color: var(--navy);
       line-height: 1.65;
-      overflow-x: hidden;
     }
 
     .container {
@@ -34,12 +39,11 @@
       margin-inline: auto;
     }
 
-    /* Header */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 900;
-      background: rgba(255, 255, 255, 0.96);
+      background: rgba(255, 255, 255, 0.97);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border);
     }
@@ -48,18 +52,23 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      min-height: 68px;
+      gap: 10px;
+      min-height: 66px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       text-decoration: none;
       color: var(--navy);
       font-weight: 800;
-      font-size: 1.05rem;
+      font-size: 0.98rem;
+      min-width: 0;
+    }
+    .brand span:last-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
       white-space: nowrap;
     }
 
@@ -72,13 +81,14 @@
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--sky);
+      flex-shrink: 0;
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
-      margin-inline-start: auto;
+      gap: 6px;
+      flex-shrink: 0;
     }
 
     .btn {
@@ -86,28 +96,19 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 9px 15px;
+      padding: 9px 13px;
       border-radius: 9px;
       text-decoration: none;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.86rem;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: 0.2s ease;
+      transition: 0.18s ease;
       white-space: nowrap;
     }
-
-    .btn-primary {
-      background: var(--sky);
-      color: #FFFFFF;
-    }
+    .btn-primary { background: var(--sky); color: #FFFFFF; }
     .btn-primary:hover { background: var(--sky-dark); }
-
-    .btn-outline {
-      background: #FFFFFF;
-      color: var(--navy);
-      border-color: var(--border);
-    }
+    .btn-outline { background: #FFFFFF; color: var(--navy); border-color: var(--border); }
     .btn-outline:hover { border-color: var(--sky); color: var(--sky); }
 
     .lang-switch {
@@ -120,20 +121,17 @@
     .lang-switch button {
       border: 0;
       background: transparent;
-      padding: 7px 9px;
-      font-size: 0.78rem;
+      padding: 6px 8px;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--slate);
       cursor: pointer;
     }
-    .lang-switch button.active {
-      background: var(--navy);
-      color: #FFFFFF;
-    }
+    .lang-switch button.active { background: var(--navy); color: #FFFFFF; }
 
     .drawer-toggle {
-      width: 42px;
-      height: 42px;
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
       border: 1px solid var(--border);
       background: #FFFFFF;
@@ -142,58 +140,36 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      transition: 0.2s ease;
       flex-shrink: 0;
     }
-    .drawer-toggle:hover {
-      border-color: var(--sky);
-      color: var(--sky);
-      background: var(--surface);
-    }
+    .drawer-toggle:hover { border-color: var(--sky); color: var(--sky); background: var(--surface); }
 
-    /* Drawer Overlay & Slide Panel (never covers page unless open) */
+    .drawer-backdrop[hidden],
+    .side-drawer[hidden] { display: none !important; }
+
     .drawer-backdrop {
       position: fixed;
       inset: 0;
       background: rgba(15, 23, 42, 0.45);
       backdrop-filter: blur(2px);
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transition: opacity 0.22s ease, visibility 0.22s ease;
       z-index: 1100;
-    }
-    .drawer-backdrop.open {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
     }
 
     .side-drawer {
       position: fixed;
       top: 0;
       inset-inline-end: 0;
-      width: min(340px, 88vw);
+      width: min(330px, 88vw);
       height: 100dvh;
       background: #FFFFFF;
       color: var(--navy);
       box-shadow: -12px 0 36px rgba(15, 23, 42, 0.18);
       padding: 20px;
-      transform: translateX(105%);
-      visibility: hidden;
-      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.24s ease;
       z-index: 1101;
       display: flex;
       flex-direction: column;
       gap: 16px;
       overflow-y: auto;
-    }
-    html[dir="ltr"] .side-drawer {
-      transform: translateX(-105%);
-    }
-    .side-drawer.open {
-      transform: translateX(0);
-      visibility: visible;
     }
 
     .drawer-head {
@@ -217,14 +193,8 @@
       place-items: center;
       cursor: pointer;
     }
-    .drawer-close:hover { border-color: var(--sky); color: var(--sky); }
 
-    .drawer-nav {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
+    .drawer-nav { display: flex; flex-direction: column; gap: 8px; }
     .drawer-link {
       display: flex;
       align-items: center;
@@ -236,38 +206,22 @@
       color: var(--navy);
       text-decoration: none;
       font-weight: 700;
-      font-size: 0.94rem;
-      transition: 0.18s ease;
+      font-size: 0.93rem;
     }
-    .drawer-link:hover {
-      border-color: var(--sky);
-      background: #FFFFFF;
-      color: var(--sky);
-      transform: translateX(-2px);
-    }
-    .drawer-link svg {
-      width: 19px;
-      height: 19px;
-      color: var(--sky);
-      flex-shrink: 0;
-    }
+    .drawer-link:hover { border-color: var(--sky); background: #FFFFFF; color: var(--sky); }
+    .drawer-link svg { width: 19px; height: 19px; color: var(--sky); flex-shrink: 0; }
 
     .drawer-footer {
       margin-top: auto;
       border-top: 1px solid var(--border);
       padding-top: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
     }
 
-    /* Hero & Sections */
     .hero {
-      padding: 60px 0 48px;
+      padding: 54px 0 44px;
       background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
       border-bottom: 1px solid var(--border);
     }
-
     .badge {
       display: inline-block;
       padding: 6px 12px;
@@ -277,87 +231,43 @@
       border-inline-start: 3px solid var(--gold);
       font-size: 0.82rem;
       font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    h1 {
-      font-size: clamp(1.85rem, 4vw, 2.75rem);
-      line-height: 1.22;
       margin-bottom: 14px;
-      max-width: 24ch;
     }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.65rem); line-height: 1.22; margin-bottom: 14px; max-width: 24ch; }
+    .hero p { color: var(--slate); max-width: 65ch; font-size: 1rem; margin-bottom: 22px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
-    .hero p {
-      color: var(--slate);
-      max-width: 65ch;
-      font-size: 1.03rem;
-      margin-bottom: 24px;
-    }
-
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-
-    .section-block {
-      padding: 54px 0;
-      border-top: 1px solid var(--border);
-      scroll-margin-top: 76px;
-    }
-
-    .section-kicker {
-      color: var(--sky);
-      font-weight: 800;
-      font-size: 0.84rem;
-      margin-bottom: 6px;
-    }
-
-    .section-block h2 {
-      font-size: clamp(1.4rem, 2.6vw, 1.95rem);
-      margin-bottom: 10px;
-    }
-
-    .section-lead {
-      max-width: 68ch;
-      color: var(--slate);
-      margin-bottom: 20px;
-    }
+    .section-block { padding: 48px 0; border-top: 1px solid var(--border); scroll-margin-top: 74px; }
+    .section-kicker { color: var(--sky); font-weight: 800; font-size: 0.83rem; margin-bottom: 6px; }
+    .section-block h2 { font-size: clamp(1.35rem, 2.6vw, 1.9rem); margin-bottom: 10px; }
+    .section-lead { max-width: 68ch; color: var(--slate); margin-bottom: 18px; }
 
     .cards-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 16px;
-      margin-top: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 14px;
     }
-
     .info-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-top: 3px solid var(--sky);
       border-radius: 14px;
-      padding: 20px;
+      padding: 18px;
       display: flex;
       flex-direction: column;
       gap: 8px;
     }
     .info-card.accent-gold { border-top-color: var(--gold); }
-    .info-card h3 { font-size: 1.06rem; }
-    .info-card p { color: var(--slate); font-size: 0.94rem; }
-
-    .card-link {
-      margin-top: auto;
-      padding-top: 8px;
-      color: var(--sky);
-      font-weight: 700;
-      text-decoration: none;
-      font-size: 0.92rem;
-    }
+    .info-card h3 { font-size: 1.04rem; }
+    .info-card p { color: var(--slate); font-size: 0.93rem; }
+    .card-link { margin-top: auto; padding-top: 6px; color: var(--sky); font-weight: 700; text-decoration: none; font-size: 0.9rem; }
 
     .principles-list {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 12px;
       list-style: none;
-      margin-top: 16px;
     }
-
     .principles-list li {
       background: #FFFFFF;
       border: 1px solid var(--border);
@@ -369,34 +279,27 @@
     }
 
     .notice {
-      margin-top: 20px;
+      margin-top: 18px;
       background: #FFFBEB;
       border: 1px solid #FDE68A;
       border-inline-start: 4px solid var(--gold);
       border-radius: 12px;
-      padding: 16px 18px;
+      padding: 15px 17px;
       color: var(--slate);
       font-size: 0.92rem;
     }
 
     footer {
       border-top: 1px solid var(--border);
-      padding: 28px 0;
+      padding: 26px 0;
       color: var(--muted);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       background: var(--surface);
     }
+    .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 
-    .footer-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    @media (max-width: 640px) {
-      .btn-outline.hide-mobile { display: none; }
+    @media (max-width: 520px) {
+      .header-actions .btn-primary { padding: 8px 10px; font-size: 0.8rem; }
     }
   </style>
 </head>
@@ -415,7 +318,7 @@
       </a>
 
       <div class="header-actions">
-        <a class="btn btn-primary" href="#templates">استعراض القوالب</a>
+        <a class="btn btn-primary" href="#templates">القوالب</a>
         <div class="lang-switch" aria-label="Language switcher">
           <button type="button" class="active" data-lang="ar">AR</button>
           <button type="button" data-lang="en">EN</button>
@@ -432,7 +335,6 @@
     </div>
   </header>
 
-  <!-- Backdrop & Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
 
   <aside class="side-drawer" id="sideDrawer" aria-label="قائمة أقسام المنصة" hidden>
@@ -452,61 +354,44 @@
     <nav class="drawer-nav">
       <a class="drawer-link" href="#top">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M3 10.5L12 3l9 7.5"/>
-          <path d="M5 9.5V20h14V9.5"/>
-          <path d="M10 20v-6h4v6"/>
+          <path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/>
         </svg>
         <span>الرئيسية</span>
       </a>
-
       <a class="drawer-link" href="#templates">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="3" width="18" height="18" rx="2"/>
-          <path d="M3 9h18"/>
-          <path d="M9 21V9"/>
+          <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/>
         </svg>
         <span>القوالب الرقمية</span>
       </a>
-
       <a class="drawer-link" href="#about">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="9"/>
-          <path d="M12 16v-4"/>
-          <path d="M12 8h.01"/>
+          <circle cx="12" cy="12" r="9"/><path d="M12 16v-4"/><path d="M12 8h.01"/>
         </svg>
         <span>من نحن والحوكمة</span>
       </a>
-
       <a class="drawer-link" href="#services">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2l7 4v6c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-4z"/>
-          <path d="M9.5 12.5l1.8 1.8 3.5-3.6"/>
+          <path d="M12 2l7 4v6c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-4z"/><path d="M9.5 12.5l1.8 1.8 3.5-3.6"/>
         </svg>
         <span>الخدمات والضوابط</span>
       </a>
-
       <a class="drawer-link" href="#governance">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-          <path d="M14 2v6h6"/>
-          <path d="M8 13h8"/>
-          <path d="M8 17h5"/>
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/>
         </svg>
         <span>السجل والخصوصية</span>
       </a>
-
       <a class="drawer-link" href="#contact">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 4h16v16H4z" opacity="0"/>
-          <path d="M4 6l8 6 8-6"/>
-          <rect x="3" y="4" width="18" height="16" rx="2"/>
+          <path d="M4 6l8 6 8-6"/><rect x="3" y="4" width="18" height="16" rx="2"/>
         </svg>
         <span>التواصل والاستشارة</span>
       </a>
     </nav>
 
     <div class="drawer-footer">
-      <a class="btn btn-primary" href="#contact">اطلب استشارة</a>
+      <a class="btn btn-primary" style="width:100%" href="#contact">اطلب استشارة</a>
     </div>
   </aside>
 
@@ -515,9 +400,7 @@
       <div class="container">
         <div class="badge">منظومة تدقيق وامتثال محلية أولاً (Local-First)</div>
         <h1>أطر عمل وقوالب تدقيق حتمية للفرق المالية والرقابية.</h1>
-        <p>
-          تقدّم منصة VeriLedger Assurance حزم Excel/CSV لفحص تقسيم الفواتير، ومصفوفات الجاهزية للامتثال، وحقائب تدقيق العقود والمستخلصات وفق منطق قاعدة–معيار–نتيجة.
-        </p>
+        <p>تقدّم منصة VeriLedger Assurance حزم Excel/CSV لفحص تقسيم الفواتير، ومصفوفات الجاهزية للامتثال، وحقائب تدقيق العقود والمستخلصات وفق منطق قاعدة–معيار–نتيجة.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#templates">الحصول على الحزم</a>
           <a class="btn btn-outline" href="#about">الحوكمة والضوابط</a>
@@ -530,7 +413,6 @@
         <div class="section-kicker">الحزم والنماذج</div>
         <h2>القوالب الرقمية الأساسية</h2>
         <p class="section-lead">أدوات جاهزة للتشغيل المحلي المباشر دون رفع بيانات المنشأة إلى خوادم خارجية.</p>
-
         <div class="cards-grid">
           <article class="info-card">
             <h3>كاشف تقسيم الفواتير خلال 48 ساعة</h3>
@@ -555,10 +437,7 @@
       <div class="container">
         <div class="section-kicker">هوية رقابية مستقلة</div>
         <h2>ثقة تبدأ من وضوح الصورة.</h2>
-        <p class="section-lead">
-          في VeriLedger Assurance نجمع بين الدقة المهنية والمنهجية العملية لتقديم ملاحظات قابلة للنقاش وتوصيات قابلة للتتبع.
-        </p>
-
+        <p class="section-lead">في VeriLedger Assurance نجمع بين الدقة المهنية والمنهجية العملية لتقديم ملاحظات قابلة للنقاش وتوصيات قابلة للتتبع.</p>
         <ul class="principles-list">
           <li><strong>الموضوعية:</strong> تقييم مستقل للضوابط دون مجاملة أو تهويل.</li>
           <li><strong>الوضوح:</strong> لغة عملية تربط المعيار بالنتيجة مباشرة.</li>
@@ -596,9 +475,7 @@
       <div class="container">
         <div class="section-kicker">APPEND-ONLY &amp; LOCAL-FIRST</div>
         <h2>سجل غير قابل للتعديل وخصوصية محلية</h2>
-        <p class="section-lead">
-          حوكمة إلحاقية (append-only) لحفظ القرارات دون رفع دفاتر العملاء إلى خوادم خارجية.
-        </p>
+        <p class="section-lead">حوكمة إلحاقية (append-only) لحفظ القرارات دون رفع دفاتر العملاء إلى خوادم خارجية.</p>
         <div class="notice">
           <strong>ملاحظة التسليم والتسوية:</strong> يتم تسليم الملفات الرقمية تلقائياً عبر Gumroad فور إتمام الشراء، وتبقى الأرصدة داخل المنصة مؤقتاً لحين اعتماد قناة سحب مدعومة.
         </div>
@@ -634,38 +511,19 @@
       function openDrawer() {
         backdrop.hidden = false;
         drawer.hidden = false;
-        requestAnimationFrame(() => {
-          backdrop.classList.add('open');
-          drawer.classList.add('open');
-        });
         openBtn.setAttribute('aria-expanded', 'true');
       }
-
       function closeDrawer() {
-        backdrop.classList.remove('open');
-        drawer.classList.remove('open');
+        backdrop.hidden = true;
+        drawer.hidden = true;
         openBtn.setAttribute('aria-expanded', 'false');
-        setTimeout(() => {
-          if (!drawer.classList.contains('open')) {
-            backdrop.hidden = true;
-            drawer.hidden = true;
-          }
-        }, 240);
       }
 
       openBtn.addEventListener('click', openDrawer);
       closeBtn.addEventListener('click', closeDrawer);
       backdrop.addEventListener('click', closeDrawer);
-
-      drawer.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', closeDrawer);
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && drawer.classList.contains('open')) {
-          closeDrawer();
-        }
-      });
+      drawer.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeDrawer));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDrawer(); });
 
       document.querySelectorAll('.lang-switch button').forEach((btn) => {
         btn.addEventListener('click', () => {
