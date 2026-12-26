@@ -20,23 +20,13 @@
       min-height: 100dvh; display: flex; flex-direction: column;
     }
     .container { width: min(1140px, 92vw); margin-inline: auto; }
-
-    /* Header */
-    .site-header {
-      position: sticky; top: 0; z-index: 900;
-      background: rgba(255,255,255,0.97); backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
+    .site-header { position: sticky; top: 0; z-index: 900; background: rgba(255,255,255,0.97); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
     .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 64px; }
     .brand { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--navy); font-weight: 800; font-size: 0.94rem; min-width: 0; }
     .brand span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .brand-mark { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; background: var(--surface); border: 1px solid var(--border); color: var(--sky); flex-shrink: 0; }
     .header-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-    .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-      padding: 9px 13px; border-radius: 9px; text-decoration: none; font-weight: 700; font-size: 0.85rem;
-      border: 1px solid transparent; cursor: pointer; transition: 0.16s ease; white-space: nowrap;
-    }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 9px 13px; border-radius: 9px; text-decoration: none; font-weight: 700; font-size: 0.85rem; border: 1px solid transparent; cursor: pointer; transition: 0.16s ease; white-space: nowrap; }
     .btn-primary { background: var(--sky); color: #fff; }
     .btn-primary:hover { background: var(--sky-dark); }
     .btn-outline { background: #fff; color: var(--navy); border-color: var(--border); }
@@ -44,28 +34,16 @@
     .lang-switch { display: inline-flex; border: 1px solid var(--border); border-radius: 9px; overflow: hidden; background: var(--surface); }
     .lang-switch button { border: 0; background: transparent; padding: 6px 8px; font-size: 0.74rem; font-weight: 700; color: var(--slate); cursor: pointer; }
     .lang-switch button.active { background: var(--navy); color: #fff; }
-    .drawer-toggle {
-      width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border);
-      background: #fff; color: var(--navy); display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
-    }
-
-    /* Drawer */
+    .drawer-toggle { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--border); background: #fff; color: var(--navy); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
     .drawer-backdrop[hidden], .side-drawer[hidden] { display: none !important; }
     .drawer-backdrop { position: fixed; inset: 0; background: rgba(15,23,42,0.45); z-index: 1100; }
-    .side-drawer {
-      position: fixed; top: 0; inset-inline-end: 0; width: min(350px, 90vw); height: 100dvh;
-      background: #fff; color: var(--navy); box-shadow: -12px 0 36px rgba(15,23,42,0.18);
-      padding: 20px; z-index: 1101; display: flex; flex-direction: column; gap: 12px; overflow-y: auto;
-    }
+    .side-drawer { position: fixed; top: 0; inset-inline-end: 0; width: min(350px, 90vw); height: 100dvh; background: #fff; color: var(--navy); box-shadow: -12px 0 36px rgba(15,23,42,0.18); padding: 20px; z-index: 1101; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
     .drawer-head { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
     .drawer-title { font-weight: 800; font-size: 1rem; }
     .drawer-meta { font-size: 0.8rem; color: var(--muted); }
     .drawer-close { width: 36px; height: 36px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface); display: grid; place-items: center; cursor: pointer; }
     .drawer-nav { display: flex; flex-direction: column; gap: 6px; }
-    .drawer-link {
-      display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; border-radius: 10px;
-      border: 1px solid var(--border); background: var(--surface); color: var(--navy); text-decoration: none; font-weight: 700; font-size: 0.9rem;
-    }
+    .drawer-link { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--navy); text-decoration: none; font-weight: 700; font-size: 0.9rem; }
     .drawer-link:hover, .drawer-link.active { border-color: var(--sky); color: var(--sky-dark); background: #F0F9FF; }
     details.drawer-group { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
     details.drawer-group summary { list-style: none; padding: 10px 12px; cursor: pointer; font-weight: 700; font-size: 0.9rem; display: flex; justify-content: space-between; }
@@ -75,8 +53,6 @@
     .drawer-contact-mini { border-top: 1px solid var(--border); padding-top: 10px; display: flex; flex-direction: column; gap: 5px; font-size: 0.84rem; }
     .drawer-contact-mini a { color: var(--navy); text-decoration: none; font-weight: 600; direction: ltr; text-align: start; }
     .drawer-footer { margin-top: auto; border-top: 1px solid var(--border); padding-top: 12px; }
-
-    /* Single-view routing */
     main { flex: 1; padding: 34px 0 52px; }
     .view-section { display: none; }
     .view-section.is-active { display: block; animation: fadeIn 0.18s ease; }
@@ -84,28 +60,19 @@
     .view-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
     .crumb { font-size: 0.84rem; color: var(--muted); font-weight: 700; }
     .hero-panel { padding: 36px 28px; border-radius: 18px; background: linear-gradient(180deg, #F8FAFC 0%, #FFF 100%); border: 1px solid var(--border); }
-    .badge {
-      display: inline-block; padding: 6px 12px; border-radius: 999px;
-      background: #E0F2FE; color: var(--sky-dark); border-inline-start: 3px solid var(--gold);
-      font-size: 0.82rem; font-weight: 700; margin-bottom: 14px;
-    }
+    .badge { display: inline-block; padding: 6px 12px; border-radius: 999px; background: #E0F2FE; color: var(--sky-dark); border-inline-start: 3px solid var(--gold); font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; }
     h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); line-height: 1.22; margin-bottom: 14px; max-width: 26ch; }
     h2 { font-size: clamp(1.35rem, 2.6vw, 1.85rem); margin-bottom: 10px; }
     .lead { color: var(--slate); max-width: 72ch; font-size: 0.98rem; margin-bottom: 20px; }
     .section-kicker { color: var(--sky); font-weight: 800; font-size: 0.82rem; margin-bottom: 6px; }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 14px; }
-    .info-card {
-      background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--sky);
-      border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 9px;
-    }
+    .info-card { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--sky); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 9px; }
     .info-card.accent-gold { border-top-color: var(--gold); }
     .card-meta { font-size: 0.77rem; font-weight: 700; color: var(--sky-dark); }
     .price-tag { font-size: 1.12rem; font-weight: 800; color: var(--navy); }
     .status-pill { align-self: flex-start; font-size: 0.75rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: #ECFDF5; color: #065F46; border: 1px solid #A7F3D0; }
     .card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
-    .form-field { width: 100%; padding: 10px 12px; border: 1px solid var(--border); border-radius: 9px; background: #fff; font: inherit; font-size: 0.9rem; }
-    textarea.form-field { min-height: 92px; resize: vertical; }
     .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; margin-top: 12px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.9rem; background: #fff; }
     th, td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: start; }
@@ -118,22 +85,9 @@
     .contact-item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 4px; }
     .contact-label { font-size: 0.8rem; font-weight: 700; color: var(--sky-dark); }
     .contact-value { color: var(--navy); font-weight: 700; text-decoration: none; font-size: 0.98rem; direction: ltr; text-align: start; }
-    .notice {
-      margin-top: 16px; background: #FFFBEB; border: 1px solid #FDE68A; border-inline-start: 4px solid var(--gold);
-      border-radius: 12px; padding: 15px 17px; color: var(--slate); font-size: 0.92rem;
-    }
+    .notice { margin-top: 16px; background: #FFFBEB; border: 1px solid #FDE68A; border-inline-start: 4px solid var(--gold); border-radius: 12px; padding: 15px 17px; color: var(--slate); font-size: 0.92rem; }
     footer { border-top: 1px solid var(--border); padding: 24px 0; color: var(--muted); font-size: 0.88rem; background: var(--surface); }
     .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
-
-    /* Full Order Form Section */
-    .order-form-wrap { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 26px 22px; }
-    .order-section-title { color: var(--sky-dark); font-size: 1.05rem; border-bottom: 2px solid var(--border); padding-bottom: 6px; margin: 24px 0 12px; font-weight: 800; }
-    .order-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
-    .order-table th, .order-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: start; }
-    .order-table th { background: var(--surface); font-weight: 700; width: 38%; }
-    .order-total-row { background: #FEF3C7; font-weight: 800; }
-    .order-note { font-size: 0.8rem; color: var(--muted); background: var(--surface); border-inline-start: 3px solid var(--muted); padding: 10px 12px; border-radius: 6px; margin-top: 14px; }
-
     @media (max-width: 520px) {
       .brand { max-width: 112px; font-size: 0.78rem; }
       .brand-mark { width: 30px; height: 30px; }
@@ -141,34 +95,27 @@
       .lang-switch button { padding: 5px 6px; font-size: 0.68rem; }
       .hero-panel { padding: 24px 18px; }
       .actions .btn { flex: 1 1 auto; }
-      .order-form-wrap { padding: 18px 12px; }
     }
   </style>
 </head>
 <body>
-
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#home" data-route="home">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-            <path d="M12 3l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V7l8-4z"/>
-            <path d="M8.5 13l2.2 2.2L15.8 10"/>
-          </svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V7l8-4z"/><path d="M8.5 13l2.2 2.2L15.8 10"/></svg>
         </span>
         <span>VeriLedger Assurance</span>
       </a>
       <div class="header-actions">
-        <a class="btn btn-primary" href="#catalog" data-route="catalog" data-i18n="navCatalog">القوالب</a>
+        <a class="btn btn-primary" href="templates.html" data-i18n="navCatalog">القوالب</a>
         <div class="lang-switch" aria-label="Language switcher">
           <button type="button" class="active" data-lang="ar">AR</button>
           <button type="button" data-lang="en">EN</button>
           <button type="button" data-lang="fr">FR</button>
         </div>
         <button type="button" class="drawer-toggle" id="openDrawerBtn" aria-label="فتح قائمة الأقسام" aria-expanded="false" aria-controls="sideDrawer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
-          </svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
@@ -201,7 +148,9 @@
       <a class="drawer-link" href="#sectors" data-route="sectors" data-i18n="menuSectors">حقائب التدقيق حسب القطاع</a>
       <a class="drawer-link" href="#governance" data-route="governance" data-i18n="menuGovernance">السجل والخصوصية</a>
       <a class="drawer-link" href="#advisory" data-route="advisory" data-i18n="menuAdvisory">الاستشارات و Audit Sprint</a>
-      <a class="drawer-link" href="#intake" data-route="intake" data-i18n="menuIntake">نماذج الطلب والبيانات</a>
+      <a class="drawer-link" href="order-template.html" data-i18n="menuOrderTpl">طلب قالب</a>
+      <a class="drawer-link" href="order-audit.html" data-i18n="menuOrderAudit">طلب خدمة تدقيق</a>
+      <a class="drawer-link" href="order-advisory.html" data-i18n="menuOrderAdv">طلب استشارة</a>
       <a class="drawer-link" href="#faq" data-route="faq" data-i18n="menuFaq">الأسئلة الشائعة</a>
       <a class="drawer-link" href="#contact" data-route="contact" data-i18n="menuContact">التواصل</a>
     </nav>
@@ -211,7 +160,7 @@
       <a href="https://wa.me/967737825750" target="_blank" rel="noopener">WhatsApp: +967 737 825 750</a>
     </div>
     <div class="drawer-footer">
-      <a class="btn btn-primary" style="width:100%" href="#intake" data-route="intake" data-i18n="requestBtn">طلب قالب أو استشارة</a>
+      <a class="btn btn-primary" style="width:100%" href="order-template.html" data-i18n="requestBtn">طلب قالب أو استشارة</a>
     </div>
   </aside>
 
@@ -222,11 +171,11 @@
         <div class="hero-panel">
           <div class="badge" data-i18n="badge">حوكمة وضبط حتمي • Local-First • Append-Only</div>
           <h1 data-i18n="heroTitle">إطار عمل مستقل لتنظيم الفحص الرقابي وتتبع الأدلة.</h1>
-          <p class="lead" data-i18n="heroDesc">تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً. افتح أي قسم من الدرج الجانبي لعرضه كصفحة مستقلة.</p>
+          <p class="lead" data-i18n="heroDesc">تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="#sectors" data-route="sectors" data-i18n="menuSectors">حقائب التدقيق حسب القطاع</a>
-            <a class="btn btn-outline" href="#catalog" data-route="catalog" data-i18n="menuTemplates">القوالب الرقمية والأسعار</a>
-            <a class="btn btn-outline" href="#intake" data-route="intake" data-i18n="requestBtn">طلب قالب أو استشارة</a>
+            <a class="btn btn-primary" href="order-template.html" data-i18n="btnOrderTpl">طلب قالب</a>
+            <a class="btn btn-outline" href="order-audit.html" data-i18n="btnOrderAudit">طلب خدمة تدقيق</a>
+            <a class="btn btn-outline" href="order-advisory.html" data-i18n="btnOrderAdv">طلب استشارة</a>
           </div>
         </div>
       </div>
@@ -235,48 +184,65 @@
     <!-- 2. من نحن -->
     <section id="view-about" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbAbout">الرئيسية / من نحن</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb">الرئيسية / من نحن</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
         <div class="section-kicker">ABOUT</div>
-        <h2 data-i18n="aboutTitle">من نحن</h2>
-        <p class="lead" data-i18n="aboutDesc">تجمع المنصة بين خبرة عملية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي والامتثال (ZATCA / VAT) وبين منهجية محلية حتمية (Local-First) وسجل إلحاقي (Append-Only). تركز أدواتنا على تنظيم الفحص والتوثيق ولا تصدر حكماً فنياً أو شهادة امتثال.</p>
+        <h2>من نحن</h2>
+        <p class="lead">تجمع المنصة بين خبرة عملية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي والامتثال (ZATCA / VAT) وبين منهجية محلية حتمية (Local-First) وسجل إلحاقي (Append-Only).</p>
       </div>
     </section>
 
-    <!-- 3. القوالب الرقمية والأسعار -->
+    <!-- 3. القوالب الرقمية والأسعار — محدّث -->
     <section id="view-catalog" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbCatalog">الرئيسية / القوالب الرقمية والأسعار</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb">الرئيسية / القوالب الرقمية والأسعار</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
         <div class="section-kicker">CATALOG</div>
-        <h2 data-i18n="catalogTitle">القوالب الرقمية والأسعار</h2>
-        <p class="lead" data-i18n="catalogDesc">الشراء المباشر للقوالب الجاهزة متاح عبر رابط الدفع فور تفعيله، كما يمكنك إرسال بيانات طلب القالب مباشرة عبر نموذج الطلب.</p>
+        <h2>القوالب الرقمية والأسعار</h2>
+        <p class="lead">الشراء المباشر للقوالب الجاهزة. جميع القوالب تُسلّم بصيغة نهائية قابلة للاستخدام الفوري، وتحديثات مجانية لمدة 12 شهراً.</p>
         <div class="cards-grid">
           <article class="info-card">
             <span class="card-meta">TEMPLATE</span>
-            <h3 data-i18n="tpl1Title">رادار تقسيم الفواتير</h3>
+            <h3>رادار تقسيم الفواتير</h3>
             <div class="price-tag">$49</div>
-            <p data-i18n="tpl1Desc">فحص الأنماط والمخاطر (بما فيها تقسيم الفواتير خلال 48 ساعة).</p>
-            <div class="card-actions"><a class="btn btn-primary" href="#intake" data-route="intake" data-preset-template="رادار تقسيم الفواتير — $49" data-i18n="buyBtn">بيانات الشراء</a></div>
+            <p>فحص الأنماط والمخاطر (بما فيها تقسيم الفواتير خلال 48 ساعة).</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="order-template.html?item=رادار تقسيم الفواتير&price=49">طلب القالب</a>
+            </div>
           </article>
           <article class="info-card">
             <span class="card-meta">TEMPLATE</span>
-            <h3 data-i18n="tpl2Title">مصفوفة جاهزية الامتثال</h3>
+            <h3>مصفوفة جاهزية الامتثال</h3>
             <div class="price-tag">$59</div>
-            <p data-i18n="tpl2Desc">الضوابط والشواهد والمسؤوليات وخطط المعالجة (مع فصل قالب ZATCA السعودي).</p>
-            <div class="card-actions"><a class="btn btn-primary" href="#intake" data-route="intake" data-preset-template="مصفوفة جاهزية الامتثال — $59" data-i18n="buyBtn">بيانات الشراء</a></div>
+            <p>الضوابط والشواهد والمسؤوليات وخطط المعالجة (مع فصل قالب ZATCA السعودي).</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="order-template.html?item=مصفوفة جاهزية الامتثال&price=59">طلب القالب</a>
+            </div>
           </article>
           <article class="info-card">
             <span class="card-meta">TEMPLATE</span>
-            <h3 data-i18n="tpl3Title">ضبط تكلفة الإنتاج والفروقات</h3>
+            <h3>ضبط تكلفة الإنتاج والفروقات</h3>
             <div class="price-tag">$69</div>
-            <p data-i18n="tpl3Desc">احتساب تكلفة الوحدة وتحليل الفروقات ومرجع الإحالة الصناعية.</p>
-            <div class="card-actions"><a class="btn btn-primary" href="#intake" data-route="intake" data-preset-template="ضبط تكلفة الإنتاج والفروقات — $69" data-i18n="buyBtn">بيانات الشراء</a></div>
+            <p>احتساب تكلفة الوحدة وتحليل الفروقات ومرجع الإحالة الصناعية.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="order-template.html?item=ضبط تكلفة الإنتاج والفروقات&price=69">طلب القالب</a>
+            </div>
+          </article>
+          <article class="info-card">
+            <span class="card-meta">TEMPLATE</span>
+            <h3>حقيبة تدقيق المقاولات</h3>
+            <div class="price-tag">$79</div>
+            <p>مراجعة العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة والاحتجاز ولوحة الملخص.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المقاولات&price=79">طلب الحقيبة</a>
+            </div>
           </article>
           <article class="info-card accent-gold">
             <span class="card-meta">BUNDLE — SAVE $87</span>
-            <h3 data-i18n="tpl4Title">الحزمة الرقمية الكاملة</h3>
-            <div class="price-tag">$169 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="tpl4Old">(بدلاً من $256)</span></div>
-            <p data-i18n="tpl4Desc">تضم المنتجات الأربعة وتتيح ترقية بقيمة $621 لخدمة Audit Sprint وفق الشروط المعلنة.</p>
-            <div class="card-actions"><a class="btn btn-primary" href="#intake" data-route="intake" data-preset-template="الحزمة الرقمية الكاملة — $169" data-i18n="buyBtn">بيانات الشراء</a></div>
+            <h3>الحزمة الرقمية الكاملة</h3>
+            <div class="price-tag">$169 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;">(بدلاً من $256)</span></div>
+            <p>تضم المنتجات الأربعة وتتيح ترقية بقيمة $621 لخدمة Audit Sprint وفق الشروط المعلنة.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="order-template.html?item=الحزمة الرقمية الكاملة&price=169">طلب الحزمة</a>
+            </div>
           </article>
         </div>
       </div>
@@ -285,19 +251,20 @@
     <!-- 4. الخدمات -->
     <section id="view-services" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbServices">الرئيسية / الخدمات</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb">الرئيسية / الخدمات</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
         <div class="section-kicker">SERVICES</div>
-        <h2 data-i18n="servicesTitle">الخدمات (5 محاور)</h2>
-        <p class="lead" data-i18n="servicesDesc">تُدار خدمات التدقيق والتحليل عبر طلب منظم لتحديد النطاق والمخرجات والسرية قبل أي ارتباط.</p>
+        <h2>الخدمات (5 محاور)</h2>
         <div class="table-wrap">
           <table>
-            <thead><tr><th data-i18n="thAxis">المحور</th><th data-i18n="thScope">النطاق</th><th data-i18n="thAction">الإجراء</th></tr></thead>
+            <thead><tr><th>المحور</th><th>النطاق</th><th>السعر التقديري</th><th>الإجراء</th></tr></thead>
             <tbody>
-              <tr><td data-i18n="sv1t">1. التدقيق والامتثال</td><td data-i18n="sv1d">فحص مستقل للعمليات والالتزامات الضريبية والنظامية.</td><td><a href="#intake" data-route="intake" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr><td data-i18n="sv2t">2. الحوكمة</td><td data-i18n="sv2d">مصفوفات الصلاحيات وسجلات القرارات الإلحاقية.</td><td><a href="#intake" data-route="intake" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr><td data-i18n="sv3t">3. القوائم المالية والتحليل</td><td data-i18n="sv3d">مطابقة الأرصدة والانحرافات واتساق التقارير.</td><td><a href="#intake" data-route="intake" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr><td data-i18n="sv4t">4. الضوابط الرقابية</td><td data-i18n="sv4d">اختبار الضوابط الوقائية والكشفية وفصل المهام.</td><td><a href="#intake" data-route="intake" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr><td data-i18n="sv5t">5. محاسبة التكاليف</td><td data-i18n="sv5d">مراكز التكلفة وتحليل الفروقات والإحالة لقالب التكلفة.</td><td><a href="#intake" data-route="intake" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td>1. التدقيق والامتثال</td><td>فحص مستقل للعمليات والالتزامات الضريبية والنظامية.</td><td>يبدأ من $349</td><td><a href="order-audit.html?type=1. التدقيق والامتثال&price=349">طلب الخدمة</a></td></tr>
+              <tr><td>2. الحوكمة</td><td>مصفوفات الصلاحيات وسجلات القرارات الإلحاقية.</td><td>يبدأ من $349</td><td><a href="order-audit.html?type=2. الحوكمة&price=349">طلب الخدمة</a></td></tr>
+              <tr><td>3. القوائم المالية والتحليل</td><td>مطابقة الأرصدة والانحرافات واتساق التقارير.</td><td>يبدأ من $399</td><td><a href="order-audit.html?type=3. القوائم المالية والتحليل&price=399">طلب الخدمة</a></td></tr>
+              <tr><td>4. الضوابط الرقابية</td><td>اختبار الضوابط الوقائية والكشفية وفصل المهام.</td><td>يبدأ من $449</td><td><a href="order-audit.html?type=4. الضوابط الرقابية&price=449">طلب الخدمة</a></td></tr>
+              <tr><td>5. محاسبة التكاليف</td><td>مراكز التكلفة وتحليل الفروقات والإحالة لقالب التكلفة.</td><td>يبدأ من $449</td><td><a href="order-audit.html?type=5. محاسبة التكاليف&price=449">طلب الخدمة</a></td></tr>
+              <tr style="background:#FEF3C7;font-weight:800;"><td>حزمة التدقيق الداخلي الشامل</td><td>5 محاور كاملة + تقرير تنفيذي + جلسة عرض النتائج.</td><td>يبدأ من $1,290</td><td><a href="order-audit.html?type=حزمة التدقيق الداخلي الشامل&price=1290">طلب الحزمة</a></td></tr>
+              <tr style="background:#F0F9FF;font-weight:800;"><td>اشتراك Retainer شهري</td><td>3 أيام عمل شهرياً (نطاق متفق عليه).</td><td>يبدأ من $1,200/شهر</td><td><a href="order-audit.html?type=اشتراك Retainer شهري&price=1200">طلب الاشتراك</a></td></tr>
             </tbody>
           </table>
         </div>
@@ -307,49 +274,49 @@
     <!-- 5. حقائب التدقيق حسب القطاع -->
     <section id="view-sectors" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbSectors">الرئيسية / حقائب التدقيق حسب القطاع</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb">الرئيسية / حقائب التدقيق حسب القطاع</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
         <div class="section-kicker">SECTOR PACKS</div>
-        <h2 data-i18n="sectorsTitle">حقائب التدقيق حسب القطاع</h2>
-        <p class="lead" data-i18n="sectorsDesc">نقدّم حقائب تدقيق منظمة حسب طبيعة النشاط لمساعدة فرق المالية والرقابة على توثيق العينات، تتبع الفروقات، وبناء سجلات متابعة قابلة للإسناد. ما يميّزنا هو الفصل الصارم بين التوثيق الحتمي والاجتهاد الفني، مع بقاء البيانات محلياً (Local-First) وحفظ القرارات في سجل إلحاقي (Append-Only).</p>
+        <h2>حقائب التدقيق حسب القطاع</h2>
+        <p class="lead">حقائب تدقيق منظمة حسب طبيعة النشاط. البيانات محلياً (Local-First) والقرارات في سجل إلحاقي (Append-Only).</p>
         <div class="cards-grid">
           <article class="info-card accent-gold">
-            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
-            <h3 data-i18n="pk1t">حقيبة تدقيق المنشآت الصناعية</h3>
-            <div class="price-tag" data-i18n="pk1p">يُحدّد حسب النطاق</div>
-            <p data-i18n="pk1d">تنظّم دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك) مع إحالة لقالب التكلفة ($69).</p>
+            <span class="status-pill">جاهز للعرض</span>
+            <h3>حقيبة تدقيق المنشآت الصناعية</h3>
+            <div class="price-tag">يُحدّد حسب النطاق</div>
+            <p>دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك).</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/industrial-audit.html" data-i18n="packDetails">تفاصيل الحقيبة</a>
-              <a class="btn btn-primary" href="#intake" data-route="intake" data-pay-key="industrialPack" data-preset-template="حقيبة تدقيق المنشآت الصناعية — يُحدّد حسب النطاق" data-i18n="buyDetails">طلب تفاصيل الشراء</a>
+              <a class="btn btn-outline" href="./packs/industrial-audit.html">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المنشآت الصناعية&price=0">طلب الحقيبة</a>
             </div>
           </article>
           <article class="info-card">
-            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
-            <h3 data-i18n="pk2t">حقيبة تدقيق المقاولات</h3>
+            <span class="status-pill">جاهز للعرض</span>
+            <h3>حقيبة تدقيق المقاولات</h3>
             <div class="price-tag">$79</div>
-            <p data-i18n="pk2d">مراجعة العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة والاحتجاز ولوحة الملخص.</p>
+            <p>العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/contracts-audit.html" data-i18n="packDetails">تفاصيل الحقيبة</a>
-              <a class="btn btn-primary" href="#intake" data-route="intake" data-pay-key="contractsAudit79" data-preset-template="حقيبة تدقيق المقاولات — $79" data-i18n="buyDetails">طلب تفاصيل الشراء</a>
+              <a class="btn btn-outline" href="./packs/contracts-audit.html">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المقاولات&price=79">طلب الحقيبة</a>
             </div>
           </article>
           <article class="info-card">
-            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
-            <h3 data-i18n="pk3t">حقيبة المنشآت التجارية</h3>
-            <div class="price-tag" data-i18n="pk3p">يُحدّد حسب النطاق</div>
-            <p data-i18n="pk3d">تنظيم فحص المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات.</p>
+            <span class="status-pill">جاهز للعرض</span>
+            <h3>حقيبة المنشآت التجارية</h3>
+            <div class="price-tag">يُحدّد حسب النطاق</div>
+            <p>المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/commercial-audit.html" data-i18n="packDetails">تفاصيل الحقيبة</a>
-              <a class="btn btn-primary" href="#intake" data-route="intake" data-pay-key="commercialPack" data-preset-template="حقيبة المنشآت التجارية — يُحدّد حسب النطاق" data-i18n="buyDetails">طلب تفاصيل الشراء</a>
+              <a class="btn btn-outline" href="./packs/commercial-audit.html">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة المنشآت التجارية&price=0">طلب الحقيبة</a>
             </div>
           </article>
           <article class="info-card">
-            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
-            <h3 data-i18n="pk4t">حقيبة المصارف ومنشآت الصرافة</h3>
-            <div class="price-tag" data-i18n="pk4p">يُحدّد حسب النطاق</div>
-            <p data-i18n="pk4d">تنظيم فحص المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال.</p>
+            <span class="status-pill">جاهز للعرض</span>
+            <h3>حقيبة المصارف ومنشآت الصرافة</h3>
+            <div class="price-tag">يُحدّد حسب النطاق</div>
+            <p>المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/banking-fx-audit.html" data-i18n="packDetails">تفاصيل الحقيبة</a>
-              <a class="btn btn-primary" href="#intake" data-route="intake" data-pay-key="bankingFxPack" data-preset-template="حقيبة المصارف ومنشآت الصرافة — يُحدّد حسب النطاق" data-i18n="buyDetails">طلب تفاصيل الشراء</a>
+              <a class="btn btn-outline" href="./packs/banking-fx-audit.html">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة المصارف ومنشآت الصرافة&price=0">طلب الحقيبة</a>
             </div>
           </article>
         </div>
@@ -359,251 +326,66 @@
     <!-- 6. السجل والخصوصية -->
     <section id="view-governance" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbGovernance">الرئيسية / السجل والخصوصية</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb">الرئيسية / السجل والخصوصية</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
         <div class="section-kicker">GOVERNANCE</div>
-        <h2 data-i18n="govTitle">السجل والخصوصية</h2>
-        <p class="lead" data-i18n="govDesc">تبقى دفاتر العملاء في بيئة التشغيل المحلية، ويُحفظ سجل القرارات بصيغة إلحاقية (Append-Only) لضمان القابلية للمراجعة.</p>
-        <div class="notice" data-i18n="govNotice"><strong>تنبيه مهني:</strong> هذه القوالب والحقائب أدوات لتنظيم الفحص والتوثيق؛ لا تمثل تدقيقاً مهنياً منفذاً أو شهادة امتثال أو مشورة قانونية أو ضريبية أو حكماً هندسياً.</div>
+        <h2>السجل والخصوصية</h2>
+        <p class="lead">تبقى دفاتر العملاء في بيئة التشغيل المحلية، ويُحفظ سجل القرارات بصيغة إلحاقية (Append-Only).</p>
+        <div class="notice"><strong>تنبيه مهني:</strong> هذه القوالب والحقائب أدوات لتنظيم الفحص والتوثيق؛ لا تمثل تدقيقاً مهنياً منفذاً أو شهادة امتثال أو مشورة قانونية أو ضريبية.</div>
       </div>
     </section>
 
     <!-- 7. الاستشارات و Audit Sprint -->
     <section id="view-advisory" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbAdvisory">الرئيسية / الاستشارات و Audit Sprint</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb">الرئيسية / الاستشارات و Audit Sprint</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
         <div class="section-kicker">ADVISORY</div>
-        <h2 data-i18n="advTitle">الاستشارات و Audit Sprint — $790</h2>
-        <p class="lead" data-i18n="advDesc">خدمة تشخيص محددة النطاق والمخرجات خلال 5–7 أيام عمل، وتُدار عبر التواصل وتحديد النطاق قبل أي سداد.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#intake" data-route="intake" data-i18n="openAdvForm">فتح نموذج طلب الاستشارة / الخدمة</a>
-          <a class="btn btn-outline" href="https://wa.me/967737825750" target="_blank" rel="noopener" data-i18n="waDirect">تواصل واتساب مباشر</a>
+        <h2>الاستشارات و Audit Sprint</h2>
+        <div class="cards-grid">
+          <article class="info-card accent-gold">
+            <span class="card-meta">FLAGSHIP</span>
+            <h3>Audit Sprint — 5-7 أيام عمل</h3>
+            <div class="price-tag">$790</div>
+            <p>تشخيص سريع عالي الأثر: نطاق محدد، مخرجات واضحة، تقرير تنفيذي + جلسة عرض.</p>
+            <div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=Audit Sprint&price=790">طلب Audit Sprint</a></div>
+          </article>
+          <article class="info-card">
+            <span class="card-meta">HOURLY</span>
+            <h3>استشارة بالساعة</h3>
+            <div class="price-tag">$150–$250/ساعة</div>
+            <p>جلسة استشارية مكثفة (60 دقيقة) مع ملخص مكتوب وتوصيات أولية.</p>
+            <div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=استشارة بالساعة&price=150">طلب استشارة</a></div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 8. نماذج الطلب والبيانات — النموذج الكامل -->
-    <section id="view-intake" class="view-section">
-      <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbIntake">الرئيسية / نماذج الطلب والبيانات</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
-        <div class="section-kicker">INTAKE FORMS</div>
-        <h2 data-i18n="intakeTitle">نماذج الطلب والبيانات</h2>
-        <p class="lead" data-i18n="intakeDesc">اختر نوع الطلب (قالب، خدمة تدقيق، أو استشارة) واملأ الحقول. سيتم إرسال الطلب إلى بريد الإدارة تلقائياً.</p>
-
-        <div class="order-form-wrap">
-          <form id="fullOrderForm" onsubmit="return submitFullOrder(event)">
-            <input type="hidden" name="access_key" value="ضع_مفتاح_Web3Forms_هنا" />
-            <input type="hidden" name="subject" value="New Order — VeriLedger Assurance" />
-            <input type="hidden" name="from_name" value="VeriLedger Assurance" />
-            <input type="hidden" name="lang" id="formLangField" value="ar" />
-
-            <!-- 1. بيانات العميل -->
-            <div class="order-section-title" data-i18n="os1">القسم الأول: بيانات العميل</div>
-            <table class="order-table">
-              <tr><th data-i18n="ofName">الاسم الكامل *</th><td><input class="form-field" type="text" name="fullname" required></td></tr>
-              <tr><th data-i18n="ofCompany">اسم الشركة/المؤسسة</th><td><input class="form-field" type="text" name="company"></td></tr>
-              <tr><th data-i18n="ofEmail">البريد الإلكتروني *</th><td><input class="form-field" type="email" name="email" required></td></tr>
-              <tr><th data-i18n="ofPhone">رقم الهاتف/واتساب *</th><td><input class="form-field" type="tel" name="phone" required></td></tr>
-              <tr><th data-i18n="ofLocation">الدولة/المدينة *</th><td><input class="form-field" type="text" name="location" required></td></tr>
-              <tr><th data-i18n="ofVat">الرقم الضريبي (إن وجد)</th><td><input class="form-field" type="text" name="vat"></td></tr>
-            </table>
-
-            <!-- 2. نوع الطلب -->
-            <div class="order-section-title" data-i18n="os2">القسم الثاني: نوع الطلب</div>
-            <div style="display:flex;flex-wrap:wrap;gap:14px;padding:8px 2px;">
-              <label><input type="radio" name="order_type" value="template" required> <span data-i18n="otTemplate">قالب جاهز</span></label>
-              <label><input type="radio" name="order_type" value="audit"> <span data-i18n="otAudit">خدمة تدقيق</span></label>
-              <label><input type="radio" name="order_type" value="both"> <span data-i18n="otBoth">الاثنان معاً (حزمة)</span></label>
-            </div>
-
-            <!-- 3. تفاصيل القالب -->
-            <div class="order-section-title" data-i18n="os3">القسم الثالث: تفاصيل طلب القالب</div>
-            <table class="order-table">
-              <tr><th data-i18n="ofTemplate">اسم القالب المطلوب</th><td>
-                <select class="form-field" name="template_name" id="templateSelect">
-                  <option value="">— اختر —</option>
-                  <option>رادار تقسيم الفواتير — $49</option>
-                  <option>مصفوفة جاهزية الامتثال — $59</option>
-                  <option>ضبط تكلفة الإنتاج والفروقات — $69</option>
-                  <option>حقيبة تدقيق المقاولات — $79</option>
-                  <option>الحزمة الرقمية الكاملة — $169</option>
-                  <option>حقيبة تدقيق المنشآت الصناعية — يُحدّد حسب النطاق</option>
-                  <option>حقيبة المنشآت التجارية — يُحدّد حسب النطاق</option>
-                  <option>حقيبة المصارف ومنشآت الصرافة — يُحدّد حسب النطاق</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofTcode">رقم/كود القالب</th><td><input class="form-field" type="text" name="template_code"></td></tr>
-              <tr><th data-i18n="ofFileType">نوع الملف</th><td>
-                <select class="form-field" name="file_type">
-                  <option>PDF</option><option>Word</option><option>Excel</option><option>CSV</option><option>ZIP</option><option data-i18n="other">أخرى</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofLicense">عدد النسخ/التراخيص</th><td>
-                <select class="form-field" name="license">
-                  <option data-i18n="licSingle">نسخة واحدة</option>
-                  <option data-i18n="licTeam">ترخيص فريق (5 مستخدمين)</option>
-                  <option data-i18n="licEnt">ترخيص مؤسسي</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofCustom">هل تحتاج تخصيص؟</th><td>
-                <label><input type="radio" name="custom" value="no"> <span data-i18n="no">لا</span></label>
-                <label><input type="radio" name="custom" value="yes"> <span data-i18n="yes">نعم</span></label>
-                <input class="form-field" type="text" name="custom_details" style="margin-top:6px;" data-ph-ar="اذكر التفاصيل..." placeholder="اذكر التفاصيل...">
-              </td></tr>
-              <tr><th data-i18n="ofDelivery">مدة التسليم المطلوبة</th><td>
-                <select class="form-field" name="template_delivery">
-                  <option data-i18n="dInstant">فوري</option>
-                  <option data-i18n="d24h">24 ساعة</option>
-                  <option data-i18n="d3d">3 أيام</option>
-                  <option data-i18n="other">أخرى</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofNotes">ملاحظات إضافية</th><td><textarea class="form-field" name="template_notes"></textarea></td></tr>
-            </table>
-
-            <!-- 4. تفاصيل التدقيق -->
-            <div class="order-section-title" data-i18n="os4">القسم الرابع: تفاصيل خدمة التدقيق</div>
-            <table class="order-table">
-              <tr><th data-i18n="ofAuditType">نوع التدقيق المطلوب</th><td>
-                <select class="form-field" name="audit_type">
-                  <option data-i18n="atFin">تدقيق مالي</option>
-                  <option data-i18n="atInt">تدقيق داخلي</option>
-                  <option data-i18n="atTax">تدقيق ضريبي</option>
-                  <option data-i18n="atComp">تدقيق امتثال</option>
-                  <option data-i18n="other">أخرى</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofAuditScope">نطاق العمل</th><td>
-                <select class="form-field" name="audit_scope">
-                  <option data-i18n="asDocs">مراجعة مستندات</option>
-                  <option data-i18n="asAcc">مراجعة حسابات</option>
-                  <option data-i18n="asRisk">تقييم مخاطر</option>
-                  <option data-i18n="asRep">إعداد تقرير</option>
-                  <option data-i18n="other">أخرى</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofAuditSize">حجم العمل</th><td>
-                <select class="form-field" name="audit_size">
-                  <option data-i18n="aszS">صغير (أقل من 50 معاملة)</option>
-                  <option data-i18n="aszM">متوسط (50-200)</option>
-                  <option data-i18n="aszL">كبير (أكثر من 200)</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofPeriod">الفترة الزمنية المشمولة</th><td>
-                <span data-i18n="from">من</span> <input class="form-field" type="date" name="period_from" style="width:46%;display:inline-block;">
-                <span data-i18n="to">إلى</span> <input class="form-field" type="date" name="period_to" style="width:46%;display:inline-block;">
-              </td></tr>
-              <tr><th data-i18n="ofDocs">المستندات المطلوبة منك</th><td>
-                <label><input type="checkbox" name="docs[]" value="bank"> <span data-i18n="docBank">كشف حساب</span></label>
-                <label><input type="checkbox" name="docs[]" value="invoices"> <span data-i18n="docInv">فواتير</span></label>
-                <label><input type="checkbox" name="docs[]" value="contracts"> <span data-i18n="docCon">عقود</span></label>
-                <label><input type="checkbox" name="docs[]" value="receipts"> <span data-i18n="docRec">إيصالات</span></label>
-              </td></tr>
-              <tr><th data-i18n="ofMeeting">هل تحتاج اجتماع متابعة؟</th><td>
-                <label><input type="radio" name="meeting" value="no"> <span data-i18n="no">لا</span></label>
-                <label><input type="radio" name="meeting" value="yes"> <span data-i18n="yes">نعم</span></label>
-                <input class="form-field" type="text" name="meeting_count" style="margin-top:6px;" data-ph-ar="عدد الجلسات" placeholder="عدد الجلسات">
-              </td></tr>
-              <tr><th data-i18n="ofAuditDelivery">مدة التسليم المطلوبة</th><td>
-                <select class="form-field" name="audit_delivery">
-                  <option data-i18n="d3d">3 أيام</option>
-                  <option data-i18n="d1w">أسبوع</option>
-                  <option data-i18n="d2w">أسبوعان</option>
-                  <option data-i18n="other">أخرى</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofNotes">ملاحظات إضافية</th><td><textarea class="form-field" name="audit_notes"></textarea></td></tr>
-            </table>
-
-            <!-- 5. التسعير والدفع -->
-            <div class="order-section-title" data-i18n="os5">القسم الخامس: التسعير والدفع</div>
-            <table class="order-table">
-              <tr><th data-i18n="ofPriceTpl">القالب (إن وجد)</th><td><input class="form-field" type="number" name="price_template" id="price_template" min="0" step="0.01" placeholder="0" oninput="calcTotal()"></td></tr>
-              <tr><th data-i18n="ofPriceAudit">خدمة التدقيق (إن وجدت)</th><td><input class="form-field" type="number" name="price_audit" id="price_audit" min="0" step="0.01" placeholder="0" oninput="calcTotal()"></td></tr>
-              <tr><th data-i18n="ofPriceCustom">التخصيص الإضافي</th><td><input class="form-field" type="number" name="price_custom" id="price_custom" min="0" step="0.01" placeholder="0" oninput="calcTotal()"></td></tr>
-              <tr class="order-total-row"><th data-i18n="ofPriceTotal">الإجمالي</th><td><input class="form-field" type="number" name="price_total" id="price_total" readonly></td></tr>
-              <tr><th data-i18n="ofPayment">طريقة الدفع</th><td>
-                <label><input type="radio" name="payment" value="card"> <span data-i18n="pCard">بطاقة ائتمان</span></label>
-                <label><input type="radio" name="payment" value="bank"> <span data-i18n="pBank">تحويل بنكي</span></label>
-                <label><input type="radio" name="payment" value="wallet"> <span data-i18n="pWallet">محفظة إلكترونية</span></label>
-              </td></tr>
-              <tr><th data-i18n="ofTerms">شروط الدفع</th><td>
-                <label><input type="radio" name="terms" value="full"> <span data-i18n="tmFull">دفع كامل عند الطلب</span></label>
-                <label><input type="radio" name="terms" value="half"> <span data-i18n="tmHalf">50% مقدماً + 50% عند التسليم</span></label>
-              </td></tr>
-            </table>
-
-            <!-- 6. التسليم -->
-            <div class="order-section-title" data-i18n="os6">القسم السادس: التسليم والاستلام</div>
-            <table class="order-table">
-              <tr><th data-i18n="ofDeliveryMethod">طريقة التسليم</th><td>
-                <select class="form-field" name="delivery_method">
-                  <option data-i18n="dmEmail">بريد إلكتروني</option>
-                  <option data-i18n="dmLink">رابط تحميل</option>
-                  <option data-i18n="dmPortal">بوابة العملاء</option>
-                  <option data-i18n="other">أخرى</option>
-                </select>
-              </td></tr>
-              <tr><th data-i18n="ofDeliveryEmail">البريد الإلكتروني للتسليم</th><td><input class="form-field" type="email" name="delivery_email"></td></tr>
-              <tr><th data-i18n="ofInvoice">هل تحتاج فاتورة ضريبية؟</th><td>
-                <label><input type="radio" name="invoice" value="yes"> <span data-i18n="yes">نعم</span></label>
-                <label><input type="radio" name="invoice" value="no"> <span data-i18n="no">لا</span></label>
-              </td></tr>
-              <tr><th data-i18n="ofNotes">ملاحظات إضافية</th><td><textarea class="form-field" name="delivery_notes"></textarea></td></tr>
-            </table>
-
-            <!-- 7. التوقيع -->
-            <div class="order-section-title" data-i18n="os7">القسم السابع: الموافقة والتوقيع</div>
-            <p style="font-size:0.92rem;margin:8px 0;" data-i18n="agreeText">أقر أنا الموقع أدناه بأن البيانات المذكورة أعلاه صحيحة، وأوافق على شروط الخدمة وسياسة الاسترداد المنشورة على الموقع.</p>
-            <table class="order-table">
-              <tr><th data-i18n="ofSignName">الاسم الكامل</th><td><input class="form-field" type="text" name="signature_name"></td></tr>
-              <tr><th data-i18n="ofSign">التوقيع</th><td><input class="form-field" type="text" name="signature"></td></tr>
-              <tr><th data-i18n="ofSignDate">التاريخ</th><td><input class="form-field" type="date" name="signature_date"></td></tr>
-            </table>
-
-            <div class="order-note" data-i18n="orderNote">
-              <strong>ملاحظات مهمة:</strong><br>
-              1. جميع الأسعار قابلة للتغيير حسب نطاق العمل النهائي.<br>
-              2. خدمة التدقيق تتطلب توقيع اتفاقية سرية (NDA) قبل بدء العمل.<br>
-              3. القالب يُسلّم بصيغة نهائية غير قابلة للتعديل إلا بطلب تخصيص إضافي.<br>
-              4. سياسة الاسترداد: يمكن الاسترداد خلال 7 أيام من الشراء إذا لم يتم تسليم الملف/الخدمة.<br>
-              5. الأسعار لا تشمل الضرائب إن وجدت.
-            </div>
-
-            <button type="submit" class="btn btn-primary" style="width:100%;margin-top:18px;padding:13px;font-size:1rem;" data-i18n="submitOrder">إرسال الطلب</button>
-            <div id="orderStatus" style="text-align:center;margin-top:12px;font-weight:700;"></div>
-          </form>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. الأسئلة الشائعة -->
+    <!-- 8. الأسئلة الشائعة -->
     <section id="view-faq" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbFaq">الرئيسية / الأسئلة الشائعة</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb">الرئيسية / الأسئلة الشائعة</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
         <div class="section-kicker">FAQ</div>
-        <h2 data-i18n="faqTitle">الأسئلة الشائعة</h2>
+        <h2>الأسئلة الشائعة</h2>
         <div class="faq-list">
-          <details class="faq-item"><summary data-i18n="faq1q">كيف يتم الدفع للقوالب مقابل خدمات التدقيق؟</summary><p data-i18n="faq1a">القوالب الجاهزة تُشترى عبر رابط الدفع عند ربطه أو عبر نموذج البيانات، بينما تُدار خدمات التدقيق والتحليل والاستشارات بالتواصل وتحديد النطاق أولاً.</p></details>
-          <details class="faq-item"><summary data-i18n="faq2q">هل تُرفع بيانات العملاء إلى خوادم خارجية؟</summary><p data-i18n="faq2a">لا؛ العمل مبني على نهج Local-First حيث تبقى الجداول والسجلات محلياً لدى المنشأة.</p></details>
+          <details class="faq-item"><summary>كيف يتم الدفع للقوالب مقابل خدمات التدقيق؟</summary><p>القوالب تُشترى عبر نموذج طلب القالب (Web3Forms) وتُرسل الفاتورة لك. خدمات التدقيق تُدار عبر نموذج مستقل بعد تحديد النطاق.</p></details>
+          <details class="faq-item"><summary>هل تُرفع بيانات العملاء إلى خوادم خارجية؟</summary><p>لا. المنهج Local-First، وتبقى الجداول والسجلات محلياً.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- 10. التواصل -->
+    <!-- 9. التواصل -->
     <section id="view-contact" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb" data-i18n="crumbContact">الرئيسية / التواصل</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb">الرئيسية / التواصل</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
         <div class="section-kicker">CONTACT</div>
-        <h2 data-i18n="contactTitle">التواصل</h2>
+        <h2>التواصل</h2>
         <div class="actions">
-          <a class="btn btn-primary" href="mailto:esamalgaradi1@gmail.com" data-i18n="emailDirect">البريد المباشر</a>
-          <a class="btn btn-outline" href="tel:+967737825750" data-i18n="callDirect">اتصال مباشر</a>
-          <a class="btn btn-outline" href="https://wa.me/967737825750" target="_blank" rel="noopener" data-i18n="waDirect">واتساب</a>
-          <a class="btn btn-outline" href="https://github.com/esamalgaradi/veriledger-assurance" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-primary" href="mailto:esamalgaradi1@gmail.com">البريد المباشر</a>
+          <a class="btn btn-outline" href="tel:+967737825750">اتصال مباشر</a>
+          <a class="btn btn-outline" href="https://wa.me/967737825750" target="_blank" rel="noopener">واتساب</a>
         </div>
         <div class="contact-cards">
-          <div class="contact-item"><span class="contact-label" data-i18n="cLabelEmail">البريد الإلكتروني</span><a class="contact-value" href="mailto:esamalgaradi1@gmail.com">esamalgaradi1@gmail.com</a></div>
-          <div class="contact-item"><span class="contact-label" data-i18n="cLabelPhone">رقم الجوال (اتصال / واتساب)</span><a class="contact-value" href="tel:+967737825750">+967 737 825 750</a></div>
+          <div class="contact-item"><span class="contact-label">البريد الإلكتروني</span><a class="contact-value" href="mailto:esamalgaradi1@gmail.com">esamalgaradi1@gmail.com</a></div>
+          <div class="contact-item"><span class="contact-label">رقم الجوال</span><a class="contact-value" href="tel:+967737825750">+967 737 825 750</a></div>
         </div>
       </div>
     </section>
@@ -616,301 +398,13 @@
     </div>
   </footer>
 
-  <!-- ============ SCRIPTS ============ -->
   <script>
-    /* ===== 1) Routing + Drawer + Language ===== */
     (function () {
-      const routes = ["home","about","catalog","services","sectors","governance","advisory","intake","faq","contact"];
-
-      /* --- Translation dictionary (AR/EN/FR) --- */
-      const DICT = {
-        ar: {
-          pageTitle: "VeriLedger Assurance — حوكمة وضبط حتمي",
-          navCatalog: "القوالب", drawerTitle: "أقسام المنصة",
-          menuHome: "الرئيسية", menuAbout: "من نحن", menuTemplates: "القوالب الرقمية والأسعار",
-          menuServices: "الخدمات", menuSectors: "حقائب التدقيق حسب القطاع", menuGovernance: "السجل والخصوصية",
-          menuAdvisory: "الاستشارات و Audit Sprint", menuIntake: "نماذج الطلب والبيانات", menuFaq: "الأسئلة الشائعة", menuContact: "التواصل",
-          requestBtn: "طلب قالب أو استشارة",
-          badge: "حوكمة وضبط حتمي • Local-First • Append-Only",
-          heroTitle: "إطار عمل مستقل لتنظيم الفحص الرقابي وتتبع الأدلة.",
-          heroDesc: "تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً. افتح أي قسم من الدرج الجانبي لعرضه كصفحة مستقلة.",
-          footerExec: "Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI",
-          backHome: "العودة للرئيسية",
-          crumbAbout: "الرئيسية / من نحن", aboutTitle: "من نحن",
-          aboutDesc: "تجمع المنصة بين خبرة عملية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي والامتثال (ZATCA / VAT) وبين منهجية محلية حتمية (Local-First) وسجل إلحاقي (Append-Only). تركز أدواتنا على تنظيم الفحص والتوثيق ولا تصدر حكماً فنياً أو شهادة امتثال.",
-          crumbCatalog: "الرئيسية / القوالب الرقمية والأسعار", catalogTitle: "القوالب الرقمية والأسعار",
-          catalogDesc: "الشراء المباشر للقوالب الجاهزة متاح عبر رابط الدفع فور تفعيله، كما يمكنك إرسال بيانات طلب القالب مباشرة عبر نموذج الطلب.",
-          tpl1Title: "رادار تقسيم الفواتير", tpl1Desc: "فحص الأنماط والمخاطر (بما فيها تقسيم الفواتير خلال 48 ساعة).",
-          tpl2Title: "مصفوفة جاهزية الامتثال", tpl2Desc: "الضوابط والشواهد والمسؤوليات وخطط المعالجة (مع فصل قالب ZATCA السعودي).",
-          tpl3Title: "ضبط تكلفة الإنتاج والفروقات", tpl3Desc: "احتساب تكلفة الوحدة وتحليل الفروقات ومرجع الإحالة الصناعية.",
-          tpl4Title: "الحزمة الرقمية الكاملة", tpl4Old: "(بدلاً من $256)",
-          tpl4Desc: "تضم المنتجات الأربعة وتتيح ترقية بقيمة $621 لخدمة Audit Sprint وفق الشروط المعلنة.",
-          buyBtn: "بيانات الشراء",
-          crumbServices: "الرئيسية / الخدمات", servicesTitle: "الخدمات (5 محاور)",
-          servicesDesc: "تُدار خدمات التدقيق والتحليل عبر طلب منظم لتحديد النطاق والمخرجات والسرية قبل أي ارتباط.",
-          thAxis: "المحور", thScope: "النطاق", thAction: "الإجراء",
-          sv1t: "1. التدقيق والامتثال", sv1d: "فحص مستقل للعمليات والالتزامات الضريبية والنظامية.",
-          sv2t: "2. الحوكمة", sv2d: "مصفوفات الصلاحيات وسجلات القرارات الإلحاقية.",
-          sv3t: "3. القوائم المالية والتحليل", sv3d: "مطابقة الأرصدة والانحرافات واتساق التقارير.",
-          sv4t: "4. الضوابط الرقابية", sv4d: "اختبار الضوابط الوقائية والكشفية وفصل المهام.",
-          sv5t: "5. محاسبة التكاليف", sv5d: "مراكز التكلفة وتحليل الفروقات والإحالة لقالب التكلفة.",
-          reqService: "طلب الخدمة",
-          crumbSectors: "الرئيسية / حقائب التدقيق حسب القطاع", sectorsTitle: "حقائب التدقيق حسب القطاع",
-          sectorsDesc: "نقدّم حقائب تدقيق منظمة حسب طبيعة النشاط لمساعدة فرق المالية والرقابة على توثيق العينات، تتبع الفروقات، وبناء سجلات متابعة قابلة للإسناد. ما يميّزنا هو الفصل الصارم بين التوثيق الحتمي والاجتهاد الفني، مع بقاء البيانات محلياً (Local-First) وحفظ القرارات في سجل إلحاقي (Append-Only).",
-          statusReady: "جاهز للعرض",
-          pk1t: "حقيبة تدقيق المنشآت الصناعية", pk1p: "يُحدّد حسب النطاق", pk1d: "تنظّم دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك) مع إحالة لقالب التكلفة ($69).",
-          pk2t: "حقيبة تدقيق المقاولات", pk2d: "مراجعة العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة والاحتجاز ولوحة الملخص.",
-          pk3t: "حقيبة المنشآت التجارية", pk3p: "يُحدّد حسب النطاق", pk3d: "تنظيم فحص المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات.",
-          pk4t: "حقيبة المصارف ومنشآت الصرافة", pk4p: "يُحدّد حسب النطاق", pk4d: "تنظيم فحص المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال.",
-          packDetails: "تفاصيل الحقيبة", buyDetails: "طلب تفاصيل الشراء",
-          crumbGovernance: "الرئيسية / السجل والخصوصية", govTitle: "السجل والخصوصية",
-          govDesc: "تبقى دفاتر العملاء في بيئة التشغيل المحلية، ويُحفظ سجل القرارات بصيغة إلحاقية (Append-Only) لضمان القابلية للمراجعة.",
-          govNotice: "<strong>تنبيه مهني:</strong> هذه القوالب والحقائب أدوات لتنظيم الفحص والتوثيق؛ لا تمثل تدقيقاً مهنياً منفذاً أو شهادة امتثال أو مشورة قانونية أو ضريبية أو حكماً هندسياً.",
-          crumbAdvisory: "الرئيسية / الاستشارات و Audit Sprint", advTitle: "الاستشارات و Audit Sprint — $790",
-          advDesc: "خدمة تشخيص محددة النطاق والمخرجات خلال 5–7 أيام عمل، وتُدار عبر التواصل وتحديد النطاق قبل أي سداد.",
-          openAdvForm: "فتح نموذج طلب الاستشارة / الخدمة", waDirect: "تواصل واتساب مباشر",
-          crumbIntake: "الرئيسية / نماذج الطلب والبيانات", intakeTitle: "نماذج الطلب والبيانات",
-          intakeDesc: "اختر نوع الطلب (قالب، خدمة تدقيق، أو استشارة) واملأ الحقول. سيتم إرسال الطلب إلى بريد الإدارة تلقائياً.",
-          os1: "القسم الأول: بيانات العميل", os2: "القسم الثاني: نوع الطلب",
-          os3: "القسم الثالث: تفاصيل طلب القالب", os4: "القسم الرابع: تفاصيل خدمة التدقيق",
-          os5: "القسم الخامس: التسعير والدفع", os6: "القسم السادس: التسليم والاستلام",
-          os7: "القسم السابع: الموافقة والتوقيع",
-          ofName: "الاسم الكامل *", ofCompany: "اسم الشركة/المؤسسة", ofEmail: "البريد الإلكتروني *",
-          ofPhone: "رقم الهاتف/واتساب *", ofLocation: "الدولة/المدينة *", ofVat: "الرقم الضريبي (إن وجد)",
-          otTemplate: "قالب جاهز", otAudit: "خدمة تدقيق", otBoth: "الاثنان معاً (حزمة)",
-          ofTemplate: "اسم القالب المطلوب", ofTcode: "رقم/كود القالب", ofFileType: "نوع الملف",
-          ofLicense: "عدد النسخ/التراخيص", ofCustom: "هل تحتاج تخصيص؟",
-          ofDelivery: "مدة التسليم المطلوبة", ofNotes: "ملاحظات إضافية",
-          ofAuditType: "نوع التدقيق المطلوب", ofAuditScope: "نطاق العمل", ofAuditSize: "حجم العمل",
-          ofPeriod: "الفترة الزمنية المشمولة", from: "من", to: "إلى",
-          ofDocs: "المستندات المطلوبة منك", ofMeeting: "هل تحتاج اجتماع متابعة؟",
-          ofAuditDelivery: "مدة التسليم المطلوبة",
-          ofPriceTpl: "القالب (إن وجد)", ofPriceAudit: "خدمة التدقيق (إن وجدت)",
-          ofPriceCustom: "التخصيص الإضافي", ofPriceTotal: "الإجمالي",
-          ofPayment: "طريقة الدفع", ofTerms: "شروط الدفع",
-          ofDeliveryMethod: "طريقة التسليم", ofDeliveryEmail: "البريد الإلكتروني للتسليم",
-          ofInvoice: "هل تحتاج فاتورة ضريبية؟",
-          agreeText: "أقر أنا الموقع أدناه بأن البيانات المذكورة أعلاه صحيحة، وأوافق على شروط الخدمة وسياسة الاسترداد المنشورة على الموقع.",
-          ofSignName: "الاسم الكامل", ofSign: "التوقيع", ofSignDate: "التاريخ",
-          orderNote: "<strong>ملاحظات مهمة:</strong><br>1. جميع الأسعار قابلة للتغيير حسب نطاق العمل النهائي.<br>2. خدمة التدقيق تتطلب توقيع اتفاقية سرية (NDA) قبل بدء العمل.<br>3. القالب يُسلّم بصيغة نهائية غير قابلة للتعديل إلا بطلب تخصيص إضافي.<br>4. سياسة الاسترداد: يمكن الاسترداد خلال 7 أيام من الشراء إذا لم يتم تسليم الملف/الخدمة.<br>5. الأسعار لا تشمل الضرائب إن وجدت.",
-          submitOrder: "إرسال الطلب",
-          crumbFaq: "الرئيسية / الأسئلة الشائعة", faqTitle: "الأسئلة الشائعة",
-          faq1q: "كيف يتم الدفع للقوالب مقابل خدمات التدقيق؟",
-          faq1a: "القوالب الجاهزة تُشترى عبر رابط الدفع عند ربطه أو عبر نموذج البيانات، بينما تُدار خدمات التدقيق والتحليل والاستشارات بالتواصل وتحديد النطاق أولاً.",
-          faq2q: "هل تُرفع بيانات العملاء إلى خوادم خارجية؟",
-          faq2a: "لا؛ العمل مبني على نهج Local-First حيث تبقى الجداول والسجلات محلياً لدى المنشأة.",
-          crumbContact: "الرئيسية / التواصل", contactTitle: "التواصل",
-          emailDirect: "البريد المباشر", callDirect: "اتصال مباشر",
-          cLabelEmail: "البريد الإلكتروني", cLabelPhone: "رقم الجوال (اتصال / واتساب)",
-          other: "أخرى", no: "لا", yes: "نعم",
-          licSingle: "نسخة واحدة", licTeam: "ترخيص فريق (5 مستخدمين)", licEnt: "ترخيص مؤسسي",
-          dInstant: "فوري", d24h: "24 ساعة", d3d: "3 أيام", d1w: "أسبوع", d2w: "أسبوعان",
-          atFin: "تدقيق مالي", atInt: "تدقيق داخلي", atTax: "تدقيق ضريبي", atComp: "تدقيق امتثال",
-          asDocs: "مراجعة مستندات", asAcc: "مراجعة حسابات", asRisk: "تقييم مخاطر", asRep: "إعداد تقرير",
-          aszS: "صغير (أقل من 50 معاملة)", aszM: "متوسط (50-200)", aszL: "كبير (أكثر من 200)",
-          docBank: "كشف حساب", docInv: "فواتير", docCon: "عقود", docRec: "إيصالات",
-          pCard: "بطاقة ائتمان", pBank: "تحويل بنكي", pWallet: "محفظة إلكترونية",
-          tmFull: "دفع كامل عند الطلب", tmHalf: "50% مقدماً + 50% عند التسليم",
-          dmEmail: "بريد إلكتروني", dmLink: "رابط تحميل", dmPortal: "بوابة العملاء"
-        },
-        en: {
-          pageTitle: "VeriLedger Assurance — Deterministic Assurance",
-          navCatalog: "Templates", drawerTitle: "Platform Sections",
-          menuHome: "Home", menuAbout: "About Us", menuTemplates: "Digital Templates & Pricing",
-          menuServices: "Services", menuSectors: "Sector Audit Packs", menuGovernance: "Ledger & Privacy",
-          menuAdvisory: "Advisory & Audit Sprint", menuIntake: "Intake Forms", menuFaq: "FAQ", menuContact: "Contact",
-          requestBtn: "Request Template or Advisory",
-          badge: "Deterministic Assurance • Local-First • Append-Only",
-          heroTitle: "Independent framework for structured controls and evidence tracking.",
-          heroDesc: "VeriLedger Assurance provides deterministic Excel/CSV templates, sector audit packs, and Audit Sprint with Local-First privacy. Open any section from the drawer as a standalone view.",
-          footerExec: "Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI",
-          backHome: "Back to Home",
-          crumbAbout: "Home / About Us", aboutTitle: "About Us",
-          aboutDesc: "The platform combines over 21 years of hands-on internal audit, financial control, and compliance (ZATCA / VAT) experience with a Local-First, Append-Only methodology. Our tools organize review and documentation; they do not issue professional opinions or compliance certificates.",
-          crumbCatalog: "Home / Templates & Pricing", catalogTitle: "Digital Templates & Pricing",
-          catalogDesc: "Direct purchase is available through the payment link once activated, or you can submit the purchase request via the order form.",
-          tpl1Title: "Invoice Split Radar", tpl1Desc: "Pattern and risk check (including splitting invoices within 48 hours).",
-          tpl2Title: "Compliance Readiness Matrix", tpl2Desc: "Controls, evidence, responsibilities, and remediation plans (with Saudi ZATCA template).",
-          tpl3Title: "Production Cost & Variance Control", tpl3Desc: "Unit cost calculation, variance analysis, and industrial cross-reference.",
-          tpl4Title: "Full Digital Bundle", tpl4Old: "(was $256)",
-          tpl4Desc: "Includes all four products and allows a $621 upgrade to Audit Sprint per published terms.",
-          buyBtn: "Purchase Info",
-          crumbServices: "Home / Services", servicesTitle: "Services (5 Axes)",
-          servicesDesc: "Audit and analysis services are managed via a structured request to define scope, deliverables, and confidentiality before engagement.",
-          thAxis: "Axis", thScope: "Scope", thAction: "Action",
-          sv1t: "1. Audit & Compliance", sv1d: "Independent review of operations and tax/regulatory obligations.",
-          sv2t: "2. Governance", sv2d: "Authority matrices and append-only decision logs.",
-          sv3t: "3. Financial Statements & Analysis", sv3d: "Balance reconciliation, variances, and report consistency.",
-          sv4t: "4. Internal Controls", sv4d: "Preventive and detective control testing and segregation of duties.",
-          sv5t: "5. Cost Accounting", sv5d: "Cost centers, variance analysis, and cross-reference to the cost template.",
-          reqService: "Request Service",
-          crumbSectors: "Home / Sector Audit Packs", sectorsTitle: "Sector Audit Packs",
-          sectorsDesc: "Structured audit packs tailored by industry to support evidence documentation, variance tracking, and auditable local-first records.",
-          statusReady: "Ready to View",
-          pk1t: "Industrial Facilities Audit Pack", pk1p: "Scoped by Engagement", pk1d: "Organizes production, inventory, costing, procurement, maintenance, and workpapers (A–K) with cross-reference to Cost Variance ($69).",
-          pk2t: "Contracts & IPC Audit Pack", pk2d: "Reviews contracts, interim certificates, quantities, change orders, advances, retention, and executive summary.",
-          pk3t: "Commercial Enterprises Audit Pack", pk3p: "Scoped by Engagement", pk3d: "Structures procurement checks, stock counts, reconciliations, gross margins, and variance follow-up.",
-          pk4t: "Banking & FX Audit Pack", pk4p: "Scoped by Engagement", pk4d: "Structures reconciliations, authority limits, FX exposure logs, and compliance follow-up.",
-          packDetails: "Pack Details", buyDetails: "Request Purchase Info",
-          crumbGovernance: "Home / Ledger & Privacy", govTitle: "Ledger & Privacy",
-          govDesc: "Client ledgers remain in the local operating environment, and decision records are stored in append-only format to ensure auditability.",
-          govNotice: "<strong>Professional Notice:</strong> These templates and packs are tools for organizing review and documentation; they do not represent an executed professional audit, a compliance certificate, legal or tax advice, or an engineering judgment.",
-          crumbAdvisory: "Home / Advisory & Audit Sprint", advTitle: "Advisory & Audit Sprint — $790",
-          advDesc: "A scoped diagnostic engagement within 5–7 business days, managed through scoping and agreement before any payment.",
-          openAdvForm: "Open Advisory / Service Request Form", waDirect: "Direct WhatsApp",
-          crumbIntake: "Home / Intake Forms", intakeTitle: "Intake Forms",
-          intakeDesc: "Choose the request type (template, audit service, or advisory) and complete the fields. The request will be sent to management email automatically.",
-          os1: "Section 1: Customer Information", os2: "Section 2: Order Type",
-          os3: "Section 3: Template Request Details", os4: "Section 4: Audit Service Details",
-          os5: "Section 5: Pricing & Payment", os6: "Section 6: Delivery & Receipt",
-          os7: "Section 7: Approval & Signature",
-          ofName: "Full Name *", ofCompany: "Company / Organization", ofEmail: "Email Address *",
-          ofPhone: "Phone / WhatsApp *", ofLocation: "Country / City *", ofVat: "Tax Number (if any)",
-          otTemplate: "Ready Template", otAudit: "Audit Service", otBoth: "Both (Package)",
-          ofTemplate: "Template Name", ofTcode: "Template Code", ofFileType: "File Type",
-          ofLicense: "Number of Copies / Licenses", ofCustom: "Need Customization?",
-          ofDelivery: "Required Delivery Time", ofNotes: "Additional Notes",
-          ofAuditType: "Audit Type", ofAuditScope: "Scope of Work", ofAuditSize: "Work Volume",
-          ofPeriod: "Covered Period", from: "From", to: "To",
-          ofDocs: "Documents Required from You", ofMeeting: "Follow-up Meeting Needed?",
-          ofAuditDelivery: "Required Delivery Time",
-          ofPriceTpl: "Template (if any)", ofPriceAudit: "Audit Service (if any)",
-          ofPriceCustom: "Extra Customization", ofPriceTotal: "Total",
-          ofPayment: "Payment Method", ofTerms: "Payment Terms",
-          ofDeliveryMethod: "Delivery Method", ofDeliveryEmail: "Delivery Email",
-          ofInvoice: "Need Tax Invoice?",
-          agreeText: "I, the undersigned, confirm that the above information is accurate and agree to the Terms of Service and Refund Policy published on the website.",
-          ofSignName: "Full Name", ofSign: "Signature", ofSignDate: "Date",
-          orderNote: "<strong>Important Notes:</strong><br>1. All prices are subject to change based on final scope of work.<br>2. Audit service requires signing an NDA before starting.<br>3. Template is delivered in final, non-editable format unless extra customization is requested.<br>4. Refund Policy: refundable within 7 days of purchase if the file/service has not been delivered.<br>5. Prices exclude taxes if applicable.",
-          submitOrder: "Submit Order",
-          crumbFaq: "Home / FAQ", faqTitle: "FAQ",
-          faq1q: "How is payment handled for templates vs. audit services?",
-          faq1a: "Templates are purchased via the payment link once activated or through the intake form. Audit and advisory services are managed through scoping and communication first.",
-          faq2q: "Are client data uploaded to external servers?",
-          faq2a: "No. The workflow is Local-First; data and records remain at the client's premises.",
-          crumbContact: "Home / Contact", contactTitle: "Contact",
-          emailDirect: "Direct Email", callDirect: "Direct Call",
-          cLabelEmail: "Email", cLabelPhone: "Phone (Call / WhatsApp)",
-          other: "Other", no: "No", yes: "Yes",
-          licSingle: "Single Copy", licTeam: "Team License (5 users)", licEnt: "Enterprise License",
-          dInstant: "Instant", d24h: "24 Hours", d3d: "3 Days", d1w: "1 Week", d2w: "2 Weeks",
-          atFin: "Financial Audit", atInt: "Internal Audit", atTax: "Tax Audit", atComp: "Compliance Audit",
-          asDocs: "Document Review", asAcc: "Account Review", asRisk: "Risk Assessment", asRep: "Report Preparation",
-          aszS: "Small (under 50 transactions)", aszM: "Medium (50-200)", aszL: "Large (over 200)",
-          docBank: "Bank Statement", docInv: "Invoices", docCon: "Contracts", docRec: "Receipts",
-          pCard: "Credit Card", pBank: "Bank Transfer", pWallet: "E-Wallet",
-          tmFull: "Full Payment on Order", tmHalf: "50% Advance + 50% on Delivery",
-          dmEmail: "Email", dmLink: "Download Link", dmPortal: "Client Portal"
-        },
-        fr: {
-          pageTitle: "VeriLedger Assurance — Assurance Déterministe",
-          navCatalog: "Modèles", drawerTitle: "Sections de la plateforme",
-          menuHome: "Accueil", menuAbout: "À propos", menuTemplates: "Modèles & Tarifs",
-          menuServices: "Services", menuSectors: "Packs sectoriels", menuGovernance: "Journal & Confidentialité",
-          menuAdvisory: "Conseil & Audit Sprint", menuIntake: "Formulaires de demande", menuFaq: "FAQ", menuContact: "Contact",
-          requestBtn: "Demander un modèle ou conseil",
-          badge: "Assurance Déterministe • Local-First • Append-Only",
-          heroTitle: "Cadre indépendant pour le contrôle structuré et la traçabilité.",
-          heroDesc: "Modèles déterministes, packs sectoriels et Audit Sprint en mode Local-First. Ouvrez chaque section depuis le tiroir comme vue indépendante.",
-          footerExec: "Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI",
-          backHome: "Retour à l'accueil",
-          crumbAbout: "Accueil / À propos", aboutTitle: "À propos",
-          aboutDesc: "La plateforme combine plus de 21 ans d'expérience en audit interne, contrôle financier et conformité (ZATCA / TVA) avec une méthodologie Local-First et Append-Only. Nos outils organisent la revue et la documentation ; ils n'émettent ni opinion professionnelle ni certificat de conformité.",
-          crumbCatalog: "Accueil / Modèles & Tarifs", catalogTitle: "Modèles & Tarifs",
-          catalogDesc: "L'achat direct est disponible via le lien de paiement dès son activation, ou via le formulaire de demande.",
-          tpl1Title: "Radar de fractionnement de factures", tpl1Desc: "Détection de schémas et risques (y compris fractionnement sous 48h).",
-          tpl2Title: "Matrice de maturité de conformité", tpl2Desc: "Contrôles, preuves, responsabilités et plans de remédiation (avec modèle ZATCA Arabie Saoudite).",
-          tpl3Title: "Contrôle du coût de production et des écarts", tpl3Desc: "Calcul du coût unitaire, analyse des écarts et renvoi industriel.",
-          tpl4Title: "Pack numérique complet", tpl4Old: "(au lieu de $256)",
-          tpl4Desc: "Inclut les quatre produits et permet une mise à niveau de $621 vers Audit Sprint selon les conditions publiées.",
-          buyBtn: "Demander l'achat",
-          crumbServices: "Accueil / Services", servicesTitle: "Services (5 axes)",
-          servicesDesc: "Les services d'audit et d'analyse sont gérés via une demande structurée pour définir périmètre, livrables et confidentialité avant tout engagement.",
-          thAxis: "Axe", thScope: "Périmètre", thAction: "Action",
-          sv1t: "1. Audit & Conformité", sv1d: "Examen indépendant des opérations et obligations fiscales/réglementaires.",
-          sv2t: "2. Gouvernance", sv2d: "Matrices d'autorité et journaux de décisions append-only.",
-          sv3t: "3. États financiers & Analyse", sv3d: "Rapprochement des soldes, écarts et cohérence des rapports.",
-          sv4t: "4. Contrôles internes", sv4d: "Tests des contrôles préventifs et détectifs et séparation des tâches.",
-          sv5t: "5. Comptabilité analytique", sv5d: "Centres de coûts, analyse des écarts et renvoi au modèle Coûts.",
-          reqService: "Demander le service",
-          crumbSectors: "Accueil / Packs sectoriels", sectorsTitle: "Packs d'audit sectoriels",
-          sectorsDesc: "Packs d'audit structurés par secteur pour documenter les preuves, suivre les écarts et maintenir des registres locaux traçables.",
-          statusReady: "Prêt à consulter",
-          pk1t: "Pack d'audit industriel", pk1p: "Selon périmètre", pk1d: "Structure production, stocks, coûts, achats, maintenance et dossiers (A–K) avec renvoi au modèle Coûts ($69).",
-          pk2t: "Pack d'audit des marchés & décomptes", pk2d: "Contrôle des contrats, situations, quantités, avenants, avances, retenues de garantie et synthèse.",
-          pk3t: "Pack entreprises commerciales", pk3p: "Selon périmètre", pk3d: "Encadre achats, inventaires, rapprochements, marges brutes et suivi des écarts.",
-          pk4t: "Pack banque & change (FX)", pk4p: "Selon périmètre", pk4d: "Encadre rapprochements, délégations, journaux de change et suivi de conformité.",
-          packDetails: "Détails du pack", buyDetails: "Demander l'achat",
-          crumbGovernance: "Accueil / Journal & Confidentialité", govTitle: "Journal & Confidentialité",
-          govDesc: "Les registres clients restent dans l'environnement local, et les décisions sont conservées en format append-only pour garantir l'auditabilité.",
-          govNotice: "<strong>Avis professionnel :</strong> Ces modèles et packs sont des outils d'organisation de la revue et de la documentation ; ils ne constituent ni un audit professionnel exécuté, ni un certificat de conformité, ni un conseil juridique ou fiscal, ni un jugement d'ingénierie.",
-          crumbAdvisory: "Accueil / Conseil & Audit Sprint", advTitle: "Conseil & Audit Sprint — $790",
-          advDesc: "Mission de diagnostic encadrée avec livrables en 5–7 jours ouvrés, gérée par cadrage et accord avant tout paiement.",
-          openAdvForm: "Ouvrir le formulaire de demande de conseil / service", waDirect: "WhatsApp direct",
-          crumbIntake: "Accueil / Formulaires de demande", intakeTitle: "Formulaires de demande",
-          intakeDesc: "Choisissez le type de demande (modèle, service d'audit ou conseil) et remplissez les champs. La demande sera envoyée automatiquement à l'e-mail de la direction.",
-          os1: "Section 1 : Informations client", os2: "Section 2 : Type de commande",
-          os3: "Section 3 : Détails du modèle demandé", os4: "Section 4 : Détails du service d'audit",
-          os5: "Section 5 : Tarification & Paiement", os6: "Section 6 : Livraison & Réception",
-          os7: "Section 7 : Approbation & Signature",
-          ofName: "Nom complet *", ofCompany: "Société / Organisation", ofEmail: "Adresse e-mail *",
-          ofPhone: "Téléphone / WhatsApp *", ofLocation: "Pays / Ville *", ofVat: "Numéro fiscal (le cas échéant)",
-          otTemplate: "Modèle prêt", otAudit: "Service d'audit", otBoth: "Les deux (Forfait)",
-          ofTemplate: "Nom du modèle", ofTcode: "Code du modèle", ofFileType: "Type de fichier",
-          ofLicense: "Nombre de copies / licences", ofCustom: "Besoin de personnalisation ?",
-          ofDelivery: "Délai de livraison requis", ofNotes: "Notes supplémentaires",
-          ofAuditType: "Type d'audit", ofAuditScope: "Portée des travaux", ofAuditSize: "Volume de travail",
-          ofPeriod: "Période couverte", from: "Du", to: "Au",
-          ofDocs: "Documents requis de votre part", ofMeeting: "Réunion de suivi nécessaire ?",
-          ofAuditDelivery: "Délai de livraison requis",
-          ofPriceTpl: "Modèle (le cas échéant)", ofPriceAudit: "Service d'audit (le cas échéant)",
-          ofPriceCustom: "Personnalisation supplémentaire", ofPriceTotal: "Total",
-          ofPayment: "Mode de paiement", ofTerms: "Conditions de paiement",
-          ofDeliveryMethod: "Mode de livraison", ofDeliveryEmail: "E-mail de livraison",
-          ofInvoice: "Besoin d'une facture fiscale ?",
-          agreeText: "Je, soussigné(e), confirme que les informations ci-dessus sont exactes et accepte les Conditions d'utilisation et la Politique de remboursement publiées sur le site.",
-          ofSignName: "Nom complet", ofSign: "Signature", ofSignDate: "Date",
-          orderNote: "<strong>Notes importantes :</strong><br>1. Tous les prix sont susceptibles de changer selon la portée finale des travaux.<br>2. Le service d'audit nécessite la signature d'un NDA avant le début.<br>3. Le modèle est livré dans un format final non modifiable, sauf personnalisation supplémentaire.<br>4. Politique de remboursement : remboursable sous 7 jours après l'achat si le fichier/service n'a pas été livré.<br>5. Les prix n'incluent pas les taxes le cas échéant.",
-          submitOrder: "Envoyer la commande",
-          crumbFaq: "Accueil / FAQ", faqTitle: "FAQ",
-          faq1q: "Comment se déroule le paiement des modèles vs services d'audit ?",
-          faq1a: "Les modèles s'achètent via le lien de paiement dès son activation ou via le formulaire de demande. Les services d'audit et de conseil sont gérés par cadrage et communication au préalable.",
-          faq2q: "Les données clients sont-elles téléversées sur des serveurs externes ?",
-          faq2a: "Non. L'approche est Local-First ; les données et registres restent chez le client.",
-          crumbContact: "Accueil / Contact", contactTitle: "Contact",
-          emailDirect: "E-mail direct", callDirect: "Appel direct",
-          cLabelEmail: "E-mail", cLabelPhone: "Téléphone (appel / WhatsApp)",
-          other: "Autre", no: "Non", yes: "Oui",
-          licSingle: "Copie unique", licTeam: "Licence équipe (5 utilisateurs)", licEnt: "Licence entreprise",
-          dInstant: "Immédiat", d24h: "24 heures", d3d: "3 jours", d1w: "1 semaine", d2w: "2 semaines",
-          atFin: "Audit financier", atInt: "Audit interne", atTax: "Audit fiscal", atComp: "Audit de conformité",
-          asDocs: "Revue documentaire", asAcc: "Revue des comptes", asRisk: "Évaluation des risques", asRep: "Préparation du rapport",
-          aszS: "Petit (moins de 50 transactions)", aszM: "Moyen (50-200)", aszL: "Grand (plus de 200)",
-          docBank: "Relevé bancaire", docInv: "Factures", docCon: "Contrats", docRec: "Reçus",
-          pCard: "Carte de crédit", pBank: "Virement bancaire", pWallet: "Portefeuille électronique",
-          tmFull: "Paiement intégral à la commande", tmHalf: "50% d'avance + 50% à la livraison",
-          dmEmail: "E-mail", dmLink: "Lien de téléchargement", dmPortal: "Portail client"
-        }
-      };
-
-      let currentLang = localStorage.getItem("vl_lang") || "ar";
-
-      function applyLanguage(lang) {
-        if (!DICT[lang]) lang = "ar";
-        currentLang = lang;
-        localStorage.setItem("vl_lang", lang);
-        const dict = DICT[lang];
-        document.documentElement.lang = lang;
-        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-        document.title = dict.pageTitle || "VeriLedger Assurance";
-        document.querySelectorAll("[data-i18n]").forEach(el => {
-          const k = el.dataset.i18n;
-          if (dict[k]) el.innerHTML = dict[k];
-        });
-        document.querySelectorAll(".lang-switch button").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
-        const lf = document.getElementById("formLangField");
-        if (lf) lf.value = lang;
-      }
+      const routes = ["home","about","catalog","services","sectors","governance","advisory","faq","contact"];
+      const openBtn = document.getElementById("openDrawerBtn");
+      const closeBtn = document.getElementById("closeDrawerBtn");
+      const backdrop = document.getElementById("drawerBackdrop");
+      const drawer = document.getElementById("sideDrawer");
 
       function showRoute(route, updateHash = true) {
         const target = routes.includes(route) ? route : "home";
@@ -919,100 +413,25 @@
         if (updateHash && location.hash !== "#" + target) history.pushState(null, "", "#" + target);
         window.scrollTo({ top: 0, behavior: "instant" });
       }
-
-      function openDrawer() { document.getElementById("drawerBackdrop").hidden = false; document.getElementById("sideDrawer").hidden = false; document.getElementById("openDrawerBtn").setAttribute("aria-expanded", "true"); }
-      function closeDrawer() { document.getElementById("drawerBackdrop").hidden = true; document.getElementById("sideDrawer").hidden = true; document.getElementById("openDrawerBtn").setAttribute("aria-expanded", "false"); }
+      function openDrawer() { backdrop.hidden = false; drawer.hidden = false; openBtn.setAttribute("aria-expanded", "true"); }
+      function closeDrawer() { backdrop.hidden = true; drawer.hidden = true; openBtn.setAttribute("aria-expanded", "false"); }
 
       document.querySelectorAll("[data-route]").forEach(el => {
         el.addEventListener("click", e => {
           e.preventDefault();
-          const preset = el.dataset.presetTemplate;
-          if (preset) {
-            const sel = document.getElementById("templateSelect");
-            if (sel) {
-              const exists = [...sel.options].some(o => o.value === preset || o.text === preset);
-              if (!exists) {
-                const opt = document.createElement("option");
-                opt.value = preset; opt.textContent = preset; sel.appendChild(opt);
-              }
-              sel.value = preset;
-            }
-          }
           showRoute(el.dataset.route, true);
           closeDrawer();
         });
       });
-
       window.addEventListener("hashchange", () => showRoute(location.hash.replace("#", ""), false));
-      document.getElementById("openDrawerBtn").addEventListener("click", openDrawer);
-      document.getElementById("closeDrawerBtn").addEventListener("click", closeDrawer);
-      document.getElementById("drawerBackdrop").addEventListener("click", closeDrawer);
+      openBtn.addEventListener("click", openDrawer);
+      closeBtn.addEventListener("click", closeDrawer);
+      backdrop.addEventListener("click", closeDrawer);
       document.addEventListener("keydown", e => { if (e.key === "Escape") closeDrawer(); });
-      document.querySelectorAll(".lang-switch button").forEach(btn => btn.addEventListener("click", () => applyLanguage(btn.dataset.lang)));
 
-      applyLanguage(currentLang);
       const initial = location.hash.replace("#", "");
       showRoute(routes.includes(initial) ? initial : "home", false);
     })();
-
-    /* ===== 2) Auto total ===== */
-    function calcTotal() {
-      const t = parseFloat(document.getElementById("price_template").value) || 0;
-      const a = parseFloat(document.getElementById("price_audit").value) || 0;
-      const c = parseFloat(document.getElementById("price_custom").value) || 0;
-      document.getElementById("price_total").value = (t + a + c).toFixed(2);
-    }
-
-    /* ===== 3) Submit full order (Web3Forms) ===== */
-    async function submitFullOrder(e) {
-      e.preventDefault();
-      const form = e.target;
-      const statusEl = document.getElementById("orderStatus");
-      const lang = (localStorage.getItem("vl_lang") || "ar");
-
-      // If access_key is placeholder → fallback to mailto
-      const accessKey = form.querySelector('input[name="access_key"]').value;
-      const formData = new FormData(form);
-
-      if (!accessKey || accessKey === "ضع_مفتاح_Web3Forms_هنا") {
-        // Fallback: mailto
-        const lines = [];
-        for (const [k, v] of formData.entries()) {
-          if (v && String(v).trim() !== "") lines.push(k + ": " + v);
-        }
-        const body = lines.join("\n");
-        const subject = "New Order — VeriLedger Assurance";
-        window.location.href = "mailto:esamalgaradi1@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-        statusEl.style.color = "#0369A1";
-        statusEl.textContent = lang === "ar" ? "تم فتح برنامج البريد..." : lang === "en" ? "Opening your mail client..." : "Ouverture de votre messagerie...";
-        return false;
-      }
-
-      // Web3Forms
-      formData.append("access_key", accessKey);
-      statusEl.style.color = "#0369A1";
-      statusEl.textContent = lang === "ar" ? "جارٍ الإرسال..." : lang === "en" ? "Sending..." : "Envoi en cours...";
-
-      try {
-        const res = await fetch("https://api.web3forms.com/submit", {
-          method: "POST",
-          body: formData
-        });
-        const json = await res.json();
-        if (json.success) {
-          statusEl.style.color = "#059669";
-          statusEl.textContent = lang === "ar" ? "✅ تم إرسال طلبك بنجاح. سنتواصل معك قريباً." : lang === "en" ? "✅ Your request was sent successfully. We'll contact you shortly." : "✅ Votre demande a été envoyée avec succès. Nous vous contacterons bientôt.";
-          form.reset();
-        } else {
-          statusEl.style.color = "#DC2626";
-          statusEl.textContent = lang === "ar" ? "❌ فشل الإرسال: " + (json.message || "خطأ غير معروف") : lang === "en" ? "❌ Send failed: " + (json.message || "Unknown error") : "❌ Échec de l'envoi : " + (json.message || "Erreur inconnue");
-        }
-      } catch (err) {
-        statusEl.style.color = "#DC2626";
-        statusEl.textContent = lang === "ar" ? "❌ خطأ في الاتصال. تحقق من الإنترنت." : lang === "en" ? "❌ Connection error. Check your network." : "❌ Erreur de connexion. Vérifiez le réseau.";
-      }
-      return false;
-    }
   </script>
 </body>
 </html>
