@@ -157,10 +157,11 @@
     footer { border-top: 1px solid var(--border); padding: 24px 0; color: var(--muted); font-size: 0.88rem; background: var(--surface); }
     .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 
-    @media (max-width: 520px) {
-      .brand { font-size: 0.82rem; }
-      .header-actions .btn-primary { padding: 7px 9px; font-size: 0.76rem; }
-      .lang-switch button { padding: 5px 6px; font-size: 0.69rem; }
+        @media (max-width: 520px) {
+      .brand { max-width: 112px; font-size: 0.78rem; }
+      .brand-mark { width: 30px; height: 30px; }
+      .header-actions .btn-primary { padding: 7px 9px; font-size: 0.75rem; }
+      .lang-switch button { padding: 5px 6px; font-size: 0.68rem; }
       .hero-panel { padding: 24px 18px; }
       .actions .btn { flex: 1 1 auto; }
     }
@@ -336,37 +337,97 @@
         <div class="section-kicker">SECTOR PACKS</div>
         <h2>حقائب التدقيق حسب القطاع</h2>
         <p class="lead">نقدّم حقائب تدقيق منظمة حسب طبيعة النشاط لمساعدة فرق المالية والرقابة على توثيق العينات، تتبع الفروقات، وبناء سجلات متابعة قابلة للإسناد. ما يميّزنا هو الفصل الصارم بين التوثيق الحتمي والاجتهاد الفني، مع بقاء البيانات محلياً (Local-First) وحفظ القرارات في سجل إلحاقي (Append-Only).</p>
-        <div class="cards-grid">
+                <div class="cards-grid">
           <article class="info-card accent-gold">
             <span class="status-pill">جاهز للعرض</span>
             <h3>حقيبة تدقيق المنشآت الصناعية</h3>
             <div class="price-tag">يُحدّد حسب النطاق</div>
             <p>تنظّم دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك) مع إحالة لقالب التكلفة ($69).</p>
-            <div class="card-actions"><a class="btn btn-primary" href="#intake" data-route="intake" data-preset-template="حقيبة تدقيق المنشآت الصناعية — يُحدّد حسب النطاق">طلب تفاصيل الشراء</a></div>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="./packs/industrial-audit.html">تفاصيل الحقيبة</a>
+              <a class="btn btn-primary" href="#intake" data-pay-key="industrialPack" data-preset-template="حقيبة تدقيق المنشآت الصناعية — يُحدّد حسب النطاق">طلب تفاصيل الشراء</a>
+            </div>
           </article>
+
           <article class="info-card">
             <span class="status-pill">جاهز للعرض</span>
             <h3>حقيبة تدقيق المقاولات</h3>
             <div class="price-tag">$79</div>
             <p>مراجعة العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة والاحتجاز ولوحة الملخص.</p>
-            <div class="card-actions"><a class="btn btn-primary" href="#intake" data-route="intake" data-preset-template="حقيبة تدقيق المقاولات — $79">طلب تفاصيل الشراء</a></div>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="./packs/contracts-audit.html">تفاصيل الحقيبة</a>
+              <a class="btn btn-primary" href="#intake" data-pay-key="contractsAudit79" data-preset-template="حقيبة تدقيق المقاولات — $79">طلب تفاصيل الشراء</a>
+            </div>
           </article>
+
           <article class="info-card">
             <span class="status-pill">جاهز للعرض</span>
             <h3>حقيبة المنشآت التجارية</h3>
             <div class="price-tag">يُحدّد حسب النطاق</div>
             <p>تنظيم فحص المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات.</p>
-            <div class="card-actions"><a class="btn btn-outline" href="#intake" data-route="intake" data-preset-template="حقيبة المنشآت التجارية — يُحدّد حسب النطاق">طلب تفاصيل الشراء</a></div>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="./packs/commercial-audit.html">تفاصيل الحقيبة</a>
+              <a class="btn btn-outline" href="#intake" data-pay-key="commercialPack" data-preset-template="حقيبة المنشآت التجارية — يُحدّد حسب النطاق">طلب تفاصيل الشراء</a>
+            </div>
+              <script>
+    const PAYMENT_LINKS = {
+      invoiceSplit49: "",
+      compliance59: "",
+      costVariance69: "",
+      contractsAudit79: "",
+      fullBundle169: "",
+      commercialPack: "",
+      industrialPack: "",
+      bankingFxPack: ""
+    };
+
+    function bindPaymentButtons() {
+      document.querySelectorAll("[data-pay-key]").forEach((btn) => {
+        const key = btn.dataset.payKey;
+        const url = (PAYMENT_LINKS[key] || "").trim();
+        if (url) {
+          btn.href = url;
+          btn.target = "_blank";
+          btn.rel = "noopener";
+          return;
+        }
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          const preset = btn.dataset.presetTemplate || key;
+          const sel = document.getElementById("templateSelect");
+          if (sel) {
+            const exists = [...sel.options].some((o) => o.value === preset);
+            if (!exists) {
+              const opt = document.createElement("option");
+              opt.value = preset;
+              opt.textContent = preset;
+              sel.appendChild(opt);
+            }
+            sel.value = preset;
+          }
+          if (location.hash !== "#intake") {
+            location.hash = "#intake";
+          } else {
+            window.dispatchEvent(new HashChangeEvent("hashchange"));
+          }
+        });
+      });
+    }
+    document.addEventListener("DOMContentLoaded", bindPaymentButtons);
+  </script>
           </article>
+
           <article class="info-card">
             <span class="status-pill">جاهز للعرض</span>
             <h3>حقيبة المصارف ومنشآت الصرافة</h3>
             <div class="price-tag">يُحدّد حسب النطاق</div>
             <p>تنظيم فحص المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال.</p>
-            <div class="card-actions"><a class="btn btn-outline" href="#intake" data-route="intake" data-preset-template="حقيبة المصارف ومنشآت الصرافة — يُحدّد حسب النطاق">طلب تفاصيل الشراء</a></div>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="./packs/banking-fx-audit.html">تفاصيل الحقيبة</a>
+              <a class="btn btn-outline" href="#intake" data-pay-key="bankingFxPack" data-preset-template="حقيبة المصارف ومنشآت الصرافة — يُحدّد حسب النطاق">طلب تفاصيل الشراء</a>
+            </div>
           </article>
         </div>
-      </div>
     </section>
 
     <!-- 6. السجل والخصوصية -->
