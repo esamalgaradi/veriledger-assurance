@@ -63,5 +63,135 @@
       <span>Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI</span>
     </footer>
   </div>
+  <script>
+  (function () {
+    const params = new URLSearchParams(location.search);
+    const lang = ["ar", "en", "fr"].includes((params.get("lang") || "").toLowerCase())
+      ? params.get("lang").toLowerCase()
+      : (["ar", "en", "fr"].includes((localStorage.getItem("vl_lang") || "").toLowerCase())
+          ? localStorage.getItem("vl_lang").toLowerCase()
+          : "ar");
+
+    localStorage.setItem("vl_lang", lang);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+    const UI = {
+      en: {
+        back: "← Back to Sector Packs",
+        buy: "Request Purchase Info",
+        whatsapp: "WhatsApp",
+        pricingPrefix: "Pricing: ",
+        scopeTitle: "2. Scope Boundaries",
+        inc: "Includes:",
+        incText: "Workpaper structure, field dictionary, and local-first checklists.",
+        exc: "Excludes:",
+        excText: "On-site engineering inspection, legal arbitration, or statutory certification.",
+        noticeLabel: "Professional Notice:",
+        noticeText: "This pack organizes review documentation and does not constitute a formal assurance opinion.",
+        axes: {
+          "أ. الإنتاج والتكاليف": ["A. Production & Costing", "Tracks work orders, variances, and cross-references Cost Variance ($69)."],
+          "ب. المخزون والجرد": ["B. Inventory & Counts", "Reconciles book vs. physical balances and variance handling."],
+          "ج. المشتريات والموردين": ["C. Procurement & Vendors", "Checks PO sequence, receiving, and invoice splitting."],
+          "د. الصيانة والأصول": ["D. Maintenance & Assets", "Documents equipment downtime, service contracts, and capitalization."],
+          "أ. العقود والملحقات": ["A. Contracts & Addenda", "Matches clauses, schedules, penalties, and obligations."],
+          "ب. المستخلصات والكميات": ["B. IPCs & Quantities", "Compares completed work against approved certificates and prior payments."],
+          "ج. أوامر التغيير": ["C. Change Orders", "Documents justifications, pricing, and approval authorities."],
+          "د. الدفعات المقدمة والاحتجاز": ["D. Advances & Retention", "Tracks recovery, guarantees, and release conditions."],
+          "أ. المشتريات والموردون": ["A. Purchasing & Vendors", "Flags split invoices, approvals, and PO matching."],
+          "ب. الجرد والمخزون": ["B. Stock & Shrinkage", "Tracks inventory variances, damaged goods, and returns."],
+          "ج. التسويات والصناديق": ["C. Reconciliations & Cash", "Matches receivables, POS totals, and petty cash."],
+          "د. الهوامش والأسعار": ["D. Margins & Pricing", "Reviews discount deviations, promotions, and net margins."],
+          "أ. المطابقات والعملات": ["A. FX & Reconciliations", "Matches cash positions, FX rates, and revaluation gaps."],
+          "ب. حدود الصلاحيات": ["B. Authority Limits", "Reviews transfer approvals, daily caps, and segregation of duties."],
+          "ج. الحوالات والتسويات": ["C. Transfers & Settlement", "Tracks pending items, reversals, and clearing delays."],
+          "د. سجلات الامتثال": ["D. Compliance Logs", "Documents exceptions, audit notes, and remediation trails."]
+        }
+      },
+      fr: {
+        back: "← Retour aux packs sectoriels",
+        buy: "Demander l'achat",
+        whatsapp: "WhatsApp",
+        pricingPrefix: "Tarif : ",
+        scopeTitle: "2. Limites du périmètre",
+        inc: "Inclus :",
+        incText: "Structure des feuilles de travail, dictionnaire de champs et contrôles locaux.",
+        exc: "Exclus :",
+        excText: "Inspection technique sur site, arbitrage juridique ou attestation légale.",
+        noticeLabel: "Avis professionnel :",
+        noticeText: "Ce pack organise la documentation de contrôle et ne constitue pas une opinion d'audit formelle.",
+        axes: {
+          "أ. الإنتاج والتكاليف": ["A. Production & Coûts", "Suit les ordres, écarts et renvoie au modèle Coûts ($69)."],
+          "ب. المخزون والجرد": ["B. Stocks & Inventaires", "Rapproche soldes comptables, physiques et écarts."],
+          "ج. المشتريات والموردين": ["C. Achats & Fournisseurs", "Vérifie séquences BC, réceptions et fractionnement de factures."],
+          "د. الصيانة والأصول": ["D. Maintenance & Actifs", "Trace pannes, contrats de maintenance et immobilisations."],
+          "أ. العقود والملحقات": ["A. Contrats & Avenants", "Vérifie clauses, délais, pénalités et obligations."],
+          "ب. المستخلصات والكميات": ["B. Situations & Quantités", "Compare l'avancement réel aux situations validées."],
+          "ج. أوامر التغيير": ["C. Avenants", "Documente justifications, chiffrage et validations."],
+          "د. الدفعات المقدمة والاحتجاز": ["D. Avances & Retenues", "Suit remboursements, garanties et libérations."],
+          "أ. المشتريات والموردون": ["A. Achats & Fournisseurs", "Détecte fractionnements, validations et rapprochements BC."],
+          "ب. الجرد والمخزون": ["B. Stocks & Démarque", "Suit écarts d'inventaire, casses et retours."],
+          "ج. التسويات والصناديق": ["C. Rapprochements & Caisse", "Contrôle créances, encaissements et fonds de caisse."],
+          "د. الهوامش والأسعار": ["D. Marges & Tarifs", "Analyse remises, promotions et marge nette."],
+          "أ. المطابقات والعملات": ["A. Change & Rapprochements", "Rapproche positions, cours de change et écarts."],
+          "ب. حدود الصلاحيات": ["B. Limites d'autorisation", "Contrôle signatures, plafonds et séparation des tâches."],
+          "ج. الحوالات والتسويات": ["C. Virements & Règlements", "Suit suspens, annulations et délais de compensation."],
+          "د. سجلات الامتثال": ["D. Journaux de conformité", "Documente exceptions, remarques et plans d'action."]
+        }
+      }
+    };
+
+    if (lang === "ar") return;
+    const d = UI[lang];
+    const links = document.querySelectorAll(".top-bar a");
+    if (links[0]) { links[0].textContent = d.back; links[0].href = `../index.html?lang=${lang}#sectors`; }
+    if (links[1]) { links[1].textContent = d.buy; links[1].href = `../index.html?lang=${lang}#intake`; }
+    if (links[2]) links[2].textContent = d.whatsapp;
+
+    const h1 = document.querySelector("h1");
+    const heroP = document.querySelector(".hero p");
+    const priceDiv = document.querySelector(".hero > div:last-child");
+    const h2List = document.querySelectorAll("h2");
+    if (h2List[0]) h2List[0].textContent = lang === "en" ? "1. Review & Documentation Pillars" : "1. Axes de contrôle et documentation";
+    if (h2List[1]) h2List[1].textContent = d.scopeTitle;
+
+    const path = location.pathname;
+    if (path.includes("industrial-audit")) {
+      if (h1) h1.textContent = lang === "en" ? "Industrial Facilities Audit Pack" : "Pack d'audit industriel";
+      if (heroP) heroP.textContent = lang === "en" ? "Organizes production, inventory, costing, procurement, maintenance, and workpapers (A–K) in a local-first append-only workflow." : "Structure production, stocks, coûts, achats, maintenance et dossiers (A–K) en mode local-first append-only.";
+      if (priceDiv) priceDiv.textContent = lang === "en" ? "Pricing: Scoped by Engagement (Status: Ready to View)" : "Tarif : Selon périmètre (Statut : Prêt à consulter)";
+    } else if (path.includes("contracts-audit")) {
+      if (h1) h1.textContent = lang === "en" ? "Contracts & IPC Audit Pack" : "Pack d'audit des marchés & décomptes";
+      if (heroP) heroP.textContent = lang === "en" ? "Framework for reviewing contracts, IPCs, quantities, change orders, advances, and retention." : "Cadre de contrôle des contrats, situations, quantités, avenants, avances et retenues.";
+      if (priceDiv) priceDiv.textContent = lang === "en" ? "Pricing: $79 (Status: Ready to Request)" : "Tarif : $79 (Statut : Prêt à commander)";
+    } else if (path.includes("commercial-audit")) {
+      if (h1) h1.textContent = lang === "en" ? "Commercial Enterprises Audit Pack" : "Pack entreprises commerciales";
+      if (heroP) heroP.textContent = lang === "en" ? "Structures purchasing reviews, inventory counts, reconciliations, margins, and variance follow-up." : "Encadre achats, inventaires, rapprochements, marges et suivi des écarts.";
+      if (priceDiv) priceDiv.textContent = lang === "en" ? "Pricing: Scoped by Engagement (Status: Ready to View)" : "Tarif : Selon périmètre (Statut : Prêt à consulter)";
+    } else if (path.includes("banking-fx-audit")) {
+      if (h1) h1.textContent = lang === "en" ? "Banking & FX Audit Pack" : "Pack banque & change (FX)";
+      if (heroP) heroP.textContent = lang === "en" ? "Structures reconciliations, authority limits, transfer logs, and compliance follow-up." : "Encadre rapprochements, délégations, journaux et suivi de conformité.";
+      if (priceDiv) priceDiv.textContent = lang === "en" ? "Pricing: Scoped by Engagement (Status: Ready to View)" : "Tarif : Selon périmètre (Statut : Prêt à consulter)";
+    }
+
+    document.querySelectorAll(".grid .card").forEach((card) => {
+      const strong = card.querySelector("strong");
+      const p = card.querySelector("p");
+      const key = strong ? strong.textContent.trim() : "";
+      if (d.axes[key]) {
+        strong.textContent = d.axes[key][0];
+        if (p) p.textContent = d.axes[key][1];
+      }
+    });
+
+    const lis = document.querySelectorAll("ul li");
+    if (lis[0]) lis[0].innerHTML = `<strong>${d.inc}</strong> ${d.incText}`;
+    if (lis[1]) lis[1].innerHTML = `<strong>${d.exc}</strong> ${d.excText}`;
+
+    const notice = document.querySelector(".notice");
+    if (notice) notice.innerHTML = `<strong>${d.noticeLabel}</strong> ${d.noticeText}`;
+  })();
+</script>
+
 </body>
 </html>
