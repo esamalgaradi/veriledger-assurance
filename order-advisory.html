@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>طلب استشارة — VeriLedger Assurance</title>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:#F8FAFC;color:#0F172A;margin:0;padding:20px;line-height:1.7;}
+    .wrap{max-width:860px;margin:0 auto;background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:26px;}
+    h1{color:#0369A1;font-size:1.6rem;margin-bottom:6px;}
+    .sub{color:#64748B;font-size:.92rem;margin-bottom:20px;}
+    .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:8px;}
+    .btn{display:inline-flex;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid #E2E8F0;background:#fff;color:#0F172A;}
+    .sec{font-weight:800;color:#0369A1;margin:20px 0 8px;border-bottom:2px solid #E2E8F0;padding-bottom:6px;font-size:1rem;}
+    table{width:100%;border-collapse:collapse;font-size:.9rem;}
+    th,td{border:1px solid #E2E8F0;padding:8px 10px;text-align:start;}
+    th{background:#F8FAFC;width:38%;font-weight:700;}
+    input,select,textarea{width:100%;padding:8px 10px;border:1px solid #CBD5E1;border-radius:8px;font:inherit;font-size:.9rem;}
+    textarea{min-height:70px;resize:vertical;}
+    .total{background:#FEF3C7;font-weight:800;}
+    .note{font-size:.78rem;color:#64748B;background:#F8FAFC;border-inline-start:3px solid #94A3B8;padding:10px 12px;border-radius:6px;margin-top:14px;}
+    .submit{width:100%;padding:13px;border:none;border-radius:10px;background:#0284C7;color:#fff;font-size:1rem;font-weight:800;cursor:pointer;margin-top:16px;}
+    #status{text-align:center;font-weight:700;margin-top:12px;}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn" href="index.html">← العودة للرئيسية</a>
+    <a class="btn" href="index.html#advisory">Audit Sprint</a>
+  </div>
+  <h1>طلب استشارة</h1>
+  <div class="sub">نموذج مستقل لطلب استشارة (Audit Sprint، بالساعة، أو نطاق مخصص).</div>
+
+  <form id="advForm">
+    <input type="hidden" name="access_key" value="ضع_مفتاح_Web3Forms_هنا" />
+    <input type="hidden" name="subject" value="New Advisory Request — VeriLedger Assurance" />
+    <input type="hidden" name="from_name" value="VeriLedger Assurance" />
+    <input type="hidden" name="form_type" value="advisory_request" />
+
+    <div class="sec">1. بيانات مقدم الطلب</div>
+    <table>
+      <tr><th>الاسم الكامل *</th><td><input required name="fullname"></td></tr>
+      <tr><th>المنصب / الصفة</th><td><input name="role"></td></tr>
+      <tr><th>الجهة / الشركة</th><td><input name="company"></td></tr>
+      <tr><th>البريد الإلكتروني *</th><td><input type="email" required name="email"></td></tr>
+      <tr><th>رقم الهاتف / واتساب *</th><td><input required name="phone"></td></tr>
+      <tr><th>الدولة / المدينة *</th><td><input required name="location"></td></tr>
+    </table>
+
+    <div class="sec">2. نوع الاستشارة</div>
+    <table>
+      <tr><th>نوع الاستشارة *</th><td>
+        <select required name="advisory_type" id="advType">
+          <option value="">— اختر —</option>
+          <option data-price="790">Audit Sprint (5-7 أيام) — $790</option>
+          <option data-price="150">استشارة بالساعة (60 دقيقة) — $150</option>
+          <option data-price="250">استشارة مكثفة (نصف يوم) — $250</option>
+          <option data-price="0">نطاق مخصص (تسعير حسب النطاق)</option>
+        </select>
+      </td></tr>
+      <tr><th>المجال</th><td>
+        <select name="domain">
+          <option>المراجعة الداخلية</option>
+          <option>الضوابط الرقابية</option>
+          <option>الامتثال الضريبي (ZATCA / VAT)</option>
+          <option>الحوكمة ومصفوفات الصلاحيات</option>
+          <option>القوائم المالية والتحليل</option>
+          <option>محاسبة التكاليف</option>
+          <option>مخاطر الاحتيال وتقسيم الفواتير</option>
+          <option>أخرى</option>
+        </select>
+      </td></tr>
+      <tr><th>السعر التقديري</th><td><input readonly id="price" name="price" value="0"> USD</td></tr>
+      <tr class="total"><th>الإجمالي</th><td><input readonly id="total" name="total" value="0"> USD</td></tr>
+    </table>
+
+    <div class="sec">3. وصف الهدف والحدود</div>
+    <table>
+      <tr><th>الهدف الرئيسي *</th><td><textarea required name="goal" placeholder="صف المشكلة أو الهدف دون بيانات سرية"></textarea></td></tr>
+      <tr><th>الأسئلة المحددة</th><td><textarea name="questions" placeholder="ما الأسئلة التي تريد الإجابة عليها؟"></textarea></td></tr>
+      <tr><th>الوقت المطلوب</th><td>
+        <select name="timeline"><option>خلال أسبوع</option><option>خلال أسبوعين</option><option>خلال شهر</option><option>مرن</option></select>
+      </td></tr>
+      <tr><th>طريقة الاجتماع</th><td>
+        <select name="meeting_mode"><option>عن بُعد (Zoom / Teams)</option><option>حضوري (حسب الاتفاق)</option><option>هاتفي</option></select>
+      </td></tr>
+      <tr><th>هل تحتاج NDA؟</th><td>
+        <label><input type="radio" name="nda" value="yes" checked> نعم</label>
+        <label><input type="radio" name="nda" value="no"> لا</label>
+      </td></tr>
+    </table>
+
+    <div class="note">
+      <strong>ملاحظات:</strong> تُدار الاستشارات على مراحل: (1) جلسة تحديد النطاق، (2) توقيع NDA، (3) التنفيذ، (4) تقرير تنفيذي + جلسة عرض. الدفع: 50% مقدماً + 50% عند التسليم.
+    </div>
+
+    <button class="submit" type="submit">إرسال طلب الاستشارة</button>
+    <div id="status"></div>
+  </form>
+</div>
+
+<script>
+  const sel = document.getElementById("advType");
+  const priceEl = document.getElementById("price");
+  const totalEl = document.getElementById("total");
+  function updatePrice() {
+    const opt = sel.options[sel.selectedIndex];
+    const p = opt ? (opt.dataset.price || 0) : 0;
+    priceEl.value = p;
+    totalEl.value = p;
+  }
+  sel.addEventListener("change", updatePrice);
+  updatePrice();
+
+  document.getElementById("advForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+    const form = e.target;
+    const status = document.getElementById("status");
+    const key = form.querySelector('input[name="access_key"]').value;
+    const fd = new FormData(form);
+    status.style.color = "#0369A1";
+    status.textContent = "جارٍ الإرسال...";
+    if (!key || key === "ضع_مفتاح_Web3Forms_هنا") {
+      const lines = [];
+      for (const [k,v] of fd.entries()) if (v) lines.push(k + ": " + v);
+      window.location.href = "mailto:esamalgaradi1@gmail.com?subject=" + encodeURIComponent("Advisory Request") + "&body=" + encodeURIComponent(lines.join("\n"));
+      status.style.color = "#0369A1";
+      status.textContent = "تم فتح البريد...";
+      return;
+    }
+    try {
+      const r = await fetch("https://api.web3forms.com/submit", { method: "POST", body: fd });
+      const j = await r.json();
+      if (j.success) {
+        status.style.color = "#059669";
+        status.textContent = "✅ تم إرسال طلب الاستشارة بنجاح. سنراسلك خلال 24 ساعة.";
+        form.reset();
+      } else {
+        status.style.color = "#DC2626";
+        status.textContent = "❌ فشل الإرسال: " + (j.message || "خطأ");
+      }
+    } catch (err) {
+      status.style.color = "#DC2626";
+      status.textContent = "❌ خطأ في الاتصال";
+    }
+  });
+</script>
+</body>
+</html>
