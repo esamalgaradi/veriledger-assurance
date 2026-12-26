@@ -20,7 +20,7 @@
     .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin-top:12px; }
     .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px; }
     .notice { margin-top:22px; background:#FFFBEB; border:1px solid #FDE68A; border-inline-start:4px solid var(--gold); border-radius:12px; padding:15px; color:var(--slate); }
-    footer { border-top:1px solid var(--border); padding:20px 0; color:#64748B; font-size:0.88rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; }
+    footer { border-top:1px solid var(--border); padding:20px 0; color:#64748B; font-size:0.88rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; margin-top:28px; }
   </style>
 </head>
 <body>
@@ -45,4 +45,117 @@
       <div class="card"><strong>أ. الإنتاج والتكاليف</strong><p>تتبع أوامر التشغيل، الانحرافات، وإحالة قالب التكلفة ($69).</p></div>
       <div class="card"><strong>ب. المخزون والجرد</strong><p>مطابقة الأرصدة الدفترية والفعلية ومعالجة الفروقات.</p></div>
       <div class="card"><strong>ج. المشتريات والموردين</strong><p>فحص تسلسل الطلبات، الاستلام، وتقسيم الفواتير.</p></div>
-      <div class="card"><strong>د. الصيانة والأصول</strong><p>توثيق أع
+      <div class="card"><strong>د. الصيانة والأصول</strong><p>توثيق أعطال المعدات، عقود الصيانة، والرسملة.</p></div>
+    </div>
+
+    <h2>2. حدود النطاق</h2>
+    <ul>
+      <li><strong>يشمل:</strong> هيكلة أوراق الفحص، قاموس حقول، وقوائم تحقق قابلة للتشغيل المحلي.</li>
+      <li><strong>لا يشمل:</strong> فحصاً هندسياً موقعياً أو شهادة اعتماد فني ملزمة.</li>
+    </ul>
+
+    <div class="notice">
+      <strong>تنبيه مهني:</strong> هذه الحقيبة أداة لتنظيم الفحص والتوثيق ولا تمثل تدقيقاً مهنياً منفذاً.
+    </div>
+
+    <footer>
+      <span>© 2026 VeriLedger Assurance</span>
+      <span>Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(location.search);
+      const lang = ["ar", "en", "fr"].includes((params.get("lang") || "").toLowerCase())
+        ? params.get("lang").toLowerCase()
+        : (["ar", "en", "fr"].includes((localStorage.getItem("vl_lang") || "").toLowerCase())
+            ? localStorage.getItem("vl_lang").toLowerCase()
+            : "ar");
+
+      localStorage.setItem("vl_lang", lang);
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+      const UI = {
+        en: {
+          back: "← Back to Sector Packs",
+          buy: "Request Purchase Info",
+          whatsapp: "WhatsApp",
+          scopeTitle: "2. Scope Boundaries",
+          inc: "Includes:",
+          incText: "Workpaper structure, field dictionary, and local-first checklists.",
+          exc: "Excludes:",
+          excText: "On-site engineering inspection, legal arbitration, or statutory certification.",
+          noticeLabel: "Professional Notice:",
+          noticeText: "This pack organizes review documentation and does not constitute a formal assurance opinion.",
+          axes: {
+            "أ. الإنتاج والتكاليف": ["A. Production & Costing", "Tracks work orders, variances, and cross-references Cost Variance ($69)."],
+            "ب. المخزون والجرد": ["B. Inventory & Counts", "Reconciles book vs. physical balances and variance handling."],
+            "ج. المشتريات والموردين": ["C. Procurement & Vendors", "Checks PO sequence, receiving, and invoice splitting."],
+            "د. الصيانة والأصول": ["D. Maintenance & Assets", "Documents equipment downtime, service contracts, and capitalization."]
+          }
+        },
+        fr: {
+          back: "← Retour aux packs sectoriels",
+          buy: "Demander l'achat",
+          whatsapp: "WhatsApp",
+          scopeTitle: "2. Limites du périmètre",
+          inc: "Inclus :",
+          incText: "Structure des feuilles de travail, dictionnaire de champs et contrôles locaux.",
+          exc: "Exclus :",
+          excText: "Inspection technique sur site, arbitrage juridique ou attestation légale.",
+          noticeLabel: "Avis professionnel :",
+          noticeText: "Ce pack organise la documentation de contrôle et ne constitue pas une opinion d'audit formelle.",
+          axes: {
+            "أ. الإنتاج والتكاليف": ["A. Production & Coûts", "Suit les ordres, écarts et renvoie au modèle Coûts ($69)."],
+            "ب. المخزون والجرد": ["B. Stocks & Inventaires", "Rapproche soldes comptables, physiques et écarts."],
+            "ج. المشتريات والموردين": ["C. Achats & Fournisseurs", "Vérifie séquences BC, réceptions et fractionnement de factures."],
+            "د. الصيانة والأصول": ["D. Maintenance & Actifs", "Trace pannes, contrats de maintenance et immobilisations."]
+          }
+        }
+      };
+
+      if (lang === "ar") return;
+      const d = UI[lang];
+      const backLink = document.querySelector(".top-bar > a.btn");
+      const actionLinks = document.querySelectorAll(".top-bar > div a");
+      if (backLink) { backLink.textContent = d.back; backLink.href = `../index.html?lang=${lang}#sectors`; }
+      if (actionLinks[0]) { actionLinks[0].textContent = d.buy; actionLinks[0].href = `../index.html?lang=${lang}#intake`; }
+      if (actionLinks[1]) actionLinks[1].textContent = d.whatsapp;
+
+      const h1 = document.querySelector("h1");
+      const heroP = document.querySelector(".hero p");
+      const priceDiv = document.querySelector(".hero > div:last-child");
+      const h2List = document.querySelectorAll("h2");
+      if (h2List[0]) h2List[0].textContent = lang === "en" ? "1. Review & Documentation Pillars" : "1. Axes de contrôle et documentation";
+      if (h2List[1]) h2List[1].textContent = d.scopeTitle;
+
+      if (h1) h1.textContent = lang === "en" ? "Industrial Facilities Audit Pack" : "Pack d'audit industriel";
+      if (heroP) heroP.textContent = lang === "en"
+        ? "Organizes production, inventory, costing, procurement, maintenance, and workpapers (A–K) with cross-reference to Cost Variance ($69) in a local-first append-only workflow."
+        : "Structure production, stocks, coûts, achats, maintenance et dossiers (A–K) avec renvoi au modèle Coûts ($69) en mode local-first append-only.";
+      if (priceDiv) priceDiv.textContent = lang === "en"
+        ? "Pricing: Scoped by Engagement (Status: Ready to View)"
+        : "Tarif : Selon périmètre (Statut : Prêt à consulter)";
+
+      document.querySelectorAll(".grid .card").forEach((card) => {
+        const strong = card.querySelector("strong");
+        const p = card.querySelector("p");
+        const key = strong ? strong.textContent.trim() : "";
+        if (d.axes[key]) {
+          strong.textContent = d.axes[key][0];
+          if (p) p.textContent = d.axes[key][1];
+        }
+      });
+
+      const lis = document.querySelectorAll("ul li");
+      if (lis[0]) lis[0].innerHTML = `<strong>${d.inc}</strong> ${d.incText}`;
+      if (lis[1]) lis[1].innerHTML = `<strong>${d.exc}</strong> ${d.excText}`;
+
+      const notice = document.querySelector(".notice");
+      if (notice) notice.innerHTML = `<strong>${d.noticeLabel}</strong> ${d.noticeText}`;
+    })();
+  </script>
+</body>
+</html>
