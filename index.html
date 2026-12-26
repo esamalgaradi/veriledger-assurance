@@ -658,5 +658,117 @@
       showRoute(routes.includes(initial) ? initial : "home", false);
     })();
   </script>
+  <script>
+  (function () {
+    const I18N_SECTORS = {
+      ar: {
+        backHome: "العودة للرئيسية",
+        kicker: "SECTOR PACKS",
+        title: "حقائب التدقيق حسب القطاع",
+        lead: "نقدّم حقائب تدقيق منظمة حسب طبيعة النشاط لمساعدة فرق المالية والرقابة على توثيق العينات، تتبع الفروقات، وبناء سجلات متابعة قابلة للإسناد.",
+        status: "جاهز للعرض",
+        details: "تفاصيل الحقيبة",
+        buy: "طلب تفاصيل الشراء",
+        packs: [
+          { t: "حقيبة تدقيق المنشآت الصناعية", p: "يُحدّد حسب النطاق", d: "تنظّم دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك) مع إحالة لقالب التكلفة ($69)." },
+          { t: "حقيبة تدقيق المقاولات", p: "$79", d: "مراجعة العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة والاحتجاز ولوحة الملخص." },
+          { t: "حقيبة المنشآت التجارية", p: "يُحدّد حسب النطاق", d: "تنظيم فحص المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات." },
+          { t: "حقيبة المصارف ومنشآت الصرافة", p: "يُحدّد حسب النطاق", d: "تنظيم فحص المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال." }
+        ]
+      },
+      en: {
+        backHome: "Back to Home",
+        kicker: "SECTOR PACKS",
+        title: "Sector Audit Packs",
+        lead: "Structured audit packs tailored by industry to support evidence documentation, variance tracking, and auditable local-first records.",
+        status: "Ready to View",
+        details: "Pack Details",
+        buy: "Request Purchase Info",
+        packs: [
+          { t: "Industrial Facilities Audit Pack", p: "Scoped by Engagement", d: "Organizes production, inventory, costing, procurement, maintenance, and workpapers (A–K) with cross-reference to Cost Variance ($69)." },
+          { t: "Contracts & IPC Audit Pack", p: "$79", d: "Reviews contracts, interim certificates, quantities, change orders, advances, retention, and executive summary." },
+          { t: "Commercial Enterprises Audit Pack", p: "Scoped by Engagement", d: "Structures procurement checks, stock counts, reconciliations, gross margins, and variance follow-up." },
+          { t: "Banking & FX Audit Pack", p: "Scoped by Engagement", d: "Structures reconciliations, authority limits, FX exposure logs, and compliance follow-up." }
+        ]
+      },
+      fr: {
+        backHome: "Retour à l'accueil",
+        kicker: "SECTOR PACKS",
+        title: "Packs d'audit sectoriels",
+        lead: "Packs d'audit structurés par secteur pour documenter les preuves, suivre les écarts et maintenir des registres locaux traçables.",
+        status: "Prêt à consulter",
+        details: "Détails du pack",
+        buy: "Demander l'achat",
+        packs: [
+          { t: "Pack d'audit industriel", p: "Selon périmètre", d: "Structure production, stocks, coûts, achats, maintenance et dossiers (A–K) avec renvoi au modèle Coûts ($69)." },
+          { t: "Pack d'audit des marchés & décomptes", p: "$79", d: "Contrôle des contrats, situations, quantités, avenants, avances, retenues de garantie et synthèse." },
+          { t: "Pack entreprises commerciales", p: "Selon périmètre", d: "Encadre achats, inventaires, rapprochements, marges brutes et suivi des écarts." },
+          { t: "Pack banque & change (FX)", p: "Selon périmètre", d: "Encadre rapprochements, délégations, journaux de change et suivi de conformité." }
+        ]
+      }
+    };
+
+    function getLang() {
+      const saved = (localStorage.getItem("vl_lang") || document.documentElement.lang || "ar").toLowerCase();
+      return ["ar", "en", "fr"].includes(saved) ? saved : "ar";
+    }
+
+    function applySectorsLang(lang) {
+      const dict = I18N_SECTORS[lang] || I18N_SECTORS.ar;
+      const sec = document.getElementById("view-sectors");
+      if (!sec) return;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      localStorage.setItem("vl_lang", lang);
+
+      const backBtn = sec.querySelector('a[href="#home"], .back-home');
+      if (backBtn) backBtn.textContent = dict.backHome;
+      const kicker = sec.querySelector(".kicker, .eyebrow");
+      if (kicker) kicker.textContent = dict.kicker;
+      const h1 = sec.querySelector("h1, h2");
+      if (h1) h1.textContent = dict.title;
+      const lead = sec.querySelector(".section-lead, .lead, > p");
+      if (lead) lead.textContent = dict.lead;
+
+      const cards = sec.querySelectorAll(".cards-grid .info-card");
+      cards.forEach((card, i) => {
+        const item = dict.packs[i];
+        if (!item) return;
+        const pill = card.querySelector(".status-pill");
+        const title = card.querySelector("h3");
+        const price = card.querySelector(".price-tag");
+        const desc = card.querySelector("p");
+        const detailLink = card.querySelector('a[href*="./packs/"]');
+        const buyLink = card.querySelector('a[data-pay-key]');
+        if (pill) pill.textContent = dict.status;
+        if (title) title.textContent = item.t;
+        if (price) price.textContent = item.p;
+        if (desc) desc.textContent = item.d;
+        if (detailLink) {
+          detailLink.textContent = dict.details;
+          const baseHref = detailLink.getAttribute("href").split("?")[0];
+          detailLink.setAttribute("href", `${baseHref}?lang=${lang}`);
+        }
+        if (buyLink) {
+          buyLink.textContent = dict.buy;
+          buyLink.dataset.presetTemplate = `${item.t} — ${item.p}`;
+        }
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      applySectorsLang(getLang());
+      document.querySelectorAll("[data-lang], .lang-switch button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const code = (btn.dataset.lang || btn.textContent || "ar").trim().toLowerCase();
+          if (["ar", "en", "fr"].includes(code)) {
+            setTimeout(() => applySectorsLang(code), 0);
+          }
+        });
+      });
+    });
+  })();
+</script>
+
 </body>
 </html>
