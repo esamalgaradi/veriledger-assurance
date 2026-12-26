@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>طلب خدمة تدقيق — VeriLedger Assurance</title>
+  <style>
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:#F8FAFC;color:#0F172A;margin:0;padding:20px;line-height:1.7;}
+    .wrap{max-width:860px;margin:0 auto;background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:26px;}
+    h1{color:#0369A1;font-size:1.6rem;margin-bottom:6px;}
+    .sub{color:#64748B;font-size:.92rem;margin-bottom:20px;}
+    .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:8px;}
+    .btn{display:inline-flex;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid #E2E8F0;background:#fff;color:#0F172A;}
+    .sec{font-weight:800;color:#0369A1;margin:20px 0 8px;border-bottom:2px solid #E2E8F0;padding-bottom:6px;font-size:1rem;}
+    table{width:100%;border-collapse:collapse;font-size:.9rem;}
+    th,td{border:1px solid #E2E8F0;padding:8px 10px;text-align:start;}
+    th{background:#F8FAFC;width:38%;font-weight:700;}
+    input,select,textarea{width:100%;padding:8px 10px;border:1px solid #CBD5E1;border-radius:8px;font:inherit;font-size:.9rem;}
+    textarea{min-height:70px;resize:vertical;}
+    .total{background:#FEF3C7;font-weight:800;}
+    .note{font-size:.78rem;color:#64748B;background:#F8FAFC;border-inline-start:3px solid #94A3B8;padding:10px 12px;border-radius:6px;margin-top:14px;}
+    .submit{width:100%;padding:13px;border:none;border-radius:10px;background:#0284C7;color:#fff;font-size:1rem;font-weight:800;cursor:pointer;margin-top:16px;}
+    #status{text-align:center;font-weight:700;margin-top:12px;}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn" href="index.html">← العودة للرئيسية</a>
+    <a class="btn" href="index.html#services">قائمة الخدمات</a>
+  </div>
+  <h1>طلب خدمة تدقيق</h1>
+  <div class="sub">نموذج مستقل لطلب خدمة تدقيق (مجال واحد، أو حزمة شاملة، أو Retainer شهري).</div>
+
+  <form id="auditForm">
+    <input type="hidden" name="access_key" value="ضع_مفتاح_Web3Forms_هنا" />
+    <input type="hidden" name="subject" value="New Audit Service Order — VeriLedger Assurance" />
+    <input type="hidden" name="from_name" value="VeriLedger Assurance" />
+    <input type="hidden" name="form_type" value="audit_service" />
+
+    <div class="sec">1. بيانات العميل / الجهة</div>
+    <table>
+      <tr><th>الاسم الكامل *</th><td><input required name="fullname"></td></tr>
+      <tr><th>الجهة / الشركة *</th><td><input required name="company"></td></tr>
+      <tr><th>القسم / الإدارة</th><td><input name="department"></td></tr>
+      <tr><th>البريد الإلكتروني *</th><td><input type="email" required name="email"></td></tr>
+      <tr><th>رقم الهاتف / واتساب *</th><td><input required name="phone"></td></tr>
+      <tr><th>الدولة / المدينة *</th><td><input required name="location"></td></tr>
+      <tr><th>الرقم الضريبي (إن وجد)</th><td><input name="vat"></td></tr>
+    </table>
+
+    <div class="sec">2. نوع الخدمة والنطاق</div>
+    <table>
+      <tr><th>نوع الخدمة *</th><td>
+        <select required name="service_type" id="auditType">
+          <option value="">— اختر —</option>
+          <option data-price="349">تدقيق مجال واحد (1. التدقيق والامتثال) — من $349</option>
+          <option data-price="349">تدقيق مجال واحد (2. الحوكمة) — من $349</option>
+          <option data-price="399">تدقيق مجال واحد (3. القوائم المالية والتحليل) — من $399</option>
+          <option data-price="449">تدقيق مجال واحد (4. الضوابط الرقابية) — من $449</option>
+          <option data-price="449">تدقيق مجال واحد (5. محاسبة التكاليف) — من $449</option>
+          <option data-price="1290">حزمة التدقيق الداخلي الشامل (5 محاور + تقرير تنفيذي) — من $1,290</option>
+          <option data-price="1200">اشتراك Retainer شهري (3 أيام عمل/شهر) — من $1,200/شهر</option>
+        </select>
+      </td></tr>
+      <tr><th>القطاع *</th><td>
+        <select required name="sector">
+          <option>صناعي</option><option>مقاولات / إنشاءات</option><option>تجاري / تجزئة</option>
+          <option>مصارف / صرافة</option><option>خدمات</option><option>حكومي / غير ربحي</option><option>أخرى</option>
+        </select>
+      </td></tr>
+      <tr><th>الفترة المشمولة</th><td>
+        من <input type="date" name="period_from" style="width:46%;display:inline-block;">
+        إلى <input type="date" name="period_to" style="width:46%;display:inline-block;">
+      </td></tr>
+      <tr><th>حجم العمل</th><td>
+        <select name="size"><option>صغير (أقل من 50 معاملة)</option><option>متوسط (50-200)</option><option>كبير (أكثر من 200)</option></select>
+      </td></tr>
+      <tr><th>المستندات المتوفرة</th><td>
+        <label><input type="checkbox" name="docs[]" value="كشف حساب"> كشف حساب</label>
+        <label><input type="checkbox" name="docs[]" value="فواتير"> فواتير</label>
+        <label><input type="checkbox" name="docs[]" value="عقود"> عقود</label>
+        <label><input type="checkbox" name="docs[]" value="إيصالات"> إيصالات</label>
+        <label><input type="checkbox" name="docs[]" value="سجلات محاسبية"> سجلات محاسبية</label>
+      </td></tr>
+      <tr><th>السعر التقديري</th><td><input readonly id="price" name="price" value="0"> USD</td></tr>
+      <tr class="total"><th>الإجمالي</th><td><input readonly id="total" name="total" value="0"> USD</td></tr>
+    </table>
+
+    <div class="sec">3. متطلبات إضافية واتفاقية السرية</div>
+    <table>
+      <tr><th>هل تحتاج NDA؟</th><td>
+        <label><input type="radio" name="nda" value="yes" checked> نعم (موصى به)</label>
+        <label><input type="radio" name="nda" value="no"> لا</label>
+      </td></tr>
+      <tr><th>طريقة العمل</th><td>
+        <select name="mode">
+          <option>Local-First (داخل بيئة العميل)</option>
+          <option>مختلط (جزئي عن بُعد)</option>
+          <option>عن بُعد بالكامل</option>
+        </select>
+      </td></tr>
+      <tr><th>مدة التسليم المطلوبة</th><td>
+        <select name="delivery">
+          <option>3 أيام</option><option>أسبوع</option><option>أسبوعان</option>
+          <option>4-6 أسابيع (حزمة شاملة)</option><option>حسب الاتفاق</option>
+        </select>
+      </td></tr>
+      <tr><th>ملاحظات</th><td><textarea name="notes" placeholder="دون بيانات سرية"></textarea></td></tr>
+    </table>
+
+    <div class="note">
+      <strong>ملاحظات:</strong> الأسعار تقديرية وتُثبت بعد جلسة تحديد النطاق. خدمة التدقيق تتطلب توقيع NDA قبل البدء. الدفع 50% مقدماً + 50% عند التسليم (أو حسب شروط العقد).
+    </div>
+
+    <button class="submit" type="submit">إرسال طلب التدقيق</button>
+    <div id="status"></div>
+  </form>
+</div>
+
+<script>
+  const sel = document.getElementById("auditType");
+  const priceEl = document.getElementById("price");
+  const totalEl = document.getElementById("total");
+  function updatePrice() {
+    const opt = sel.options[sel.selectedIndex];
+    const p = opt ? (opt.dataset.price || 0) : 0;
+    priceEl.value = p;
+    totalEl.value = p;
+  }
+  sel.addEventListener("change", updatePrice);
+  updatePrice();
+
+  document.getElementById("auditForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+    const form = e.target;
+    const status = document.getElementById("status");
+    const key = form.querySelector('input[name="access_key"]').value;
+    const fd = new FormData(form);
+    status.style.color = "#0369A1";
+    status.textContent = "جارٍ الإرسال...";
+    if (!key || key === "ضع_مفتاح_Web3Forms_هنا") {
+      const lines = [];
+      for (const [k,v] of fd.entries()) if (v) lines.push(k + ": " + v);
+      window.location.href = "mailto:esamalgaradi1@gmail.com?subject=" + encodeURIComponent("Audit Service Order") + "&body=" + encodeURIComponent(lines.join("\n"));
+      status.style.color = "#0369A1";
+      status.textContent = "تم فتح البريد...";
+      return;
+    }
+    try {
+      const r = await fetch("https://api.web3forms.com/submit", { method: "POST", body: fd });
+      const j = await r.json();
+      if (j.success) {
+        status.style.color = "#059669";
+        status.textContent = "✅ تم إرسال طلب التدقيق بنجاح. سنراسلك خلال 24 ساعة.";
+        form.reset();
+      } else {
+        status.style.color = "#DC2626";
+        status.textContent = "❌ فشل الإرسال: " + (j.message || "خطأ");
+      }
+    } catch (err) {
+      status.style.color = "#DC2626";
+      status.textContent = "❌ خطأ في الاتصال";
+    }
+  });
+</script>
+</body>
+</html>
