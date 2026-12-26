@@ -147,7 +147,7 @@
       position: fixed;
       top: 0;
       inset-inline-end: 0;
-      width: min(335px, 88vw);
+      width: min(345px, 90vw);
       height: 100dvh;
       background: #FFFFFF;
       color: var(--navy);
@@ -156,7 +156,7 @@
       z-index: 1101;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
       overflow-y: auto;
     }
 
@@ -182,22 +182,61 @@
       cursor: pointer;
     }
 
-    .drawer-nav { display: flex; flex-direction: column; gap: 8px; }
+    .drawer-nav { display: flex; flex-direction: column; gap: 7px; }
     .drawer-link {
       display: flex;
       align-items: center;
-      gap: 12px;
-      padding: 12px 14px;
+      gap: 11px;
+      padding: 11px 13px;
       border-radius: 11px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--navy);
       text-decoration: none;
       font-weight: 700;
-      font-size: 0.93rem;
+      font-size: 0.92rem;
     }
     .drawer-link:hover { border-color: var(--sky); background: #FFFFFF; color: var(--sky); }
-    .drawer-link svg { width: 19px; height: 19px; color: var(--sky); flex-shrink: 0; }
+    .drawer-link svg { width: 18px; height: 18px; color: var(--sky); flex-shrink: 0; }
+
+    details.drawer-group {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: var(--surface);
+      overflow: hidden;
+    }
+    details.drawer-group summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--navy);
+    }
+    details.drawer-group summary::-webkit-details-marker { display: none; }
+    .summary-left { display: flex; align-items: center; gap: 11px; }
+    .summary-left svg { width: 18px; height: 18px; color: var(--sky); flex-shrink: 0; }
+    .drawer-sub {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 0 10px 10px;
+    }
+    .drawer-sub a {
+      padding: 8px 10px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--slate);
+      font-size: 0.86rem;
+      font-weight: 600;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+    }
+    .drawer-sub a:hover { color: var(--sky); border-color: var(--sky); }
 
     .drawer-contact-mini {
       border-top: 1px solid var(--border);
@@ -208,14 +247,8 @@
       font-size: 0.85rem;
       color: var(--slate);
     }
-    .drawer-contact-mini a {
-      color: var(--navy);
-      text-decoration: none;
-      font-weight: 600;
-      word-break: break-word;
-    }
+    .drawer-contact-mini a { color: var(--navy); text-decoration: none; font-weight: 600; direction: ltr; text-align: start; }
     .drawer-contact-mini a:hover { color: var(--sky); }
-
     .drawer-footer { margin-top: auto; border-top: 1px solid var(--border); padding-top: 14px; }
 
     .hero {
@@ -241,7 +274,7 @@
     .section-block { padding: 48px 0; border-top: 1px solid var(--border); scroll-margin-top: 74px; }
     .section-kicker { color: var(--sky); font-weight: 800; font-size: 0.83rem; margin-bottom: 6px; }
     .section-block h2 { font-size: clamp(1.35rem, 2.6vw, 1.9rem); margin-bottom: 10px; }
-    .section-lead { max-width: 68ch; color: var(--slate); margin-bottom: 18px; }
+    .section-lead { max-width: 72ch; color: var(--slate); margin-bottom: 18px; }
 
     .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 14px; }
     .info-card {
@@ -256,20 +289,9 @@
     }
     .info-card.accent-gold { border-top-color: var(--gold); }
     .info-card h3 { font-size: 1.04rem; }
-    .info-card p { color: var(--slate); font-size: 0.93rem; }
-    .card-link {
-      margin-top: auto;
-      padding-top: 6px;
-      color: var(--sky);
-      font-weight: 700;
-      text-decoration: none;
-      font-size: 0.9rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-    .arrow::before { content: "←"; }
-    html[dir="ltr"] .arrow::before { content: "→"; }
+    .info-card p { color: var(--slate); font-size: 0.92rem; }
+    .card-meta { font-size: 0.78rem; font-weight: 700; color: var(--sky-dark); }
+    .card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px; }
 
     .principles-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; list-style: none; }
     .principles-list li {
@@ -282,24 +304,15 @@
       font-size: 0.93rem;
     }
 
-    .contact-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-      margin-top: 18px;
-    }
-    .contact-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
+    .rules-table-wrap { overflow-x: auto; margin-top: 16px; border: 1px solid var(--border); border-radius: 12px; }
+    table.rules-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; background: #FFFFFF; }
+    table.rules-table th, table.rules-table td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: start; }
+    table.rules-table th { background: var(--surface); color: var(--navy); font-weight: 800; }
+
+    .contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 18px; }
+    .contact-item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 4px; }
     .contact-label { font-size: 0.8rem; font-weight: 700; color: var(--sky-dark); }
     .contact-value { color: var(--navy); font-weight: 700; text-decoration: none; font-size: 0.98rem; direction: ltr; text-align: start; }
-    .contact-value:hover { color: var(--sky); }
 
     .notice {
       margin-top: 18px;
@@ -312,16 +325,11 @@
       font-size: 0.92rem;
     }
 
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 26px 0;
-      color: var(--muted);
-      font-size: 0.88rem;
-      background: var(--surface);
-    }
+    footer { border-top: 1px solid var(--border); padding: 26px 0; color: var(--muted); font-size: 0.88rem; background: var(--surface); }
     .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 
     @media (max-width: 520px) {
+      .brand { font-size: 0.86rem; }
       .header-actions .btn-primary { padding: 8px 10px; font-size: 0.8rem; }
     }
   </style>
@@ -349,9 +357,7 @@
         </div>
         <button type="button" class="drawer-toggle" id="openDrawerBtn" aria-label="فتح قائمة الأقسام" aria-expanded="false" aria-controls="sideDrawer">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"/>
-            <line x1="3" y1="12" x2="21" y2="12"/>
-            <line x1="3" y1="18" x2="21" y2="18"/>
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
           </svg>
         </button>
       </div>
@@ -368,58 +374,63 @@
       </div>
       <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="إغلاق القائمة">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-          <line x1="18" y1="6" x2="6" y2="18"/>
-          <line x1="6" y1="6" x2="18" y2="18"/>
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
         </svg>
       </button>
     </div>
 
     <nav class="drawer-nav">
       <a class="drawer-link" href="#top">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/>
-        </svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-6h4v6"/></svg>
         <span data-i18n="menuHome">الرئيسية</span>
       </a>
+      <a class="drawer-link" href="#about">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+        <span data-i18n="menuAbout">من نحن</span>
+      </a>
       <a class="drawer-link" href="#templates">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/>
-        </svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
         <span data-i18n="menuTemplates">القوالب الرقمية</span>
       </a>
-      <a class="drawer-link" href="#about">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="9"/><path d="M12 16v-4"/><path d="M12 8h.01"/>
-        </svg>
-        <span data-i18n="menuAbout">من نحن والحوكمة</span>
-      </a>
-      <a class="drawer-link" href="#services">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2l7 4v6c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-4z"/><path d="M9.5 12.5l1.8 1.8 3.5-3.6"/>
-        </svg>
-        <span data-i18n="menuServices">الخدمات والضوابط</span>
-      </a>
+
+      <details class="drawer-group" open>
+        <summary>
+          <span class="summary-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6l7-4z"/><path d="M9.5 12.5l1.8 1.8 3.5-3.6"/></svg>
+            <span data-i18n="menuServices">الخدمات</span>
+          </span>
+          <span aria-hidden="true">▾</span>
+        </summary>
+        <div class="drawer-sub">
+          <a href="#srv-audit" data-i18n="srv1Title">1. التدقيق والامتثال</a>
+          <a href="#srv-governance" data-i18n="srv2Title">2. الحوكمة</a>
+          <a href="#srv-statements" data-i18n="srv3Title">3. القوائم المالية والتحليل</a>
+          <a href="#srv-controls" data-i18n="srv4Title">4. الضوابط الرقابية</a>
+          <a href="#srv-costing" data-i18n="srv5Title">5. محاسبة التكاليف</a>
+        </div>
+      </details>
+
       <a class="drawer-link" href="#governance">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/>
-        </svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
         <span data-i18n="menuGovernance">السجل والخصوصية</span>
       </a>
+      <a class="drawer-link" href="#advisory">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+        <span data-i18n="menuAdvisory">الاستشارات</span>
+      </a>
       <a class="drawer-link" href="#contact">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 6l8 6 8-6"/><rect x="3" y="4" width="18" height="16" rx="2"/>
-        </svg>
-        <span data-i18n="menuContact">التواصل والاستشارة</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6l8 6 8-6"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg>
+        <span data-i18n="menuContact">التواصل</span>
       </a>
     </nav>
 
     <div class="drawer-contact-mini">
-      <a href="mailto:esamalgaradi1@gmail.com">esamalgaradi1@gmail.com</a>
-      <a href="tel:+967 737825750">+967 737825750</a>
+      <a href="mailto:esam.algaradi@veriledger.org">esam.algaradi@veriledger.org</a>
+      <a href="tel:+967770000000">+967 770 000 000</a>
     </div>
 
     <div class="drawer-footer">
-      <a class="btn btn-primary" style="width:100%" href="#contact" data-i18n="requestConsult">اطلب استشارة</a>
+      <a class="btn btn-primary" style="width:100%" href="#advisory" data-i18n="requestConsult">اطلب استشارة</a>
     </div>
   </aside>
 
@@ -428,35 +439,10 @@
       <div class="container">
         <div class="badge" data-i18n="badge">منظومة تدقيق وامتثال محلية أولاً (Local-First)</div>
         <h1 data-i18n="heroTitle">أطر عمل وقوالب تدقيق حتمية للفرق المالية والرقابية.</h1>
-        <p data-i18n="heroDesc">تقدّم منصة VeriLedger Assurance حزم Excel/CSV لفحص تقسيم الفواتير، ومصفوفات الجاهزية للامتثال، وحقائب تدقيق العقود والمستخلصات وفق منطق قاعدة–معيار–نتيجة.</p>
+        <p data-i18n="heroDesc">حزم Excel/CSV حتمية لفحص تقسيم الفواتير، ومصفوفات الجاهزية للامتثال، وحقائب تدقيق العقود وفق منطق قاعدة–معيار–نتيجة دون رفع دفاتر العملاء خارجياً.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#templates" data-i18n="getBundles">الحصول على الحزم</a>
-          <a class="btn btn-outline" href="#about" data-i18n="govControls">الحوكمة والضوابط</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="templates" class="section-block">
-      <div class="container">
-        <div class="section-kicker" data-i18n="tplKicker">الحزم والنماذج</div>
-        <h2 data-i18n="tplTitle">القوالب الرقمية الأساسية</h2>
-        <p class="section-lead" data-i18n="tplLead">أدوات جاهزة للتشغيل المحلي المباشر دون رفع بيانات المنشأة إلى خوادم خارجية. استبدل روابط Gumroad بروابط المنتجات الفعلية عند النشر.</p>
-        <div class="cards-grid">
-          <article class="info-card">
-            <h3 data-i18n="tpl1Title">كاشف تقسيم الفواتير خلال 48 ساعة</h3>
-            <p data-i18n="tpl1Desc">مخطط CSV ومصنف تحليلي لرصد تجزئة الفواتير المتقاربة زمنياً وقيمياً لتجاوز حدود الصلاحيات.</p>
-            <a class="card-link" href="#contact"><span data-i18n="requestCopy">طلب النسخة</span> <span class="arrow" aria-hidden="true"></span></a>
-          </article>
-          <article class="info-card accent-gold">
-            <h3 data-i18n="tpl2Title">مصفوفة الجاهزية للامتثال</h3>
-            <p data-i18n="tpl2Desc">متابعة الالتزامات الضريبية والرقابية مع توثيق الأدلة وحالة المعالجة.</p>
-            <a class="card-link" href="#contact"><span data-i18n="requestCopy">طلب النسخة</span> <span class="arrow" aria-hidden="true"></span></a>
-          </article>
-          <article class="info-card">
-            <h3 data-i18n="tpl3Title">حقيبة تدقيق العقود والمستخلصات</h3>
-            <p data-i18n="tpl3Desc">التحقق من الاستحقاقات، الخصومات، والارتباطات التعاقدية قبل الصرف.</p>
-            <a class="card-link" href="#contact"><span data-i18n="requestCopy">طلب النسخة</span> <span class="arrow" aria-hidden="true"></span></a>
-          </article>
+          <a class="btn btn-primary" href="#templates" data-i18n="getBundles">استعراض القوالب الرقمية</a>
+          <a class="btn btn-outline" href="#rules" data-i18n="viewRules">قواعد التدقيق والامتثال</a>
         </div>
       </div>
     </section>
@@ -464,23 +450,49 @@
     <section id="about" class="section-block">
       <div class="container">
         <div class="section-kicker" data-i18n="aboutKicker">هوية رقابية مستقلة</div>
-        <h2 data-i18n="aboutTitle">ثقة تبدأ من وضوح الصورة.</h2>
-        <p class="section-lead" data-i18n="aboutLead">في VeriLedger Assurance ننظر إلى الرقابة بوصفها أداة قرار لا مجرد سجل فجوات؛ نجمع بين الدقة المهنية والصياغة المباشرة.</p>
+        <h2 data-i18n="aboutTitle">من نحن — ثقة تبدأ من وضوح الصورة.</h2>
+        <p class="section-lead" data-i18n="aboutLead">نجمع بين خبرة ميدانية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي والامتثال (ZATCA / VAT) وبين بنية محلية حتمية قابلة للتتبع.</p>
         <ul class="principles-list">
           <li data-i18n="p1"><strong>الموضوعية:</strong> تقييم مستقل للضوابط دون مجاملة أو تهويل.</li>
-          <li data-i18n="p2"><strong>الوضوح:</strong> لغة عملية تربط المعيار بالنتيجة مباشرة.</li>
+          <li data-i18n="p2"><strong>الوضوح:</strong> ربط مباشر بين القاعدة الرقابية والنتيجة.</li>
           <li data-i18n="p3"><strong>المسؤولية:</strong> قراءة دقيقة للمسارات المالية وحدود الصلاحيات.</li>
-          <li data-i18n="p4"><strong>السرية المهنية:</strong> صون بيانات العملاء ضمن نطاق التفويض المتفق عليه.</li>
+          <li data-i18n="p4"><strong>السرية المهنية:</strong> صون بيانات العملاء ضمن نطاق التفويض.</li>
         </ul>
+      </div>
+    </section>
 
-        <div class="cards-grid" style="margin-top: 18px;">
+    <section id="templates" class="section-block">
+      <div class="container">
+        <div class="section-kicker" data-i18n="tplKicker">EXCEL / CSV — LOCAL-FIRST</div>
+        <h2 data-i18n="tplTitle">القوالب الرقمية</h2>
+        <p class="section-lead" data-i18n="tplLead">نماذج منظمة للتشغيل المحلي المباشر. اربط روابط التحميل والمعاينة بملفاتك المعتمدة في المستودع أو Gumroad.</p>
+        <div class="cards-grid">
+          <article class="info-card">
+            <span class="card-meta">CSV + EXCEL FORMULA PACK</span>
+            <h3 data-i18n="tpl1Title">كاشف تقسيم الفواتير (48 ساعة)</h3>
+            <p data-i18n="tpl1Desc">رصد الفواتير المتقاربة زمنياً وقيمياً لنفس المورد لتجاوز حدود الصلاحيات.</p>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="#rules" data-i18n="previewBtn">معاينة القاعدة</a>
+              <a class="btn btn-primary" href="./templates/invoice-split-48h.csv" download data-i18n="downloadBtn">تحميل النموذج</a>
+            </div>
+          </article>
           <article class="info-card accent-gold">
-            <h3 data-i18n="diffTitle">ما يميزنا عن غيرنا</h3>
-            <p data-i18n="diffDesc">خبرة ميدانية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي وتدقيق العقود والامتثال (ZATCA / VAT)، مقترنة بأطر حتمية محلية أولاً (Local-First) وحوكمة إلحاقية (Append-Only) لا ترفع دفاتر العملاء إلى خوادم خارجية.</p>
+            <span class="card-meta">COMPLIANCE MATRIX</span>
+            <h3 data-i18n="tpl2Title">مصفوفة الجاهزية للامتثال</h3>
+            <p data-i18n="tpl2Desc">متابعة الالتزامات الضريبية والرقابية وربط كل بند بدليل إثبات وحالة معالجة.</p>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="#rules" data-i18n="previewBtn">معاينة القاعدة</a>
+              <a class="btn btn-primary" href="./templates/compliance-readiness.csv" download data-i18n="downloadBtn">تحميل النموذج</a>
+            </div>
           </article>
           <article class="info-card">
-            <h3 data-i18n="valTitle">القيمة المضافة للعملاء</h3>
-            <p data-i18n="valDesc">نختصر زمن التحضير للفحص، ونحدّ من الانكشاف الضريبي والمالي، ونحوّل القوائم والجداول الخام إلى أدلة مراجعة جاهزة للاعتماد — لتكون الخطوة التالية أكثر ثقة.</p>
+            <span class="card-meta">CONTRACTS &amp; PROGRESS BILLING</span>
+            <h3 data-i18n="tpl3Title">حقيبة تدقيق العقود والمستخلصات</h3>
+            <p data-i18n="tpl3Desc">التحقق من الاستحقاقات، الخصومات، والارتباطات التعاقدية قبل اعتماد الصرف.</p>
+            <div class="card-actions">
+              <a class="btn btn-outline" href="#rules" data-i18n="previewBtn">معاينة القاعدة</a>
+              <a class="btn btn-primary" href="./templates/contracts-audit.csv" download data-i18n="downloadBtn">تحميل النموذج</a>
+            </div>
           </article>
         </div>
       </div>
@@ -488,25 +500,65 @@
 
     <section id="services" class="section-block">
       <div class="container">
-        <div class="section-kicker" data-i18n="srvKicker">نطاق العمل والضوابط</div>
-        <h2 data-i18n="srvTitle">رؤية أوضح للضوابط. قرارات أقوى للمؤسسة.</h2>
-        <p class="section-lead" data-i18n="srvLead">مسارات استشارية وأدوات تطبيقية مصمّمة لمواءمة الضوابط التشغيلية مع أولويات التشغيل والامتثال.</p>
+        <div class="section-kicker" data-i18n="srvKicker">المحاور المهنية</div>
+        <h2 data-i18n="srvTitle">الخدمات</h2>
         <div class="cards-grid">
-          <article class="info-card">
-            <h3 data-i18n="srv1Title">المراجعة الداخلية</h3>
-            <p data-i18n="srv1Desc">فحص مستقل للعمليات والضوابط التشغيلية لتشخيص الثغرات ورفع كفاءة التنفيذ.</p>
-            <a class="card-link" href="#contact"><span data-i18n="srv1Link">تعرّف على المراجعة الداخلية</span> <span class="arrow" aria-hidden="true"></span></a>
+          <article id="srv-audit" class="info-card">
+            <h3 data-i18n="srv1Title">1. التدقيق والامتثال</h3>
+            <p>فحص مستقل للعمليات والالتزامات الضريبية والنظامية مع توثيق الانحرافات.</p>
           </article>
-          <article class="info-card">
-            <h3 data-i18n="srv2Title">الضبط والرقابة المالية</h3>
-            <p data-i18n="srv2Desc">مراجعة مسارات الاعتماد، وفصل المهام، واتساق التقارير المالية قبل الإغلاق.</p>
-            <a class="card-link" href="#contact"><span data-i18n="srv2Link">استكشف الضبط المالي</span> <span class="arrow" aria-hidden="true"></span></a>
+          <article id="srv-governance" class="info-card">
+            <h3 data-i18n="srv2Title">2. الحوكمة</h3>
+            <p>بناء مصفوفات الصلاحيات، لجان المتابعة، وسجلات القرارات الإلحاقية.</p>
           </article>
-          <article class="info-card">
-            <h3 data-i18n="srv3Title">تقييم المخاطر والضوابط</h3>
-            <p data-i18n="srv3Desc">ترتيب المخاطر حسب الأثر والاحتمال وربطها بالضوابط القائمة لتوجيه المتابعة بدقة.</p>
-            <a class="card-link" href="#contact"><span data-i18n="srv3Link">تعرّف على تقييم المخاطر</span> <span class="arrow" aria-hidden="true"></span></a>
+          <article id="srv-statements" class="info-card">
+            <h3 data-i18n="srv3Title">3. القوائم المالية والتحليل</h3>
+            <p>تحليل الاتساق بين القوائم والقيود، ومطابقة الأرصدة والانحرافات قبل الإغلاق.</p>
           </article>
+          <article id="srv-controls" class="info-card accent-gold">
+            <h3 data-i18n="srv4Title">4. الضوابط الرقابية</h3>
+            <p>تصميم واختبار ضوابط الوقاية والكشف وفصل المهام في دورات الشراء والصرف.</p>
+          </article>
+          <article id="srv-costing" class="info-card">
+            <h3 data-i18n="srv5Title">5. محاسبة التكاليف</h3>
+            <p>ضبط مراكز التكلفة، تحميل المصروفات الصناعية والتعاقدية، وتحليل الفروقات.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules" class="section-block">
+      <div class="container">
+        <div class="section-kicker">DETERMINISTIC RULES</div>
+        <h2 data-i18n="rulesTitle">قواعد التدقيق وضوابط الامتثال (Local-First)</h2>
+        <p class="section-lead" data-i18n="rulesLead">تُنفّذ القواعد محلياً على ملفات المنشأة دون إرسال خارجي، وكل تنبيه يرتبط بمرجع رقابي واضح.</p>
+        <div class="rules-table-wrap">
+          <table class="rules-table">
+            <thead>
+              <tr>
+                <th>القاعدة / الضابط</th>
+                <th>المعيار التشغيلي</th>
+                <th>المخرج الرقابي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>تقسيم الفواتير (48 ساعة)</td>
+                <td>فواتير متعددة لنفس المورد خلال 48 ساعة تقترب من حد الصلاحية</td>
+                <td>قائمة استثناءات للمراجعة الجنائية والاعتماد</td>
+              </tr>
+              <tr>
+                <td>مصفوفة الجاهزية للامتثال</td>
+                <td>ربط كل التزام ضريبي/رقابي بتاريخ استحقاق ودليل تحقق</td>
+                <td>مؤشر جاهزية ونسبة الإغلاق قبل الإقرار</td>
+              </tr>
+              <tr>
+                <td>حوكمة السجل (Append-Only)</td>
+                <td>حظر التعديل الصامت للقرارات السابقة وإضافة قيد إلحاقي جديد</td>
+                <td>مسار تدقيق غير قابل للإنكار</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
@@ -514,32 +566,42 @@
     <section id="governance" class="section-block">
       <div class="container">
         <div class="section-kicker">APPEND-ONLY &amp; LOCAL-FIRST</div>
-        <h2 data-i18n="govTitle">سجل غير قابل للتعديل وخصوصية محلية</h2>
-        <p class="section-lead" data-i18n="govLead">حوكمة إلحاقية (append-only) لحفظ القرارات دون رفع دفاتر العملاء إلى خوادم خارجية.</p>
-        <div class="notice" data-i18n="govNotice">
-          <strong>ملاحظة التسليم والتسوية:</strong> يتم تسليم الملفات الرقمية تلقائياً عبر Gumroad فور إتمام الشراء، وتبقى الأرصدة داخل المنصة مؤقتاً لحين اعتماد قناة سحب مدعومة.
+        <h2 data-i18n="menuGovernance">السجل والخصوصية</h2>
+        <p class="section-lead">تبقى دفاتر العملاء داخل بيئة التشغيل المحلية، ويُحفظ سجل القرارات بصيغة إلحاقية (Append-Only) لضمان الشفافية وقابلية التتبع.</p>
+        <div class="notice">
+          <strong>ملاحظة التسليم والتسوية:</strong> يتم تسليم الملفات الرقمية عبر Gumroad فور إتمام الشراء، وتبقى الأرصدة داخل المنصة مؤقتاً لحين اعتماد قناة سحب مدعومة.
+        </div>
+      </div>
+    </section>
+
+    <section id="advisory" class="section-block">
+      <div class="container">
+        <div class="section-kicker" data-i18n="menuAdvisory">الاستشارات</div>
+        <h2>تحديد النطاق والمراجعات الخاصة</h2>
+        <p class="section-lead">لكل منشأة سياقها؛ نحدّد معاً النطاق الأنسب، وحجم العينة، ومعايير القبول قبل بدء أي مراجعة أو تخصيص للقوالب.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact" data-i18n="requestConsult">اطلب استشارة</a>
         </div>
       </div>
     </section>
 
     <section id="contact" class="section-block">
       <div class="container">
-        <div class="section-kicker" data-i18n="cntKicker">التواصل</div>
-        <h2 data-i18n="cntTitle">لكل منشأة سياقها؛ نحدّد معاً النطاق الأنسب قبل البدء.</h2>
+        <div class="section-kicker" data-i18n="menuContact">التواصل</div>
+        <h2>قنوات التواصل المباشر</h2>
         <div class="actions">
-          <a class="btn btn-primary" href="mailto:esamalgaradi1@gmail.com" data-i18n="requestConsult">اطلب استشارة</a>
-          <a class="btn btn-outline" href="tel:+967737825750" data-i18n="callPhone">اتصال مباشر</a>
-          <a class="btn btn-outline" href="https://github.com/esamalgaradi/veriledger-assurance" target="_blank" rel="noopener" data-i18n="ghRepo">مستودع GitHub</a>
+          <a class="btn btn-primary" href="mailto:esam.algaradi@veriledger.org" data-i18n="requestConsult">اطلب استشارة</a>
+          <a class="btn btn-outline" href="tel:+967770000000">اتصال مباشر</a>
+          <a class="btn btn-outline" href="https://github.com/esamalgaradi/veriledger-assurance" target="_blank" rel="noopener">مستودع GitHub</a>
         </div>
-
         <div class="contact-cards">
           <div class="contact-item">
-            <span class="contact-label" data-i18n="emailLabel">البريد الإلكتروني</span>
-            <a class="contact-value" href="mailto:esamalgaradi1@gmail.com">esamalgaradi1@gmail.com</a>
+            <span class="contact-label">البريد الإلكتروني</span>
+            <a class="contact-value" href="mailto:esam.algaradi@veriledger.org">esam.algaradi@veriledger.org</a>
           </div>
           <div class="contact-item">
-            <span class="contact-label" data-i18n="phoneLabel">رقم الجوال</span>
-            <a class="contact-value" href="tel:+967 737825750">+967 737825750</a>
+            <span class="contact-label">رقم الجوال</span>
+            <a class="contact-value" href="tel:+967770000000">+967 770 000 000</a>
           </div>
         </div>
       </div>
@@ -548,8 +610,8 @@
 
   <footer>
     <div class="container footer-row">
-      <span data-i18n="footerCopy">© 2026 منصة VeriLedger Assurance — أطر وقوالب رقابية.</span>
-      <span data-i18n="footerAuthor">إعداد: عصام الجرادي (Esam Al-Garadi)</span>
+      <span>© 2026 منصة VeriLedger Assurance — أطر وقوالب رقابية.</span>
+      <span data-i18n="footerExec">المدير التنفيذي: عصام الجرادي (Esam Al-Garadi)</span>
     </div>
   </footer>
 
@@ -558,192 +620,141 @@
       const translations = {
         ar: {
           pageTitle: "VeriLedger Assurance — أطر وقوالب تدقيق حتمية",
-          openMenuAria: "فتح قائمة الأقسام",
-          closeMenuAria: "إغلاق القائمة",
           navTemplates: "القوالب",
           drawerTitle: "أقسام المنصة",
           menuHome: "الرئيسية",
+          menuAbout: "من نحن",
           menuTemplates: "القوالب الرقمية",
-          menuAbout: "من نحن والحوكمة",
-          menuServices: "الخدمات والضوابط",
+          menuServices: "الخدمات",
           menuGovernance: "السجل والخصوصية",
-          menuContact: "التواصل والاستشارة",
+          menuAdvisory: "الاستشارات",
+          menuContact: "التواصل",
           requestConsult: "اطلب استشارة",
-          callPhone: "اتصال مباشر",
-          emailLabel: "البريد الإلكتروني",
-          phoneLabel: "رقم الجوال",
           badge: "منظومة تدقيق وامتثال محلية أولاً (Local-First)",
           heroTitle: "أطر عمل وقوالب تدقيق حتمية للفرق المالية والرقابية.",
-          heroDesc: "تقدّم منصة VeriLedger Assurance حزم Excel/CSV لفحص تقسيم الفواتير، ومصفوفات الجاهزية للامتثال، وحقائب تدقيق العقود والمستخلصات وفق منطق قاعدة–معيار–نتيجة.",
-          getBundles: "الحصول على الحزم",
-          govControls: "الحوكمة والضوابط",
-          tplKicker: "الحزم والنماذج",
-          tplTitle: "القوالب الرقمية الأساسية",
-          tplLead: "أدوات جاهزة للتشغيل المحلي المباشر دون رفع بيانات المنشأة إلى خوادم خارجية. استبدل روابط Gumroad بروابط المنتجات الفعلية عند النشر.",
-          tpl1Title: "كاشف تقسيم الفواتير خلال 48 ساعة",
-          tpl1Desc: "مخطط CSV ومصنف تحليلي لرصد تجزئة الفواتير المتقاربة زمنياً وقيمياً لتجاوز حدود الصلاحيات.",
-          tpl2Title: "مصفوفة الجاهزية للامتثال",
-          tpl2Desc: "متابعة الالتزامات الضريبية والرقابية مع توثيق الأدلة وحالة المعالجة.",
-          tpl3Title: "حقيبة تدقيق العقود والمستخلصات",
-          tpl3Desc: "التحقق من الاستحقاقات، الخصومات، والارتباطات التعاقدية قبل الصرف.",
-          requestCopy: "طلب النسخة",
+          heroDesc: "حزم Excel/CSV حتمية لفحص تقسيم الفواتير، ومصفوفات الجاهزية للامتثال، وحقائب تدقيق العقود وفق منطق قاعدة–معيار–نتيجة دون رفع دفاتر العملاء خارجياً.",
+          getBundles: "استعراض القوالب الرقمية",
+          viewRules: "قواعد التدقيق والامتثال",
           aboutKicker: "هوية رقابية مستقلة",
-          aboutTitle: "ثقة تبدأ من وضوح الصورة.",
-          aboutLead: "في VeriLedger Assurance ننظر إلى الرقابة بوصفها أداة قرار لا مجرد سجل فجوات؛ نجمع بين الدقة المهنية والصياغة المباشرة.",
+          aboutTitle: "من نحن — ثقة تبدأ من وضوح الصورة.",
+          aboutLead: "نجمع بين خبرة ميدانية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي والامتثال (ZATCA / VAT) وبين بنية محلية حتمية قابلة للتتبع.",
           p1: "<strong>الموضوعية:</strong> تقييم مستقل للضوابط دون مجاملة أو تهويل.",
-          p2: "<strong>الوضوح:</strong> لغة عملية تربط المعيار بالنتيجة مباشرة.",
+          p2: "<strong>الوضوح:</strong> ربط مباشر بين القاعدة الرقابية والنتيجة.",
           p3: "<strong>المسؤولية:</strong> قراءة دقيقة للمسارات المالية وحدود الصلاحيات.",
-          p4: "<strong>السرية المهنية:</strong> صون بيانات العملاء ضمن نطاق التفويض المتفق عليه.",
-          diffTitle: "ما يميزنا عن غيرنا",
-          diffDesc: "خبرة ميدانية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي وتدقيق العقود والامتثال (ZATCA / VAT)، مقترنة بأطر حتمية محلية أولاً (Local-First) وحوكمة إلحاقية (Append-Only) لا ترفع دفاتر العملاء إلى خوادم خارجية.",
-          valTitle: "القيمة المضافة للعملاء",
-          valDesc: "نختصر زمن التحضير للفحص، ونحدّ من الانكشاف الضريبي والمالي، ونحوّل القوائم والجداول الخام إلى أدلة مراجعة جاهزة للاعتماد — لتكون الخطوة التالية أكثر ثقة.",
-          srvKicker: "نطاق العمل والضوابط",
-          srvTitle: "رؤية أوضح للضوابط. قرارات أقوى للمؤسسة.",
-          srvLead: "مسارات استشارية وأدوات تطبيقية مصمّمة لمواءمة الضوابط التشغيلية مع أولويات التشغيل والامتثال.",
-          srv1Title: "المراجعة الداخلية",
-          srv1Desc: "فحص مستقل للعمليات والضوابط التشغيلية لتشخيص الثغرات ورفع كفاءة التنفيذ.",
-          srv1Link: "تعرّف على المراجعة الداخلية",
-          srv2Title: "الضبط والرقابة المالية",
-          srv2Desc: "مراجعة مسارات الاعتماد، وفصل المهام، واتساق التقارير المالية قبل الإغلاق.",
-          srv2Link: "استكشف الضبط المالي",
-          srv3Title: "تقييم المخاطر والضوابط",
-          srv3Desc: "ترتيب المخاطر حسب الأثر والاحتمال وربطها بالضوابط القائمة لتوجيه المتابعة بدقة.",
-          srv3Link: "تعرّف على تقييم المخاطر",
-          govTitle: "سجل غير قابل للتعديل وخصوصية محلية",
-          govLead: "حوكمة إلحاقية (append-only) لحفظ القرارات دون رفع دفاتر العملاء إلى خوادم خارجية.",
-          govNotice: "<strong>ملاحظة التسليم والتسوية:</strong> يتم تسليم الملفات الرقمية تلقائياً عبر Gumroad فور إتمام الشراء، وتبقى الأرصدة داخل المنصة مؤقتاً لحين اعتماد قناة سحب مدعومة.",
-          cntKicker: "التواصل",
-          cntTitle: "لكل منشأة سياقها؛ نحدّد معاً النطاق الأنسب قبل البدء.",
-          ghRepo: "مستودع GitHub",
-          footerCopy: "© 2026 منصة VeriLedger Assurance — أطر وقوالب رقابية.",
-          footerAuthor: "إعداد: عصام الجرادي (Esam Al-Garadi)"
+          p4: "<strong>السرية المهنية:</strong> صون بيانات العملاء ضمن نطاق التفويض.",
+          tplKicker: "EXCEL / CSV — LOCAL-FIRST",
+          tplTitle: "القوالب الرقمية",
+          tplLead: "نماذج منظمة للتشغيل المحلي المباشر. اربط روابط التحميل والمعاينة بملفاتك المعتمدة في المستودع أو Gumroad.",
+          tpl1Title: "كاشف تقسيم الفواتير (48 ساعة)",
+          tpl1Desc: "رصد الفواتير المتقاربة زمنياً وقيمياً لنفس المورد لتجاوز حدود الصلاحيات.",
+          tpl2Title: "مصفوفة الجاهزية للامتثال",
+          tpl2Desc: "متابعة الالتزامات الضريبية والرقابية وربط كل بند بدليل إثبات وحالة معالجة.",
+          tpl3Title: "حقيبة تدقيق العقود والمستخلصات",
+          tpl3Desc: "التحقق من الاستحقاقات، الخصومات، والارتباطات التعاقدية قبل اعتماد الصرف.",
+          previewBtn: "معاينة القاعدة",
+          downloadBtn: "تحميل النموذج",
+          srvKicker: "المحاور المهنية",
+          srvTitle: "الخدمات",
+          srv1Title: "1. التدقيق والامتثال",
+          srv2Title: "2. الحوكمة",
+          srv3Title: "3. القوائم المالية والتحليل",
+          srv4Title: "4. الضوابط الرقابية",
+          srv5Title: "5. محاسبة التكاليف",
+          rulesTitle: "قواعد التدقيق وضوابط الامتثال (Local-First)",
+          rulesLead: "تُنفّذ القواعد محلياً على ملفات المنشأة دون إرسال خارجي، وكل تنبيه يرتبط بمرجع رقابي واضح.",
+          footerExec: "المدير التنفيذي: عصام الجرادي (Esam Al-Garadi)"
         },
         en: {
           pageTitle: "VeriLedger Assurance — Deterministic Audit Frameworks",
-          openMenuAria: "Open sections menu",
-          closeMenuAria: "Close menu",
           navTemplates: "Templates",
           drawerTitle: "Platform Sections",
           menuHome: "Home",
+          menuAbout: "About Us",
           menuTemplates: "Digital Templates",
-          menuAbout: "About & Governance",
-          menuServices: "Services & Controls",
+          menuServices: "Services",
           menuGovernance: "Ledger & Privacy",
-          menuContact: "Contact & Advisory",
+          menuAdvisory: "Advisory",
+          menuContact: "Contact",
           requestConsult: "Request Advisory",
-          callPhone: "Direct Call",
-          emailLabel: "Email",
-          phoneLabel: "Mobile Number",
           badge: "Local-First Audit & Compliance System",
           heroTitle: "Deterministic audit frameworks and templates for finance teams.",
-          heroDesc: "VeriLedger Assurance provides Excel/CSV kits for invoice-splitting detection, compliance readiness matrices, and contract audit packs under a rule–standard–result model.",
-          getBundles: "Get Bundles",
-          govControls: "Governance & Controls",
-          tplKicker: "Bundles & Models",
-          tplTitle: "Core Digital Templates",
-          tplLead: "Ready-to-run local tools without uploading client ledgers to external servers. Replace Gumroad links with live product URLs before publishing.",
-          tpl1Title: "48-Hour Invoice Splitting Detector",
-          tpl1Desc: "CSV schema and analytical classifier flagging closely timed or split invoices that bypass approval limits.",
-          tpl2Title: "Compliance Readiness Matrix",
-          tpl2Desc: "Tracks tax and regulatory obligations with evidence and remediation status.",
-          tpl3Title: "Contract & Progress Billing Audit Pack",
-          tpl3Desc: "Verifies entitlements, retentions, and contractual commitments before payment.",
-          requestCopy: "Request Copy",
+          heroDesc: "Excel/CSV kits for invoice splitting, compliance readiness, and contract audits under a rule–standard–result model without uploading client ledgers.",
+          getBundles: "Browse Digital Templates",
+          viewRules: "Audit & Compliance Rules",
           aboutKicker: "Independent Assurance Identity",
-          aboutTitle: "Trust starts with clarity.",
-          aboutLead: "At VeriLedger Assurance, assurance is a decision tool—not just a gap log—combining professional rigor with direct reporting.",
-          p1: "<strong>Objectivity:</strong> Independent control evaluation without bias.",
-          p2: "<strong>Clarity:</strong> Direct language connecting standard to outcome.",
-          p3: "<strong>Accountability:</strong> Accurate reading of financial flows and authority limits.",
-          p4: "<strong>Confidentiality:</strong> Protecting client data within agreed mandates.",
-          diffTitle: "What Sets Us Apart",
-          diffDesc: "Over 21 years of field experience in internal audit, financial control, contract auditing, and compliance (ZATCA / VAT), paired with Local-First deterministic frameworks and append-only governance.",
-          valTitle: "Client Value Proposition",
-          valDesc: "We shorten audit preparation time, reduce tax and financial exposure, and turn raw schedules into decision-ready assurance evidence.",
-          srvKicker: "Scope & Controls",
-          srvTitle: "Clearer controls. Stronger decisions.",
-          srvLead: "Advisory tracks and practical tools designed to align operational controls with execution and compliance priorities.",
-          srv1Title: "Internal Audit",
-          srv1Desc: "Independent review of operations and controls to diagnose gaps and improve execution.",
-          srv1Link: "Explore Internal Audit",
-          srv2Title: "Financial Control",
-          srv2Desc: "Reviewing approval paths, segregation of duties, and pre-close consistency.",
-          srv2Link: "Explore Financial Control",
-          srv3Title: "Risk & Control Assessment",
-          srv3Desc: "Ranking risks by impact and likelihood and mapping them to active controls.",
-          srv3Link: "Explore Risk Assessment",
-          govTitle: "Append-only ledger and local privacy",
-          govLead: "Append-only governance preserving decisions without uploading client ledgers.",
-          govNotice: "<strong>Delivery & Settlement Note:</strong> Digital files are delivered automatically via Gumroad upon purchase while payout rails are finalized.",
-          cntKicker: "Contact",
-          cntTitle: "Every organization has its context; we define the right scope together.",
-          ghRepo: "GitHub Repository",
-          footerCopy: "© 2026 VeriLedger Assurance Platform — Audit Frameworks.",
-          footerAuthor: "Prepared by Esam Al-Garadi"
+          aboutTitle: "About Us — Trust starts with clarity.",
+          aboutLead: "Over 21 years of field experience in internal audit, financial control, and compliance (ZATCA / VAT) paired with Local-First architecture.",
+          p1: "<strong>Objectivity:</strong> Independent control evaluation.",
+          p2: "<strong>Clarity:</strong> Direct link between rule and outcome.",
+          p3: "<strong>Accountability:</strong> Clear authority boundaries.",
+          p4: "<strong>Confidentiality:</strong> Client data protection.",
+          tplKicker: "EXCEL / CSV — LOCAL-FIRST",
+          tplTitle: "Digital Templates",
+          tplLead: "Structured local-first templates. Link download and preview URLs to your verified repository files or Gumroad.",
+          tpl1Title: "48-Hour Invoice Splitting Detector",
+          tpl1Desc: "Flags closely timed invoices for the same vendor near approval thresholds.",
+          tpl2Title: "Compliance Readiness Matrix",
+          tpl2Desc: "Tracks tax and regulatory obligations with evidence and status.",
+          tpl3Title: "Contracts & Billing Audit Pack",
+          tpl3Desc: "Verifies entitlements, retentions, and commitments before payment.",
+          previewBtn: "Preview Rule",
+          downloadBtn: "Download Template",
+          srvKicker: "Practice Areas",
+          srvTitle: "Services",
+          srv1Title: "1. Audit & Compliance",
+          srv2Title: "2. Governance",
+          srv3Title: "3. Financial Statements & Analysis",
+          srv4Title: "4. Internal Controls",
+          srv5Title: "5. Cost Accounting",
+          rulesTitle: "Audit Rules & Compliance Controls (Local-First)",
+          rulesLead: "Executed locally with zero external upload and full regulatory traceability.",
+          footerExec: "Executive Director: Esam Al-Garadi"
         },
         fr: {
           pageTitle: "VeriLedger Assurance — Cadres d'audit déterministes",
-          openMenuAria: "Ouvrir le menu des sections",
-          closeMenuAria: "Fermer le menu",
           navTemplates: "Modèles",
           drawerTitle: "Sections de la plateforme",
           menuHome: "Accueil",
+          menuAbout: "À propos",
           menuTemplates: "Modèles numériques",
-          menuAbout: "À propos & Gouvernance",
-          menuServices: "Services & Contrôles",
+          menuServices: "Services",
           menuGovernance: "Journal & Confidentialité",
-          menuContact: "Contact & Conseil",
+          menuAdvisory: "Conseil",
+          menuContact: "Contact",
           requestConsult: "Demander un conseil",
-          callPhone: "Appel direct",
-          emailLabel: "E-mail",
-          phoneLabel: "Téléphone mobile",
           badge: "Système d'audit et de conformité Local-First",
           heroTitle: "Cadres et modèles d'audit déterministes pour la finance.",
-          heroDesc: "VeriLedger Assurance propose des kits Excel/CSV pour détecter le fractionnement de factures, la conformité et l'audit des contrats.",
-          getBundles: "Obtenir les packs",
-          govControls: "Gouvernance & Contrôles",
-          tplKicker: "Packs & Modèles",
-          tplTitle: "Modèles numériques essentiels",
-          tplLead: "Outils locaux prêts à l'emploi sans téléverser les données clients. Remplacez les liens Gumroad par les URL finales avant publication.",
+          heroDesc: "Kits Excel/CSV pour le fractionnement de factures, la conformité et l'audit des contrats en mode Local-First.",
+          getBundles: "Voir les modèles numériques",
+          viewRules: "Règles d'audit & conformité",
+          aboutKicker: "Identité d'assurance indépendante",
+          aboutTitle: "À propos — La confiance commence par la clarté.",
+          aboutLead: "Plus de 21 ans d'expérience en audit interne, contrôle financier et conformité (ZATCA / VAT).",
+          p1: "<strong>Objectivité :</strong> Évaluation indépendante.",
+          p2: "<strong>Clarté :</strong> Lien direct règle-résultat.",
+          p3: "<strong>Responsabilité :</strong> Limites d'autorité claires.",
+          p4: "<strong>Confidentialité :</strong> Protection des données.",
+          tplKicker: "EXCEL / CSV — LOCAL-FIRST",
+          tplTitle: "Modèles numériques",
+          tplLead: "Modèles locaux structurés. Reliez les liens de téléchargement à vos fichiers vérifiés ou Gumroad.",
           tpl1Title: "Détecteur de fractionnement (48 h)",
-          tpl1Desc: "Schéma CSV et classificateur analytique repérant les factures rapprochées contournant les seuils.",
+          tpl1Desc: "Repère les factures rapprochées proches des seuils d'approbation.",
           tpl2Title: "Matrice de conformité",
           tpl2Desc: "Suivi des obligations fiscales et réglementaires avec preuves.",
           tpl3Title: "Pack d'audit contrats & décomptes",
-          tpl3Desc: "Vérification des droits, retenues et engagements avant paiement.",
-          requestCopy: "Demander l'accès",
-          aboutKicker: "Identité d'assurance indépendante",
-          aboutTitle: "La confiance commence par la clarté.",
-          aboutLead: "Chez VeriLedger Assurance, nous allions rigueur professionnelle et méthode pragmatique.",
-          p1: "<strong>Objectivité :</strong> Évaluation indépendante des contrôles.",
-          p2: "<strong>Clarté :</strong> Lien direct entre norme et résultat.",
-          p3: "<strong>Responsabilité :</strong> Lecture précise des flux et pouvoirs.",
-          p4: "<strong>Confidentialité :</strong> Protection des données selon le mandat.",
-          diffTitle: "Ce qui nous distingue",
-          diffDesc: "Plus de 21 ans d'expérience en audit interne, contrôle financier et conformité (ZATCA / VAT), avec une approche Local-First et append-only.",
-          valTitle: "Valeur ajoutée client",
-          valDesc: "Réduction du temps de préparation, maîtrise de l'exposition fiscale et transformation des données brutes en preuves d'audit.",
-          srvKicker: "Périmètre & Contrôles",
-          srvTitle: "Des contrôles plus clairs. Des décisions plus solides.",
-          srvLead: "Parcours de conseil et outils alignant les contrôles opérationnels sur les priorités de conformité.",
-          srv1Title: "Audit interne",
-          srv1Desc: "Examen indépendant des processus et contrôles opérationnels.",
-          srv1Link: "Découvrir l'audit interne",
-          srv2Title: "Contrôle financier",
-          srv2Desc: "Revue des circuits d'approbation et séparation des tâches.",
-          srv2Link: "Découvrir le contrôle financier",
-          srv3Title: "Évaluation des risques",
-          srv3Desc: "Classement des risques par impact et probabilité.",
-          srv3Link: "Découvrir l'évaluation des risques",
-          govTitle: "Journal append-only et confidentialité locale",
-          govLead: "Gouvernance append-only sans envoi des grands livres vers l'extérieur.",
-          govNotice: "<strong>Livraison & règlement :</strong> Les fichiers numériques sont livrés automatiquement via Gumroad après achat.",
-          cntKicker: "Contact",
-          cntTitle: "Chaque organisation a son contexte ; définissons le bon périmètre.",
-          ghRepo: "Dépôt GitHub",
-          footerCopy: "© 2026 Plateforme VeriLedger Assurance.",
-          footerAuthor: "Préparé par Esam Al-Garadi"
+          tpl3Desc: "Vérification des droits et retenues avant paiement.",
+          previewBtn: "Aperçu règle",
+          downloadBtn: "Télécharger",
+          srvKicker: "Domaines d'expertise",
+          srvTitle: "Services",
+          srv1Title: "1. Audit & Conformité",
+          srv2Title: "2. Gouvernance",
+          srv3Title: "3. États financiers & Analyse",
+          srv4Title: "4. Contrôles internes",
+          srv5Title: "5. Comptabilité analytique",
+          rulesTitle: "Règles d'audit & contrôles (Local-First)",
+          rulesLead: "Exécution locale sans envoi externe et traçabilité complète.",
+          footerExec: "Directeur exécutif : Esam Al-Garadi"
         }
       };
 
@@ -757,9 +768,6 @@
         document.documentElement.lang = lang;
         document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
         document.title = dict.pageTitle;
-        openBtn.setAttribute("aria-label", dict.openMenuAria);
-        closeBtn.setAttribute("aria-label", dict.closeMenuAria);
-
         document.querySelectorAll("[data-i18n]").forEach((el) => {
           const key = el.dataset.i18n;
           if (dict[key]) el.innerHTML = dict[key];
@@ -769,26 +777,15 @@
         });
       }
 
-      function openDrawer() {
-        backdrop.hidden = false;
-        drawer.hidden = false;
-        openBtn.setAttribute("aria-expanded", "true");
-      }
-      function closeDrawer() {
-        backdrop.hidden = true;
-        drawer.hidden = true;
-        openBtn.setAttribute("aria-expanded", "false");
-      }
+      function openDrawer() { backdrop.hidden = false; drawer.hidden = false; openBtn.setAttribute("aria-expanded", "true"); }
+      function closeDrawer() { backdrop.hidden = true; drawer.hidden = true; openBtn.setAttribute("aria-expanded", "false"); }
 
       openBtn.addEventListener("click", openDrawer);
       closeBtn.addEventListener("click", closeDrawer);
       backdrop.addEventListener("click", closeDrawer);
       drawer.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeDrawer));
       document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
-
-      document.querySelectorAll(".lang-switch button").forEach((btn) => {
-        btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
-      });
+      document.querySelectorAll(".lang-switch button").forEach((btn) => btn.addEventListener("click", () => applyLanguage(btn.dataset.lang)));
     })();
   </script>
 </body>
