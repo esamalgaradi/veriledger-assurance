@@ -168,27 +168,79 @@
     <!-- 1. الرئيسية -->
     <section id="view-home" class="view-section is-active">
       <div class="container">
-        <div class="hero-panel">
-          <div class="badge" data-i18n="badge">حوكمة وضبط حتمي • Local-First • Append-Only</div>
-          <h1 data-i18n="heroTitle">إطار عمل مستقل لتنظيم الفحص الرقابي وتتبع الأدلة.</h1>
-          <p class="lead" data-i18n="heroDesc">تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="order-template.html" data-i18n="btnOrderTpl">طلب قالب</a>
-            <a class="btn btn-outline" href="order-audit.html" data-i18n="btnOrderAudit">طلب خدمة تدقيق</a>
-            <a class="btn btn-outline" href="order-advisory.html" data-i18n="btnOrderAdv">طلب استشارة</a>
-          </div>
-        </div>
-      </div>
+        <div class="hero-panel" style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;">
+  <div style="flex-shrink:0;">
+    <img src="assets/profile.jpg" alt="ESAM Abdulrasheed Ahmed Farea ALGARADI"
+         onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22140%22 height=%22140%22><rect width=%22140%22 height=%22140%22 fill=%22%23E2E8F0%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2250%22 text-anchor=%22middle%22 fill=%22%2364748B%22 dy=%22.35em%22>EA</text></svg>'"
+         style="width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #E0F2FE;box-shadow:0 4px 16px rgba(2,132,199,0.15);" />
+  </div>
+  <div style="flex:1;min-width:240px;">
+    <div class="badge" data-i18n="badge">حوكمة وضبط حتمي • Local-First • Append-Only</div>
+    <h1 data-i18n="heroTitle">إطار عمل مستقل لتنظيم الفحص الرقابي وتتبع الأدلة.</h1>
+    <p class="lead" data-i18n="heroDesc">تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="order-template.html" data-i18n="btnOrderTpl">طلب قالب</a>
+      <a class="btn btn-outline" href="order-audit.html" data-i18n="btnOrderAudit">طلب خدمة تدقيق</a>
+      <a class="btn btn-outline" href="order-advisory.html" data-i18n="btnOrderAdv">طلب استشارة</a>
+    </div>
+  </div>
+</div>
     </section>
 
     <!-- 2. من نحن -->
     <section id="view-about" class="view-section">
-      <div class="container">
-        <div class="view-bar"><span class="crumb">الرئيسية / من نحن</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
-        <div class="section-kicker">ABOUT</div>
-        <h2>من نحن</h2>
-        <p class="lead">تجمع المنصة بين خبرة عملية تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي والامتثال (ZATCA / VAT) وبين منهجية محلية حتمية (Local-First) وسجل إلحاقي (Append-Only).</p>
+  <div class="container">
+    <div class="view-bar">
+      <span class="crumb">الرئيسية / من نحن</span>
+      <a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a>
+    </div>
+
+    <div class="section-kicker">ABOUT</div>
+    <h2>من نحن</h2>
+
+    <div style="display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;margin-top:18px;">
+      <!-- صورة المؤسس -->
+      <div style="flex:0 0 220px;text-align:center;">
+        <img src="assets/profile.jpg" alt="ESAM Abdulrasheed Ahmed Farea ALGARADI"
+             onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22220%22 height=%22280%22><rect width=%22220%22 height=%22280%22 fill=%22%23E2E8F0%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2272%22 text-anchor=%22middle%22 fill=%22%2364748B%22 dy=%22.35em%22>EA</text></svg>'"
+             style="width:220px;height:280px;object-fit:cover;border-radius:14px;border:1px solid var(--border);box-shadow:0 6px 20px rgba(15,23,42,0.08);" />
+        <div style="margin-top:10px;font-weight:800;font-size:.95rem;">ESAM Al GARADI</div>
+        <div style="font-size:.82rem;color:var(--muted);">Executive Director &amp; Lead Auditor</div>
       </div>
+
+      <!-- المقال التسويقي -->
+      <div style="flex:1;min-width:280px;">
+
+        <h3 style="color:var(--sky-dark);font-size:1.25rem;margin-bottom:8px;" data-i18n="aboutH1">
+          خبرة تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي.
+        </h3>
+
+        <p class="lead" data-i18n="aboutP1" style="margin-bottom:14px;">
+          تأسّست <strong>VeriLedger Assurance</strong> لتلبية حاجة حقيقية في السوق: منشآت تريد تنظيم الفحص الرقابي وتوثيق الأدلة دون رفع دفاترها إلى خوادم خارجية، ودون أن تشتري "منتجاً جاهزاً" لا يتناسب مع بيئتها. نحن نقدّم أدوات ومنهجية تعمل محلياً (Local-First)، وتُخزّن القرارات في سجل إلحاقي (Append-Only) لضمان القابلية للمراجعة.
+        </p>
+
+        <p data-i18n="aboutP2" style="margin-bottom:14px;color:var(--slate);font-size:.96rem;">
+          خبرتنا العملية تمتد لأكثر من عقدين في المراجعة الداخلية، والضبط المالي، والامتثال الضريبي (ZATCA / VAT)، ومحاسبة التكاليف، وتقييم المخاطر، وتصميم الضوابط الرقابية. عملنا مع منشآت صناعية، ومقاولات، ومؤسسات تجارية، ومصارف وشركات صرافة — وهذا ما انعكس على "حقائب التدقيق" القطاعية التي نقدّمها.
+        </p>
+
+        <p data-i18n="aboutP3" style="margin-bottom:14px;color:var(--slate);font-size:.96rem;">
+          نحن لا نبيع "وعوداً"؛ نبيع <strong>آلية عمل موثّقة</strong>: قوالب Excel/CSV حتمية، حقائب تدقيق قطاعية، وخدمة Audit Sprint تشخيصية في 5–7 أيام. ما لا نقدّمه: لا نصدر حكماً فنياً أو شهادة امتثال، ولا نستبدل المراجع الخارجي أو المستشار القانوني أو المهندس. أدواتنا تُنظّم العمل، والقرار الفني يبقى لأصحابه.
+        </p>
+
+        <div class="notice" style="margin-top:10px;" data-i18n="aboutValues">
+          <strong>قيمنا الثلاث:</strong> (1) <strong>الشفافية</strong> — نُعلن نطاق العمل والحدود قبل أي ارتباط؛ (2) <strong>الخصوصية</strong> — بيانات العميل تبقى محلياً؛ (3) <strong>الحتمية</strong> — كل خطوة قابلة للتتبع عبر سجل إلحاقي.
+        </div>
+
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;">
+          <a class="btn btn-primary" href="order-audit.html" data-i18n="aboutCta1">طلب خدمة تدقيق</a>
+          <a class="btn btn-outline" href="order-advisory.html" data-i18n="aboutCta2">طلب استشارة</a>
+          <a class="btn btn-outline" href="https://wa.me/967737825750" target="_blank" rel="noopener" data-i18n="aboutCta3">تواصل مباشر</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
     </section>
 
     <!-- 3. القوالب الرقمية والأسعار — محدّث -->
