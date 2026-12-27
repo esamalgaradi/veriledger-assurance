@@ -1,108 +1,222 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>P2P Red-Flag Tracker — VeriLedger Assurance</title>
-<style>
-:root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#fff;--surface:#F8FAFC;--border:#E2E8F0;}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;}
-.wrap{width:min(1000px,92vw);margin-inline:auto;padding:28px 0 60px;}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
-.btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
-.btn-primary:hover{background:var(--sky-dark);}
-.lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);}
-.lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
-.lang-switch button.active{background:var(--navy);color:#fff;}
-.badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#E0F2FE;color:var(--sky-dark);border-inline-start:3px solid var(--gold);font-size:.8rem;font-weight:700;margin-bottom:12px;}
-h1{font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.25;margin-bottom:10px;}
-h2{font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--sky-dark);margin:26px 0 10px;border-bottom:2px solid var(--border);padding-bottom:6px;}
-.lead{color:var(--slate);font-size:1rem;margin-bottom:18px;max-width:75ch;}
-ul.checks{list-style:none;display:flex;flex-direction:column;gap:8px;margin:10px 0 18px;}
-ul.checks li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.93rem;}
-ul.checks li strong{color:var(--sky-dark);}
-.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:12px 0;}
-table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
-th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top;}
-th{background:var(--surface);font-weight:800;white-space:nowrap;}
-.price{font-size:1.6rem;font-weight:800;color:var(--navy);margin:6px 0 4px;}
-.price small{font-size:.85rem;color:var(--muted);font-weight:600;}
-.notice{margin-top:18px;background:#FFFBEB;border:1px solid #FDE68A;border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px;color:var(--slate);font-size:.9rem;}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
-.ltr{direction:ltr;text-align:left;}
-footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px;}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales & AR Red-Flag Tracker — VeriLedger Assurance</title>
+  <style>
+    :root { --navy:#0F172A; --slate:#334155; --muted:#64748B; --sky:#0284C7; --sky-dark:#0369A1; --gold:#D97706; --bg:#fff; --surface:#F8FAFC; --border:#E2E8F0; }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;}
+    .wrap{width:min(1000px,92vw);margin-inline:auto;padding:28px 0 60px;}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+    .btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
+    .btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
+    .btn-primary:hover{background:var(--sky-dark);}
+    .lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);}
+    .lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
+    .lang-switch button.active{background:var(--navy);color:#fff;}
+    .badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#E0F2FE;color:var(--sky-dark);border-inline-start:3px solid var(--gold);font-size:.8rem;font-weight:700;margin-bottom:12px;}
+    h1{font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.25;margin-bottom:10px;}
+    h2{font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--sky-dark);margin:26px 0 10px;border-bottom:2px solid var(--border);padding-bottom:6px;}
+    .lead{color:var(--slate);font-size:1rem;margin-bottom:18px;max-width:75ch;}
+    ul.checks{list-style:none;display:flex;flex-direction:column;gap:8px;margin:10px 0 18px;}
+    ul.checks li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.93rem;}
+    ul.checks li strong{color:var(--sky-dark);}
+    .table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:12px 0;}
+    table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+    th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top;}
+    th{background:var(--surface);font-weight:800;white-space:nowrap;}
+    .price{font-size:1.6rem;font-weight:800;color:var(--navy);margin:6px 0 4px;}
+    .price small{font-size:.85rem;color:var(--muted);font-weight:600;}
+    .notice{margin-top:18px;background:#FFFBEB;border:1px solid #FDE68A;border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px;color:var(--slate);font-size:.9rem;}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+    .meta{font-size:.8rem;color:var(--muted);font-weight:700;}
+    .ltr{direction:ltr;text-align:left;}
+    footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px;}
+  </style>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
     <a class="btn" href="../index.html" data-i18n="back">← العودة للرئيسية</a>
     <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-      <div class="lang-switch"><button data-lang="ar" class="active">AR</button><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
-      <a class="btn btn-primary" href="../order-template.html?item=P2P Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب القالب</a>
+      <div class="lang-switch">
+        <button data-lang="ar" class="active">AR</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="fr">FR</button>
+      </div>
+      <a class="btn btn-primary" href="../order-template.html?item=Sales & AR Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب القالب</a>
     </div>
   </div>
-  <div class="badge" data-i18n="badge">Level 1 • Operational Red Flags • Local-First</div>
-  <h1 data-i18n="title">رادار المخاطر في المشتريات — P2P Red-Flag Tracker</h1>
-  <p class="lead" data-i18n="intro">أداة لفحص دورة المشتريات (Procure-to-Pay) لاكتشاف الفواتير المكررة، تقسيم أوامر الشراء، الموردين المشبوهين، والفروقات بين أمر الشراء والفاتورة والاستلام. تعمل محلياً (Local-First) وتحفظ قرارات المراجع في سجل إلحاقي (Append-Only).</p>
+
+  <div class="badge" data-i18n="badge">Local-First • Append-Only • O2C Control</div>
+  <h1 data-i18n="title">كشف الفواتير المكررة وأخطاء المبيعات — Sales & AR Red-Flag Tracker</h1>
+  <p class="lead" data-i18n="intro">أداة تدقيق مبيعات مصممة لفرق المالية والرقابة الداخلية لاكتشاف الفواتير المكررة، فجوات التسلسل، الخصومات غير المصرح بها، وأخطاء الضريبة قبل أن تتحول إلى نزاعات تحصيل أو ملاحظات رقابية. تعمل بالكامل على بياناتك المحلية (Local-First) وتحفظ قرارات المراجع بسجل إلحاقي (Append-Only).</p>
+
   <div class="price">$59 <small data-i18n="priceNote">(قالب Excel/CSV جاهز للاستخدام)</small></div>
 
-  <h2 data-i18n="hChecks">فلاتر الخطر التي يفحصها القالب</h2>
+  <h2 data-i18n="hChecks">ما الذي يفحصه القالب؟ (6 فلاتر خطر)</h2>
   <ul class="checks">
-    <li data-i18n="c1"><strong>1. الفواتير المكررة:</strong> نفس المورد، نفس المبلغ، تاريخ متقارب أو مرجع مكرر.</li>
-    <li data-i18n="c2"><strong>2. تقسيم أوامر الشراء (Split POs):</strong> تجزئة الطلبات لتجاوز حدود الاعتماد.</li>
-    <li data-i18n="c3"><strong>3. فجوات تسلسل PO/GRN:</strong> أوامر أو استلامات مفقودة دون إشعار.</li>
-    <li data-i18n="c4"><strong>4. مطابقة ثلاثية (3-Way Match):</strong> انحراف بين PO والفاتورة والاستلام.</li>
-    <li data-i18n="c5"><strong>5. موردون بلا اعتماد:</strong> فواتير من موردين غير مدرجين أو منتهي صلاحية سجلهم.</li>
-    <li data-i18n="c6"><strong>6. توقيت غير معتاد:</strong> فواتير معتمدة في نهاية الأسبوع/الشهر.</li>
+    <li data-i18n="c1"><strong>1. الفواتير المكررة:</strong> نفس العميل، نفس المبلغ، وتاريخ متقارب أو رقم مرجعي مكرر.</li>
+    <li data-i18n="c2"><strong>2. فجوات تسلسل الفواتير:</strong> أرقام فواتير مفقودة أو ملغاة دون إشعار دائن مرتبط.</li>
+    <li data-i18n="c3"><strong>3. انحراف الأسعار والخصومات:</strong> خصم يتجاوز السقف المعتمد أو سعر وحدة أقل من القائمة.</li>
+    <li data-i18n="c4"><strong>4. أخطاء الضريبة (VAT/Tax):</strong> نسبة خاطئة أو احتساب غير متطابق مع نوع الفاتورة/العميل.</li>
+    <li data-i18n="c5"><strong>5. الإشعارات الدائنة غير المرتبطة:</strong> مرتجع أو إشعار خصم دون فاتورة أصلية أو بعد إغلاق الفترة.</li>
+    <li data-i18n="c6"><strong>6. أخطاء التوقيت (Cutoff):</strong> فواتير صادرة في عطلة نهاية الأسبوع أو في آخر ساعات نهاية الشهر/السنة.</li>
   </ul>
 
-  <h2 data-i18n="hObj">الأهداف</h2>
+  <h2 data-i18n="hObj">الأهداف التي يحققها القالب</h2>
   <ul class="checks">
-    <li data-i18n="o1">تقليل مخاطر الاحتيال والإنفاق غير المصرح به.</li>
-    <li data-i18n="o2">تسريع اكتشاف الفواتير المكررة قبل الدفع.</li>
-    <li data-i18n="o3">إثبات رقابة فعالة على دورة المشتريات.</li>
-    <li data-i18n="o4">توفير سجل قرارات قابل للمراجعة.</li>
+    <li data-i18n="o1">تقليل احتمال تحصيل مبالغ غير مستحقة أو مضاعفة.</li>
+    <li data-i18n="o2">إثبات وجود رقابة فعلية على تسلسل الفواتير قبل الإقرار الضريبي.</li>
+    <li data-i18n="o3">تسريع إجراءات المتابعة عبر تصنيف الأولوية (Cleared / Hold / Escalated).</li>
+    <li data-i18n="o4">توفير سجل قرارات قابل للمراجعة الخارجية والداخلية.</li>
   </ul>
 
-  <h2 data-i18n="hCols">هيكل الأعمدة (CSV)</h2>
+  <h2 data-i18n="hCols">هيكل الأعمدة الجاهز (CSV / Excel)</h2>
   <div class="table-wrap">
     <table>
       <thead><tr><th data-i18n="thCol">العمود</th><th data-i18n="thDesc">الوصف</th></tr></thead>
       <tbody>
         <tr><td class="ltr">doc_id</td><td data-i18n="d1">معرّف داخلي فريد</td></tr>
-        <tr><td class="ltr">vendor_id / vendor_name</td><td data-i18n="d2">رمز واسم المورد</td></tr>
-        <tr><td class="ltr">po_number / grn_number / invoice_number</td><td data-i18n="d3">أرقام أمر الشراء والاستلام والفاتورة</td></tr>
+        <tr><td class="ltr">customer_id / customer_name</td><td data-i18n="d2">رمز واسم العميل</td></tr>
+        <tr><td class="ltr">invoice_number</td><td data-i18n="d3">رقم الفاتورة</td></tr>
         <tr><td class="ltr">invoice_date</td><td data-i18n="d4">تاريخ الفاتورة</td></tr>
-        <tr><td class="ltr">gross_amount / vat_amount / net_amount</td><td data-i18n="d5">المبالغ قبل الضريبة والضريبة والصافي</td></tr>
-        <tr><td class="ltr">match_status</td><td data-i18n="d6">حالة المطابقة (Matched / Variance)</td></tr>
-        <tr><td class="ltr">red_flag_type</td><td data-i18n="d7">نوع الخطر (Duplicate, Split_PO, Sequence_Gap, 3Way_Mismatch, Unapproved_Vendor, Weekend_Posting)</td></tr>
-        <tr><td class="ltr">reviewer_decision</td><td data-i18n="d8">قرار المراجع (Cleared, Hold_For_Review, Escalated)</td></tr>
-        <tr><td class="ltr">append_only_note</td><td data-i18n="d9">ملاحظة المراجع غير القابلة للحذف</td></tr>
+        <tr><td class="ltr">gross_amount</td><td data-i18n="d5">المبلغ قبل الضريبة</td></tr>
+        <tr><td class="ltr">discount_pct</td><td data-i18n="d6">نسبة الخصم %</td></tr>
+        <tr><td class="ltr">vat_amount</td><td data-i18n="d7">قيمة الضريبة</td></tr>
+        <tr><td class="ltr">net_amount</td><td data-i18n="d8">الصافي</td></tr>
+        <tr><td class="ltr">credit_note_ref</td><td data-i18n="d9">مرجع الإشعار الدائن إن وجد</td></tr>
+        <tr><td class="ltr">red_flag_type</td><td data-i18n="d10">نوع الخطر (Exact_Duplicate, Sequence_Gap, Excess_Discount, VAT_Error, Unlinked_Credit_Note, Weekend_Posting)</td></tr>
+        <tr><td class="ltr">reviewer_decision</td><td data-i18n="d11">قرار المراجع (Cleared, Hold_For_Review, Escalated)</td></tr>
+        <tr><td class="ltr">append_only_note</td><td data-i18n="d12">ملاحظة المراجع غير القابلة للحذف</td></tr>
       </tbody>
     </table>
   </div>
 
-  <div class="notice" data-i18n="notice"><strong>تنبيه مهني:</strong> أداة تنظيم فحص وتوثيق داخلي؛ لا تُصدر حكماً فنياً نهائياً ولا تُعدّ شهادة امتثال أو بديلاً عن المراجع الخارجي. القرار النهائي للمراجع المسؤول.</div>
+  <h2 data-i18n="hSample">عينة CSV</h2>
+  <p class="lead ltr" style="font-family:monospace;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px;font-size:.8rem;overflow-x:auto;">
+doc_id,customer_id,invoice_number,invoice_date,gross_amount,discount_pct,vat_amount,net_amount,credit_note_ref,red_flag_type,reviewer_decision,append_only_note<br>
+INV-1001,C-204,SI-2026-0001,2026-01-03,1000,0,150,1150,,Cleared,مطابق<br>
+INV-1002,C-204,SI-2026-0002,2026-01-04,1000,0,150,1150,,Exact_Duplicate,Hold_For_Review,يشتبه تكرار مع INV-1001<br>
+INV-1003,C-318,SI-2026-0004,2026-01-07,2500,20,375,2875,,Excess_Discount,Escalated,الخصم يتجاوز السقف 10%
+  </p>
+
+  <div class="notice" data-i18n="notice">
+    <strong>تنبيه مهني (حدود النطاق):</strong> هذا القالب أداة لتنظيم الفحص والتوثيق الداخلي. لا يُصدر حكماً فنياً نهائياً، ولا يُعدّ شهادة امتثال ضريبي أو بديلاً عن المراجع الخارجي أو المستشار القانوني. القرار النهائي يبقى للمراجع المسؤول.
+  </div>
 
   <div class="actions">
-    <a class="btn btn-primary" href="../order-template.html?item=P2P Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب القالب ($59)</a>
+    <a class="btn btn-primary" href="../order-template.html?item=Sales & AR Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب القالب ($59)</a>
+    <a class="btn" href="../templates/sales-ar-red-flag-sample.csv" download data-i18n="sampleBtn">تحميل العينة CSV</a>
     <a class="btn" href="../index.html#catalog" data-i18n="catalogBtn">جميع القوالب</a>
   </div>
+
   <footer>© 2026 VeriLedger Assurance — <span data-i18n="footer">جميع الحقوق محفوظة</span></footer>
 </div>
+
 <script>
 const DICT = {
-  ar:{back:"← العودة للرئيسية",orderBtn:"طلب القالب",badge:"المستوى 1 • الألم المباشر • Local-First",title:"رادار المخاطر في المشتريات — P2P Red-Flag Tracker",intro:"أداة لفحص دورة المشتريات (Procure-to-Pay) لاكتشاف الفواتير المكررة، تقسيم أوامر الشراء، الموردين المشبوهين، والفروقات بين أمر الشراء والفاتورة والاستلام. تعمل محلياً (Local-First) وتحفظ قرارات المراجع في سجل إلحاقي (Append-Only).",priceNote:"(قالب Excel/CSV جاهز للاستخدام)",hChecks:"فلاتر الخطر",c1:"<strong>1. الفواتير المكررة:</strong> نفس المورد، نفس المبلغ، تاريخ متقارب أو مرجع مكرر.",c2:"<strong>2. تقسيم أوامر الشراء (Split POs):</strong> تجزئة الطلبات لتجاوز حدود الاعتماد.",c3:"<strong>3. فجوات تسلسل PO/GRN:</strong> أوامر أو استلامات مفقودة دون إشعار.",c4:"<strong>4. مطابقة ثلاثية (3-Way Match):</strong> انحراف بين PO والفاتورة والاستلام.",c5:"<strong>5. موردون بلا اعتماد:</strong> فواتير من موردين غير مدرجين أو منتهي صلاحية سجلهم.",c6:"<strong>6. توقيت غير معتاد:</strong> فواتير معتمدة في نهاية الأسبوع/الشهر.",hObj:"الأهداف",o1:"تقليل مخاطر الاحتيال والإنفاق غير المصرح به.",o2:"تسريع اكتشاف الفواتير المكررة قبل الدفع.",o3:"إثبات رقابة فعالة على دورة المشتريات.",o4:"توفير سجل قرارات قابل للمراجعة.",hCols:"هيكل الأعمدة",thCol:"العمود",thDesc:"الوصف",d1:"معرّف داخلي فريد",d2:"رمز واسم المورد",d3:"أرقام أمر الشراء والاستلام والفاتورة",d4:"تاريخ الفاتورة",d5:"المبالغ قبل الضريبة والضريبة والصافي",d6:"حالة المطابقة (Matched / Variance)",d7:"نوع الخطر (Duplicate, Split_PO, Sequence_Gap, 3Way_Mismatch, Unapproved_Vendor, Weekend_Posting)",d8:"قرار المراجع (Cleared, Hold_For_Review, Escalated)",d9:"ملاحظة المراجع غير القابلة للحذف",notice:"<strong>تنبيه مهني:</strong> أداة تنظيم فحص وتوثيق داخلي؛ لا تُصدر حكماً فنياً نهائياً ولا تُعدّ شهادة امتثال. القرار النهائي للمراجع المسؤول.",catalogBtn:"جميع القوالب",footer:"جميع الحقوق محفوظة"},
-  en:{back:"← Back to Home",orderBtn:"Order Template",badge:"Level 1 • Operational Red Flags • Local-First",title:"P2P Red-Flag Tracker — Procurement Risk Radar",intro:"A Procure-to-Pay audit tool to detect duplicate invoices, split purchase orders, suspicious vendors, and PO/Invoice/GRN mismatches. Local-First with an Append-Only reviewer decision log.",priceNote:"(Ready-to-use Excel/CSV template)",hChecks:"Red-Flag Filters",c1:"<strong>1. Duplicate Invoices:</strong> same vendor, amount, close date or duplicated reference.",c2:"<strong>2. Split POs:</strong> order splitting to bypass approval limits.",c3:"<strong>3. PO/GRN Sequence Gaps:</strong> missing orders or receipts without notice.",c4:"<strong>4. 3-Way Match:</strong> variance between PO, invoice and goods receipt.",c5:"<strong>5. Unapproved Vendors:</strong> invoices from vendors not on the approved list or expired records.",c6:"<strong>6. Unusual Timing:</strong> invoices approved at weekend/month-end.",hObj:"Objectives",o1:"Reduce fraud and unauthorized spend risk.",o2:"Detect duplicate invoices before payment.",o3:"Demonstrate effective P2P control.",o4:"Provide a reviewable decision log.",hCols:"Column Structure",thCol:"Column",thDesc:"Description",d1:"Unique internal ID",d2:"Vendor code and name",d3:"PO, GRN, and invoice numbers",d4:"Invoice date",d5:"Gross, VAT, and net amounts",d6:"Match status (Matched / Variance)",d7:"Red flag type (Duplicate, Split_PO, Sequence_Gap, 3Way_Mismatch, Unapproved_Vendor, Weekend_Posting)",d8:"Reviewer decision (Cleared, Hold_For_Review, Escalated)",d9:"Append-only reviewer note",notice:"<strong>Professional Notice:</strong> Internal review and documentation tool; not a final professional opinion or compliance certificate. Final judgment remains with the responsible reviewer.",catalogBtn:"All Templates",footer:"All rights reserved"},
-  fr:{back:"← Retour à l'accueil",orderBtn:"Commander le modèle",badge:"Niveau 1 • Alertes opérationnelles • Local-First",title:"P2P Red-Flag Tracker — Radar des risques achats",intro:"Outil d'audit Procure-to-Pay pour détecter les factures en double, les bons de commande fractionnés, les fournisseurs suspects et les écarts PO/Facture/Réception. Local-First avec journal Append-Only des décisions.",priceNote:"(Modèle Excel/CSV prêt à l'emploi)",hChecks:"Filtres d'alerte",c1:"<strong>1. Factures en double :</strong> même fournisseur, même montant, date proche ou référence dupliquée.",c2:"<strong>2. Fractionnement des commandes (Split POs) :</strong> division des commandes pour contourner les seuils d'approbation.",c3:"<strong>3. Écarts de séquence PO/GRN :</strong> commandes ou réceptions manquantes sans avis.",c4:"<strong>4. Rapprochement 3 voies :</strong> écart entre PO, facture et réception.",c5:"<strong>5. Fournisseurs non approuvés :</strong> factures de fournisseurs non listés ou dossier expiré.",c6:"<strong>6. Timing inhabituel :</strong> factures approuvées le week-end ou en fin de mois.",hObj:"Objectifs",o1:"Réduire les risques de fraude et de dépenses non autorisées.",o2:"Détecter les factures en double avant paiement.",o3:"Prouver un contrôle effectif du processus P2P.",o4:"Fournir un journal de décisions auditable.",hCols:"Structure des colonnes",thCol:"Colonne",thDesc:"Description",d1:"ID interne unique",d2:"Code et nom du fournisseur",d3:"Numéros PO, GRN et facture",d4:"Date de facture",d5:"Montants HT, TVA et net",d6:"Statut de rapprochement (Matched / Variance)",d7:"Type d'alerte (Duplicate, Split_PO, Sequence_Gap, 3Way_Mismatch, Unapproved_Vendor, Weekend_Posting)",d8:"Décision du réviseur (Cleared, Hold_For_Review, Escalated)",d9:"Note du réviseur en Append-Only",notice:"<strong>Avis professionnel :</strong> Outil de revue et de documentation interne ; ne constitue pas une opinion professionnelle finale ni un certificat de conformité. Le jugement final reste au réviseur responsable.",catalogBtn:"Tous les modèles",footer:"Tous droits réservés"}
+  ar: {
+    back: "← العودة للرئيسية", orderBtn: "طلب القالب", badge: "Local-First • Append-Only • O2C Control",
+    title: "كشف الفواتير المكررة وأخطاء المبيعات — Sales & AR Red-Flag Tracker",
+    intro: "أداة تدقيق مبيعات مصممة لفرق المالية والرقابة الداخلية لاكتشاف الفواتير المكررة، فجوات التسلسل، الخصومات غير المصرح بها، وأخطاء الضريبة قبل أن تتحول إلى نزاعات تحصيل أو ملاحظات رقابية. تعمل بالكامل على بياناتك المحلية (Local-First) وتحفظ قرارات المراجع بسجل إلحاقي (Append-Only).",
+    priceNote: "(قالب Excel/CSV جاهز للاستخدام)",
+    hChecks: "ما الذي يفحصه القالب؟ (6 فلاتر خطر)",
+    c1: "<strong>1. الفواتير المكررة:</strong> نفس العميل، نفس المبلغ، وتاريخ متقارب أو رقم مرجعي مكرر.",
+    c2: "<strong>2. فجوات تسلسل الفواتير:</strong> أرقام فواتير مفقودة أو ملغاة دون إشعار دائن مرتبط.",
+    c3: "<strong>3. انحراف الأسعار والخصومات:</strong> خصم يتجاوز السقف المعتمد أو سعر وحدة أقل من القائمة.",
+    c4: "<strong>4. أخطاء الضريبة (VAT/Tax):</strong> نسبة خاطئة أو احتساب غير متطابق مع نوع الفاتورة/العميل.",
+    c5: "<strong>5. الإشعارات الدائنة غير المرتبطة:</strong> مرتجع أو إشعار خصم دون فاتورة أصلية أو بعد إغلاق الفترة.",
+    c6: "<strong>6. أخطاء التوقيت (Cutoff):</strong> فواتير صادرة في عطلة نهاية الأسبوع أو في آخر ساعات نهاية الشهر/السنة.",
+    hObj: "الأهداف التي يحققها القالب",
+    o1: "تقليل احتمال تحصيل مبالغ غير مستحقة أو مضاعفة.",
+    o2: "إثبات وجود رقابة فعلية على تسلسل الفواتير قبل الإقرار الضريبي.",
+    o3: "تسريع إجراءات المتابعة عبر تصنيف الأولوية (Cleared / Hold / Escalated).",
+    o4: "توفير سجل قرارات قابل للمراجعة الخارجية والداخلية.",
+    hCols: "هيكل الأعمدة الجاهز (CSV / Excel)",
+    thCol: "العمود", thDesc: "الوصف",
+    d1: "معرّف داخلي فريد", d2: "رمز واسم العميل", d3: "رقم الفاتورة", d4: "تاريخ الفاتورة",
+    d5: "المبلغ قبل الضريبة", d6: "نسبة الخصم %", d7: "قيمة الضريبة", d8: "الصافي",
+    d9: "مرجع الإشعار الدائن إن وجد", d10: "نوع الخطر (Exact_Duplicate, Sequence_Gap, Excess_Discount, VAT_Error, Unlinked_Credit_Note, Weekend_Posting)",
+    d11: "قرار المراجع (Cleared, Hold_For_Review, Escalated)", d12: "ملاحظة المراجع غير القابلة للحذف",
+    hSample: "عينة CSV",
+    notice: "<strong>تنبيه مهني (حدود النطاق):</strong> هذا القالب أداة لتنظيم الفحص والتوثيق الداخلي. لا يُصدر حكماً فنياً نهائياً، ولا يُعدّ شهادة امتثال ضريبي أو بديلاً عن المراجع الخارجي أو المستشار القانوني. القرار النهائي يبقى للمراجع المسؤول.",
+    sampleBtn: "تحميل العينة CSV", catalogBtn: "جميع القوالب", footer: "جميع الحقوق محفوظة"
+  },
+  en: {
+    back: "← Back to Home", orderBtn: "Order Template", badge: "Local-First • Append-Only • O2C Control",
+    title: "Sales & AR Red-Flag Tracker — Duplicate Invoices & Sales Errors",
+    intro: "A sales audit tool for finance and internal control teams to detect duplicate invoices, sequence gaps, unauthorized discounts, and VAT errors before they become collection disputes or audit findings. Fully Local-First and stores reviewer decisions in an Append-Only log.",
+    priceNote: "(Ready-to-use Excel/CSV template)",
+    hChecks: "What does the template check? (6 red-flag filters)",
+    c1: "<strong>1. Duplicate Invoices:</strong> same customer, same amount, close date or duplicated reference.",
+    c2: "<strong>2. Invoice Sequence Gaps:</strong> missing or cancelled invoice numbers without a linked credit note.",
+    c3: "<strong>3. Pricing & Discount Deviations:</strong> discount above approved ceiling or unit price below price list.",
+    c4: "<strong>4. VAT/Tax Mismatch:</strong> wrong rate or calculation not matching invoice/customer type.",
+    c5: "<strong>5. Unlinked Credit Notes:</strong> credit or return recorded without original invoice or after period close.",
+    c6: "<strong>6. Cutoff / Weekend Posting:</strong> invoices issued on weekends or in the last hours of month/year end.",
+    hObj: "Objectives Achieved",
+    o1: "Reduce risk of collecting undue or duplicated amounts.",
+    o2: "Evidence effective control over invoice sequencing before tax filing.",
+    o3: "Speed up follow-up via priority classification (Cleared / Hold / Escalated).",
+    o4: "Provide a decision log reviewable by internal and external auditors.",
+    hCols: "Ready Column Structure (CSV / Excel)",
+    thCol: "Column", thDesc: "Description",
+    d1: "Unique internal ID", d2: "Customer code and name", d3: "Invoice number", d4: "Invoice date",
+    d5: "Gross amount before tax", d6: "Discount %", d7: "VAT amount", d8: "Net amount",
+    d9: "Credit note reference (if any)", d10: "Red flag type (Exact_Duplicate, Sequence_Gap, Excess_Discount, VAT_Error, Unlinked_Credit_Note, Weekend_Posting)",
+    d11: "Reviewer decision (Cleared, Hold_For_Review, Escalated)", d12: "Append-only reviewer note",
+    hSample: "CSV Sample",
+    notice: "<strong>Professional Notice (Scope Limits):</strong> This template is a tool for organizing internal review and documentation. It does not issue a final professional opinion, does not constitute a tax compliance certificate, and does not replace an external auditor or legal counsel. Final judgment remains with the responsible reviewer.",
+    sampleBtn: "Download CSV Sample", catalogBtn: "All Templates", footer: "All rights reserved"
+  },
+  fr: {
+    back: "← Retour à l'accueil", orderBtn: "Commander le modèle", badge: "Local-First • Append-Only • Contrôle O2C",
+    title: "Sales & AR Red-Flag Tracker — Factures en double et erreurs de ventes",
+    intro: "Outil d'audit des ventes pour les équipes finance et contrôle interne afin de détecter les factures en double, les écarts de séquence, les remises non autorisées et les erreurs de TVA avant qu'elles ne deviennent des litiges de recouvrement ou des constats d'audit. 100% Local-First avec journal Append-Only des décisions.",
+    priceNote: "(Modèle Excel/CSV prêt à l'emploi)",
+    hChecks: "Que vérifie le modèle ? (6 filtres d'alerte)",
+    c1: "<strong>1. Factures en double :</strong> même client, même montant, date proche ou référence dupliquée.",
+    c2: "<strong>2. Écarts de séquence :</strong> numéros de facture manquants ou annulés sans avoir lié.",
+    c3: "<strong>3. Écarts de prix et remises :</strong> remise au-delà du plafond approuvé ou prix inférieur au tarif.",
+    c4: "<strong>4. Erreur TVA/Tax :</strong> taux erroné ou calcul non conforme au type de facture/client.",
+    c5: "<strong>5. Avoirs non liés :</strong> retour ou avoir enregistré sans facture d'origine ou après clôture.",
+    c6: "<strong>6. Cutoff / Week-end :</strong> factures émises le week-end ou en fin de mois/année.",
+    hObj: "Objectifs atteints",
+    o1: "Réduire le risque d'encaisser des montants indus ou dupliqués.",
+    o2: "Prouver un contrôle effectif de la séquence des factures avant la déclaration fiscale.",
+    o3: "Accélérer le suivi via une classification prioritaire (Cleared / Hold / Escalated).",
+    o4: "Fournir un journal de décisions auditable en interne et en externe.",
+    hCols: "Structure des colonnes (CSV / Excel)",
+    thCol: "Colonne", thDesc: "Description",
+    d1: "ID interne unique", d2: "Code et nom du client", d3: "Numéro de facture", d4: "Date de facture",
+    d5: "Montant HT", d6: "Remise %", d7: "Montant TVA", d8: "Montant net",
+    d9: "Référence avoir (le cas échéant)", d10: "Type d'alerte (Exact_Duplicate, Sequence_Gap, Excess_Discount, VAT_Error, Unlinked_Credit_Note, Weekend_Posting)",
+    d11: "Décision du réviseur (Cleared, Hold_For_Review, Escalated)", d12: "Note du réviseur en Append-Only",
+    hSample: "Échantillon CSV",
+    notice: "<strong>Avis professionnel (limites de périmètre) :</strong> Ce modèle est un outil d'organisation de la revue interne et de la documentation. Il n'émet pas d'opinion professionnelle finale, ne constitue pas un certificat de conformité fiscale et ne remplace pas un auditeur externe ou un conseil juridique. Le jugement final reste au réviseur responsable.",
+    sampleBtn: "Télécharger l'échantillon CSV", catalogBtn: "Tous les modèles", footer: "Tous droits réservés"
+  }
 };
+
 let currentLang = localStorage.getItem("vl_lang") || "ar";
-function applyLang(lang){if(!DICT[lang])lang="ar";currentLang=lang;localStorage.setItem("vl_lang",lang);document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";const dict=DICT[lang];document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(dict[k])el.innerHTML=dict[k];});document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));}
-document.querySelectorAll(".lang-switch button").forEach(btn=>btn.addEventListener("click",()=>applyLang(btn.dataset.lang)));
+function applyLang(lang) {
+  if (!DICT[lang]) lang = "ar";
+  currentLang = lang;
+  localStorage.setItem("vl_lang", lang);
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  const dict = DICT[lang];
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.dataset.i18n;
+    if (dict[k]) el.innerHTML = dict[k];
+  });
+  document.querySelectorAll(".lang-switch button").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+}
+document.querySelectorAll(".lang-switch button").forEach(btn => btn.addEventListener("click", () => applyLang(btn.dataset.lang)));
 applyLang(currentLang);
 </script>
 </body>
-</html>
+</html> 
