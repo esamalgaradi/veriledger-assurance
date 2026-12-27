@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fixed Assets & CapEx Register — VeriLedger Assurance</title>
+<style>
+:root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#fff;--surface:#F8FAFC;--border:#E2E8F0;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;}
+.wrap{width:min(1000px,92vw);margin-inline:auto;padding:28px 0 60px;}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
+.btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
+.btn-primary:hover{background:var(--sky-dark);}
+.lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);}
+.lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
+.lang-switch button.active{background:var(--navy);color:#fff;}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#E0F2FE;color:var(--sky-dark);border-inline-start:3px solid var(--gold);font-size:.8rem;font-weight:700;margin-bottom:12px;}
+h1{font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.25;margin-bottom:10px;}
+h2{font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--sky-dark);margin:26px 0 10px;border-bottom:2px solid var(--border);padding-bottom:6px;}
+.lead{color:var(--slate);font-size:1rem;margin-bottom:18px;max-width:75ch;}
+ul.checks{list-style:none;display:flex;flex-direction:column;gap:8px;margin:10px 0 18px;}
+ul.checks li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.93rem;}
+ul.checks li strong{color:var(--sky-dark);}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top;}
+th{background:var(--surface);font-weight:800;white-space:nowrap;}
+.price{font-size:1.6rem;font-weight:800;color:var(--navy);margin:6px 0 4px;}
+.price small{font-size:.85rem;color:var(--muted);font-weight:600;}
+.notice{margin-top:18px;background:#FFFBEB;border:1px solid #FDE68A;border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px;color:var(--slate);font-size:.9rem;}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.ltr{direction:ltr;text-align:left;}
+footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn" href="../index.html" data-i18n="back">← العودة للرئيسية</a>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <div class="lang-switch"><button data-lang="ar" class="active">AR</button><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+      <a class="btn btn-primary" href="../order-template.html?item=Fixed Assets & CapEx Register&price=79" data-i18n="orderBtn">طلب القالب</a>
+    </div>
+  </div>
+  <div class="badge" data-i18n="badge">Level 2 • Control & Governance • Local-First</div>
+  <h1 data-i18n="title">سجل الأصول والإهلاك — Fixed Assets & CapEx Register</h1>
+  <p class="lead" data-i18n="intro">أداة لتدقيق الأصول الثابتة: التفريق بين المصروفات الرأسمالية والإيرادية، تتبع الاستبعادات والتحويلات، ومطابقة سجل الأصول مع القوائم المالية.</p>
+  <div class="price">$79 <small data-i18n="priceNote">(قالب Excel/CSV جاهز للاستخدام)</small></div>
 
+  <h2 data-i18n="hChecks">ما يفحصه القالب</h2>
+  <ul class="checks">
+    <li data-i18n="c1"><strong>1. الرسملة مقابل المصروف:</strong> هل تم رسملة بند كان يجب صرفه؟</li>
+    <li data-i18n="c2"><strong>2. الإهلاك:</strong> تطابق معدل الإهلاك مع العمر الإنتاجي المحدد.</li>
+    <li data-i18n="c3"><strong>3. الاستبعادات (Disposals):</strong> أصل مستبعد مع أو بدون ربح/خسارة موثقة.</li>
+    <li data-i18n="c4"><strong>4. التحويلات الداخلية:</strong> نقل أصل بين الفروع دون إشعار.</li>
+    <li data-i18n="c5"><strong>5. المطابقة مع القوائم:</strong> إجمالي سجل الأصول مقابل رصيد الأصول بالميزان.</li>
+    <li data-i18n="c6"><strong>6. الأصول غير الموجودة فعلياً:</strong> جرد فعلي لا يطابق السجل.</li>
+  </ul>
+
+  <h2 data-i18n="hObj">الأهداف</h2>
+  <ul class="checks">
+    <li data-i18n="o1">ضمان رسملة صحيحة للإضافات وعدم تجاوز الحدود.</li>
+    <li data-i18n="o2">إثبات مطابقة سجل الأصول مع القوائم المالية.</li>
+    <li data-i18n="o3">تتبع دورة حياة الأصل (اقتناء → استخدام → استبعاد).</li>
+    <li data-i18n="o4">دعم التدقيق الخارجي بأوراق عمل موثقة.</li>
+  </ul>
+
+  <h2 data-i18n="hCols">هيكل الأعمدة (CSV)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th data-i18n="thCol">العمود</th><th data-i18n="thDesc">الوصف</th></tr></thead>
+      <tbody>
+        <tr><td class="ltr">asset_id</td><td data-i18n="d1">معرّف الأصل</td></tr>
+        <tr><td class="ltr">description / category</td><td data-i18n="d2">وصف الأصل وفئته</td></tr>
+        <tr><td class="ltr">acquisition_date / cost</td><td data-i18n="d3">تاريخ الاقتناء والتكلفة</td></tr>
+        <tr><td class="ltr">useful_life / depreciation_method</td><td data-i18n="d4">العمر الإنتاجي وطريقة الإهلاك</td></tr>
+        <tr><td class="ltr">accumulated_depreciation / net_book_value</td><td data-i18n="d5">مجمع الإهلاك والقيمة الدفترية</td></tr>
+        <tr><td class="ltr">location / cost_center</td><td data-i18n="d6">الموقع ومركز التكلفة</td></tr>
+        <tr><td class="ltr">disposal_date / disposal_proceeds</td><td data-i18n="d7">تاريخ الاستبعاد ومتحصلاته (إن وجد)</td></tr>
+        <tr><td class="ltr">cap_vs_exp_flag</td><td data-i18n="d8">تصنيف (Capitalized / Expensed)</td></tr>
+        <tr><td class="ltr">reviewer_decision</td><td data-i18n="d9">قرار المراجع (Cleared, Hold_For_Review, Escalated)</td></tr>
+        <tr><td class="ltr">append_only_note</td><td data-i18n="d10">ملاحظة المراجع غير القابلة للحذف</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="notice" data-i18n="notice"><strong>تنبيه مهني:</strong> أداة تنظيم وتوثيق داخلي؛ لا تُصدر رأياً محاسبياً مستقلاً ولا تُعدّ شهادة امتثال لمعايير المحاسبة. القرار النهائي للمراجع المالي المعتمد.</div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="../order-template.html?item=Fixed Assets & CapEx Register&price=79" data-i18n="orderBtn">طلب القالب ($79)</a>
+    <a class="btn" href="../index.html#catalog" data-i18n="catalogBtn">جميع القوالب</a>
+  </div>
+  <footer>© 2026 VeriLedger Assurance — <span data-i18n="footer">جميع الحقوق محفوظة</span></footer>
+</div>
+<script>
+const DICT = {
+  ar:{back:"← العودة للرئيسية",orderBtn:"طلب القالب",badge:"المستوى 2 • الرقابة والحوكمة • Local-First",title:"سجل الأصول والإهلاك — Fixed Assets & CapEx Register",intro:"أداة لتدقيق الأصول الثابتة: التفريق بين المصروفات الرأسمالية والإيرادية، تتبع الاستبعادات والتحويلات، ومطابقة سجل الأصول مع القوائم المالية.",priceNote:"(قالب Excel/CSV جاهز للاستخدام)",hChecks:"ما يفحصه القالب",c1:"<strong>1. الرسملة مقابل المصروف:</strong> هل تم رسملة بند كان يجب صرفه؟",c2:"<strong>2. الإهلاك:</strong> تطابق معدل الإهلاك مع العمر الإنتاجي المحدد.",c3:"<strong>3. الاستبعادات (Disposals):</strong> أصل مستبعد مع أو بدون ربح/خسارة موثقة.",c4:"<strong>4. التحويلات الداخلية:</strong> نقل أصل بين الفروع دون إشعار.",c5:"<strong>5. المطابقة مع القوائم:</strong> إجمالي سجل الأصول مقابل رصيد الأصول بالميزان.",c6:"<strong>6. الأصول غير الموجودة فعلياً:</strong> جرد فعلي لا يطابق السجل.",hObj:"الأهداف",o1:"ضمان رسملة صحيحة للإضافات وعدم تجاوز الحدود.",o2:"إثبات مطابقة سجل الأصول مع القوائم المالية.",o3:"تتبع دورة حياة الأصل (اقتناء → استخدام → استبعاد).",o4:"دعم التدقيق الخارجي بأوراق عمل موثقة.",hCols:"هيكل الأعمدة (CSV)",thCol:"العمود",thDesc:"الوصف",d1:"معرّف الأصل",d2:"وصف الأصل وفئته",d3:"تاريخ الاقتناء والتكلفة",d4:"العمر الإنتاجي وطريقة الإهلاك",d5:"مجمع الإهلاك والقيمة الدفترية",d6:"الموقع ومركز التكلفة",d7:"تاريخ الاستبعاد ومتحصلاته (إن وجد)",d8:"تصنيف (Capitalized / Expensed)",d9:"قرار المراجع (Cleared, Hold_For_Review, Escalated)",d10:"ملاحظة المراجع غير القابلة للحذف",notice:"<strong>تنبيه مهني:</strong> أداة تنظيم وتوثيق داخلي؛ لا تُصدر رأياً محاسبياً مستقلاً ولا تُعدّ شهادة امتثال لمعايير المحاسبة. القرار النهائي للمراجع المالي المعتمد.",catalogBtn:"جميع القوالب",footer:"جميع الحقوق محفوظة"},
+  en:{back:"← Back to Home",orderBtn:"Order Template",badge:"Level 2 • Control & Governance • Local-First",title:"Fixed Assets & CapEx Register",intro:"An audit tool for fixed assets: distinguish capital vs expense, track disposals and transfers, and reconcile the fixed asset register with the financial statements.",priceNote:"(Ready-to-use Excel/CSV template)",hChecks:"What the template checks",c1:"<strong>1. Capitalization vs Expense:</strong> was an item capitalized that should have been expensed?",c2:"<strong>2. Depreciation:</strong> rate matches the defined useful life.",c3:"<strong>3. Disposals:</strong> asset disposed with or without documented gain/loss.",c4:"<strong>4. Internal Transfers:</strong> asset moved between branches without notice.",c5:"<strong>5. Trial Balance Reconciliation:</strong> total register vs asset balance in the trial balance.",c6:"<strong>6. Missing Physical Assets:</strong> physical count mismatch with register.",hObj:"Objectives",o1:"Ensure proper capitalization of additions and threshold compliance.",o2:"Prove reconciliation of asset register with financial statements.",o3:"Track asset lifecycle (acquisition → use → disposal).",o4:"Support external audit with documented workpapers.",hCols:"Column Structure (CSV)",thCol:"Column",thDesc:"Description",d1:"Asset ID",d2:"Description and category",d3:"Acquisition date and cost",d4:"Useful life and depreciation method",d5:"Accumulated depreciation and net book value",d6:"Location and cost center",d7:"Disposal date and proceeds (if any)",d8:"Classification (Capitalized / Expensed)",d9:"Reviewer decision (Cleared, Hold_For_Review, Escalated)",d10:"Append-only reviewer note",notice:"<strong>Professional Notice:</strong> Internal organization and documentation tool; not an independent accounting opinion nor an accounting standards compliance certificate. Final judgment remains with the certified finance reviewer.",catalogBtn:"All Templates",footer:"All rights reserved"},
+  fr:{back:"← Retour à l'accueil",orderBtn:"Commander le modèle",badge:"Niveau 2 • Contrôle et Gouvernance • Local-First",title:"Fixed Assets & CapEx Register — Registre des immobilisations",intro:"Outil d'audit des immobilisations : distinguer les dépenses capitalisées des charges, suivre les cessions et transferts, et rapprocher le registre avec les états financiers.",priceNote:"(Modèle Excel/CSV prêt à l'emploi)",hChecks:"Ce que vérifie le modèle",c1:"<strong>1. Capitalisation vs Charge :</strong> un élément a-t-il été capitalisé alors qu'il devait être passé en charge ?",c2:"<strong>2. Amortissement :</strong> le taux correspond-il à la durée d'utilité définie ?",c3:"<strong>3. Cessions :</strong> actif cédé avec ou sans plus/moins-value documentée.",c4:"<strong>4. Transferts internes :</strong> actif déplacé entre agences sans notification.",c5:"<strong>5. Rapprochement balance :</strong> total du registre vs solde des immobilisations.",c6:"<strong>6. Actifs physiques manquants :</strong> écart entre inventaire physique et registre.",hObj:"Objectifs",o1:"Assurer une capitalisation correcte des ajouts et respecter les seuils.",o2:"Prouver le rapprochement du registre avec les états financiers.",o3:"Suivre le cycle de vie de l'actif (acquisition → usage → cession).",o4:"Soutenir l'audit externe avec des feuilles de travail documentées.",hCols:"Structure des colonnes (CSV)",thCol:"Colonne",thDesc:"Description",d1:"ID de l'actif",d2:"Description et catégorie",d3:"Date d'acquisition et coût",d4:"Durée d'utilité et méthode d'amortissement",d5:"Amortissement cumulé et valeur nette comptable",d6:"Localisation et centre de coûts",d7:"Date de cession et produit (le cas échéant)",d8:"Classification (Capitalized / Expensed)",d9:"Décision du réviseur (Cleared, Hold_For_Review, Escalated)",d10:"Note du réviseur en Append-Only",notice:"<strong>Avis professionnel :</strong> Outil d'organisation et de documentation interne ; ne constitue pas une opinion comptable indépendante ni un certificat de conformité aux normes comptables. Le jugement final reste au réviseur financier certifié.",catalogBtn:"Tous les modèles",footer:"Tous droits réservés"}
+};
+let currentLang = localStorage.getItem("vl_lang") || "ar";
+function applyLang(lang){if(!DICT[lang])lang="ar";currentLang=lang;localStorage.setItem("vl_lang",lang);document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";const dict=DICT[lang];document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(dict[k])el.innerHTML=dict[k];});document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));}
+document.querySelectorAll(".lang-switch button").forEach(btn=>btn.addEventListener("click",()=>applyLang(btn.dataset.lang)));
+applyLang(currentLang);
+</script>
+</body>
+</html>
