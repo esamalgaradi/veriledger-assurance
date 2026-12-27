@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Payroll & Commission Control Pack — VeriLedger Assurance</title>
+<style>
+:root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#fff;--surface:#F8FAFC;--border:#E2E8F0;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;}
+.wrap{width:min(1000px,92vw);margin-inline:auto;padding:28px 0 60px;}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
+.btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
+.btn-primary:hover{background:var(--sky-dark);}
+.lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);}
+.lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
+.lang-switch button.active{background:var(--navy);color:#fff;}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#E0F2FE;color:var(--sky-dark);border-inline-start:3px solid var(--gold);font-size:.8rem;font-weight:700;margin-bottom:12px;}
+h1{font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.25;margin-bottom:10px;}
+h2{font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--sky-dark);margin:26px 0 10px;border-bottom:2px solid var(--border);padding-bottom:6px;}
+.lead{color:var(--slate);font-size:1rem;margin-bottom:18px;max-width:75ch;}
+ul.checks{list-style:none;display:flex;flex-direction:column;gap:8px;margin:10px 0 18px;}
+ul.checks li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.93rem;}
+ul.checks li strong{color:var(--sky-dark);}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top;}
+th{background:var(--surface);font-weight:800;white-space:nowrap;}
+.price{font-size:1.6rem;font-weight:800;color:var(--navy);margin:6px 0 4px;}
+.price small{font-size:.85rem;color:var(--muted);font-weight:600;}
+.notice{margin-top:18px;background:#FFFBEB;border:1px solid #FDE68A;border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px;color:var(--slate);font-size:.9rem;}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.ltr{direction:ltr;text-align:left;}
+footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn" href="../index.html" data-i18n="back">← العودة للرئيسية</a>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <div class="lang-switch"><button data-lang="ar" class="active">AR</button><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+      <a class="btn btn-primary" href="../order-template.html?item=Payroll & Commission Control Pack&price=69" data-i18n="orderBtn">طلب القالب</a>
+    </div>
+  </div>
+  <div class="badge" data-i18n="badge">Level 2 • Control & Governance • Local-First</div>
+  <h1 data-i18n="title">الرقابة على الرواتب والعمولات — Payroll & Commission Control Pack</h1>
+  <p class="lead" data-i18n="intro">أداة لفحص التغييرات غير المبررة في الرواتب، العمل الإضافي، المكافآت والعمولات، والازدواجية في الحسابات البنكية أو أرقام الهوية. تعمل محلياً وتحفظ قرارات المراجع بسجل إلحاقي.</p>
+  <div class="price">$69 <small data-i18n="priceNote">(قالب Excel/CSV جاهز للاستخدام)</small></div>
 
+  <h2 data-i18n="hChecks">ما يفحصه القالب</h2>
+  <ul class="checks">
+    <li data-i18n="c1"><strong>1. تغييرات الرواتب غير المبررة:</strong> تعديل في الراتب الأساسي بدون موافقة موثقة.</li>
+    <li data-i18n="c2"><strong>2. العمل الإضافي:</strong> ساعات تتجاوز الحد النظامي أو تتكرر لنفس الموظف.</li>
+    <li data-i18n="c3"><strong>3. المكافآت والعمولات:</strong> مكافآت غير مرتبطة بتحقيق مستهدف أو تتجاوز السقف.</li>
+    <li data-i18n="c4"><strong>4. ازدواجية الحسابات البنكية/الهوية:</strong> موظفان بنفس الحساب أو نفس رقم الهوية.</li>
+    <li data-i18n="c5"><strong>5. الموظفون الوهميون (Ghost Employees):</strong> موظف بدون عقد أو بدون بصمة/حضور.</li>
+    <li data-i18n="c6"><strong>6. انحراف صافي الراتب:</strong> فرق بين المستحق والمنصرف دون تبرير.</li>
+  </ul>
+
+  <h2 data-i18n="hObj">الأهداف</h2>
+  <ul class="checks">
+    <li data-i18n="o1">تقليل مخاطر الرواتب الوهمية والمدفوعات المزدوجة.</li>
+    <li data-i18n="o2">إثبات رقابة فعالة على التعديلات في مسير الرواتب.</li>
+    <li data-i18n="o3">تسريع اكتشاف الانحرافات قبل الصرف.</li>
+    <li data-i18n="o4">سجل قرارات قابل للمراجعة الداخلية والخارجية.</li>
+  </ul>
+
+  <h2 data-i18n="hCols">هيكل الأعمدة (CSV)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th data-i18n="thCol">العمود</th><th data-i18n="thDesc">الوصف</th></tr></thead>
+      <tbody>
+        <tr><td class="ltr">doc_id</td><td data-i18n="d1">معرّف داخلي فريد</td></tr>
+        <tr><td class="ltr">employee_id / employee_name</td><td data-i18n="d2">رمز واسم الموظف</td></tr>
+        <tr><td class="ltr">national_id / bank_account</td><td data-i18n="d3">رقم الهوية والحساب البنكي</td></tr>
+        <tr><td class="ltr">base_salary / allowances / overtime</td><td data-i18n="d4">الراتب الأساسي والبدلات والعمل الإضافي</td></tr>
+        <tr><td class="ltr">bonus / commission</td><td data-i18n="d5">المكافآت والعمولات</td></tr>
+        <tr><td class="ltr">deductions / net_pay</td><td data-i18n="d6">الاستقطاعات وصافي الراتب</td></tr>
+        <tr><td class="ltr">change_reason / approval_ref</td><td data-i18n="d7">سبب التغيير ومرجع الاعتماد</td></tr>
+        <tr><td class="ltr">red_flag_type</td><td data-i18n="d8">نوع الخطر (Unjustified_Change, Excess_Overtime, Bonus_Above_Limit, Duplicate_Bank, Ghost_Employee, Net_Pay_Variance)</td></tr>
+        <tr><td class="ltr">reviewer_decision</td><td data-i18n="d9">قرار المراجع (Cleared, Hold_For_Review, Escalated)</td></tr>
+        <tr><td class="ltr">append_only_note</td><td data-i18n="d10">ملاحظة المراجع غير القابلة للحذف</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="notice" data-i18n="notice"><strong>تنبيه مهني:</strong> أداة تنظيم فحص وتوثيق داخلي؛ لا تُصدر حكماً فنياً نهائياً ولا تُعدّ شهادة امتثال. القرار النهائي للمراجع المسؤول.</div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="../order-template.html?item=Payroll & Commission Control Pack&price=69" data-i18n="orderBtn">طلب القالب ($69)</a>
+    <a class="btn" href="../index.html#catalog" data-i18n="catalogBtn">جميع القوالب</a>
+  </div>
+  <footer>© 2026 VeriLedger Assurance — <span data-i18n="footer">جميع الحقوق محفوظة</span></footer>
+</div>
+<script>
+const DICT = {
+  ar:{back:"← العودة للرئيسية",orderBtn:"طلب القالب",badge:"المستوى 2 • الرقابة والحوكمة • Local-First",title:"الرقابة على الرواتب والعمولات — Payroll & Commission Control Pack",intro:"أداة لفحص التغييرات غير المبررة في الرواتب، العمل الإضافي، المكافآت والعمولات، والازدواجية في الحسابات البنكية أو أرقام الهوية. تعمل محلياً وتحفظ قرارات المراجع بسجل إلحاقي.",priceNote:"(قالب Excel/CSV جاهز للاستخدام)",hChecks:"ما يفحصه القالب",c1:"<strong>1. تغييرات الرواتب غير المبررة:</strong> تعديل في الراتب الأساسي بدون موافقة موثقة.",c2:"<strong>2. العمل الإضافي:</strong> ساعات تتجاوز الحد النظامي أو تتكرر لنفس الموظف.",c3:"<strong>3. المكافآت والعمولات:</strong> مكافآت غير مرتبطة بتحقيق مستهدف أو تتجاوز السقف.",c4:"<strong>4. ازدواجية الحسابات البنكية/الهوية:</strong> موظفان بنفس الحساب أو نفس رقم الهوية.",c5:"<strong>5. الموظفون الوهميون:</strong> موظف بدون عقد أو بدون بصمة/حضور.",c6:"<strong>6. انحراف صافي الراتب:</strong> فرق بين المستحق والمنصرف دون تبرير.",hObj:"الأهداف",o1:"تقليل مخاطر الرواتب الوهمية والمدفوعات المزدوجة.",o2:"إثبات رقابة فعالة على التعديلات في مسير الرواتب.",o3:"تسريع اكتشاف الانحرافات قبل الصرف.",o4:"سجل قرارات قابل للمراجعة الداخلية والخارجية.",hCols:"هيكل الأعمدة (CSV)",thCol:"العمود",thDesc:"الوصف",d1:"معرّف داخلي فريد",d2:"رمز واسم الموظف",d3:"رقم الهوية والحساب البنكي",d4:"الراتب الأساسي والبدلات والعمل الإضافي",d5:"المكافآت والعمولات",d6:"الاستقطاعات وصافي الراتب",d7:"سبب التغيير ومرجع الاعتماد",d8:"نوع الخطر (Unjustified_Change, Excess_Overtime, Bonus_Above_Limit, Duplicate_Bank, Ghost_Employee, Net_Pay_Variance)",d9:"قرار المراجع (Cleared, Hold_For_Review, Escalated)",d10:"ملاحظة المراجع غير القابلة للحذف",notice:"<strong>تنبيه مهني:</strong> أداة تنظيم فحص وتوثيق داخلي؛ لا تُصدر حكماً فنياً نهائياً ولا تُعدّ شهادة امتثال. القرار النهائي للمراجع المسؤول.",catalogBtn:"جميع القوالب",footer:"جميع الحقوق محفوظة"},
+  en:{back:"← Back to Home",orderBtn:"Order Template",badge:"Level 2 • Control & Governance • Local-First",title:"Payroll & Commission Control Pack",intro:"A tool to review unjustified salary changes, overtime, bonuses and commissions, and duplicate bank accounts or national IDs. Local-First with an Append-Only reviewer decision log.",priceNote:"(Ready-to-use Excel/CSV template)",hChecks:"What the template checks",c1:"<strong>1. Unjustified Salary Changes:</strong> base salary change without documented approval.",c2:"<strong>2. Overtime:</strong> hours exceeding statutory limits or repeated for the same employee.",c3:"<strong>3. Bonuses & Commissions:</strong> bonuses not linked to targets or exceeding the cap.",c4:"<strong>4. Duplicate Bank/ID:</strong> two employees sharing the same account or national ID.",c5:"<strong>5. Ghost Employees:</strong> employee with no contract or no attendance record.",c6:"<strong>6. Net Pay Variance:</strong> difference between entitlement and payout without justification.",hObj:"Objectives",o1:"Reduce ghost and duplicate payment risks.",o2:"Evidence effective control over payroll changes.",o3:"Detect variances before payout.",o4:"Reviewable decision log for internal and external audit.",hCols:"Column Structure (CSV)",thCol:"Column",thDesc:"Description",d1:"Unique internal ID",d2:"Employee code and name",d3:"National ID and bank account",d4:"Base salary, allowances, overtime",d5:"Bonuses and commissions",d6:"Deductions and net pay",d7:"Change reason and approval reference",d8:"Red flag type (Unjustified_Change, Excess_Overtime, Bonus_Above_Limit, Duplicate_Bank, Ghost_Employee, Net_Pay_Variance)",d9:"Reviewer decision (Cleared, Hold_For_Review, Escalated)",d10:"Append-only reviewer note",notice:"<strong>Professional Notice:</strong> Internal review and documentation tool; not a final professional opinion or compliance certificate. Final judgment remains with the responsible reviewer.",catalogBtn:"All Templates",footer:"All rights reserved"},
+  fr:{back:"← Retour à l'accueil",orderBtn:"Commander le modèle",badge:"Niveau 2 • Contrôle et Gouvernance • Local-First",title:"Payroll & Commission Control Pack — Contrôle de la paie et des commissions",intro:"Outil pour revoir les changements de salaire non justifiés, les heures supplémentaires, les primes et commissions, et les doublons de comptes bancaires ou d'identifiants nationaux. Local-First avec journal Append-Only.",priceNote:"(Modèle Excel/CSV prêt à l'emploi)",hChecks:"Ce que vérifie le modèle",c1:"<strong>1. Changements de salaire non justifiés :</strong> modification du salaire de base sans approbation documentée.",c2:"<strong>2. Heures supplémentaires :</strong> heures dépassant les limites légales ou répétées pour le même employé.",c3:"<strong>3. Primes et commissions :</strong> primes non liées aux objectifs ou dépassant le plafond.",c4:"<strong>4. Doublons banque/ID :</strong> deux employés partageant le même compte ou identifiant national.",c5:"<strong>5. Employés fantômes :</strong> employé sans contrat ni présence enregistrée.",c6:"<strong>6. Écart de salaire net :</strong> écart entre droit et paiement sans justification.",hObj:"Objectifs",o1:"Réduire les risques d'employés fictifs et de paiements en double.",o2:"Prouver un contrôle effectif des changements de paie.",o3:"Détecter les écarts avant paiement.",o4:"Journal de décisions auditable en interne et en externe.",hCols:"Structure des colonnes (CSV)",thCol:"Colonne",thDesc:"Description",d1:"ID interne unique",d2:"Code et nom de l'employé",d3:"ID national et compte bancaire",d4:"Salaire de base, indemnités, heures sup.",d5:"Primes et commissions",d6:"Retenues et salaire net",d7:"Motif du changement et référence d'approbation",d8:"Type d'alerte (Unjustified_Change, Excess_Overtime, Bonus_Above_Limit, Duplicate_Bank, Ghost_Employee, Net_Pay_Variance)",d9:"Décision du réviseur (Cleared, Hold_For_Review, Escalated)",d10:"Note du réviseur en Append-Only",notice:"<strong>Avis professionnel :</strong> Outil de revue et de documentation interne ; ne constitue pas une opinion professionnelle finale ni un certificat de conformité. Le jugement final reste au réviseur responsable.",catalogBtn:"Tous les modèles",footer:"Tous droits réservés"}
+};
+let currentLang = localStorage.getItem("vl_lang") || "ar";
+function applyLang(lang){if(!DICT[lang])lang="ar";currentLang=lang;localStorage.setItem("vl_lang",lang);document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";const dict=DICT[lang];document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(dict[k])el.innerHTML=dict[k];});document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));}
+document.querySelectorAll(".lang-switch button").forEach(btn=>btn.addEventListener("click",()=>applyLang(btn.dataset.lang)));
+applyLang(currentLang);
+</script>
+</body>
+</html>
