@@ -1,168 +1,371 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>طلب خدمة تدقيق — VeriLedger Assurance</title>
-  <style>
-    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:#F8FAFC;color:#0F172A;margin:0;padding:20px;line-height:1.7;}
-    .wrap{max-width:860px;margin:0 auto;background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:26px;}
-    h1{color:#0369A1;font-size:1.6rem;margin-bottom:6px;}
-    .sub{color:#64748B;font-size:.92rem;margin-bottom:20px;}
-    .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:8px;}
-    .btn{display:inline-flex;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid #E2E8F0;background:#fff;color:#0F172A;}
-    .sec{font-weight:800;color:#0369A1;margin:20px 0 8px;border-bottom:2px solid #E2E8F0;padding-bottom:6px;font-size:1rem;}
-    table{width:100%;border-collapse:collapse;font-size:.9rem;}
-    th,td{border:1px solid #E2E8F0;padding:8px 10px;text-align:start;}
-    th{background:#F8FAFC;width:38%;font-weight:700;}
-    input,select,textarea{width:100%;padding:8px 10px;border:1px solid #CBD5E1;border-radius:8px;font:inherit;font-size:.9rem;}
-    textarea{min-height:70px;resize:vertical;}
-    .total{background:#FEF3C7;font-weight:800;}
-    .note{font-size:.78rem;color:#64748B;background:#F8FAFC;border-inline-start:3px solid #94A3B8;padding:10px 12px;border-radius:6px;margin-top:14px;}
-    .submit{width:100%;padding:13px;border:none;border-radius:10px;background:#0284C7;color:#fff;font-size:1rem;font-weight:800;cursor:pointer;margin-top:16px;}
-    #status{text-align:center;font-weight:700;margin-top:12px;}
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>طلب خدمة تدقيق — VeriLedger Assurance</title>
+<style>
+:root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#F8FAFC;--border:#E2E8F0;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;padding:20px;}
+.wrap{max-width:900px;margin:0 auto;background:#fff;border:1px solid var(--border);border-radius:16px;padding:26px;box-shadow:0 4px 20px rgba(15,23,42,.06);}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px;}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
+.btn:hover{border-color:var(--sky);color:var(--sky-dark);}
+.btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
+.btn-primary:hover{background:var(--sky-dark);}
+.lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:#F8FAFC;}
+.lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
+.lang-switch button.active{background:var(--navy);color:#fff;}
+h1{color:var(--sky-dark);font-size:1.55rem;margin-bottom:6px;}
+.sub{color:var(--muted);font-size:.92rem;margin-bottom:20px;}
+.sec{font-weight:800;color:var(--sky-dark);margin:22px 0 8px;border-bottom:2px solid var(--border);padding-bottom:6px;font-size:1rem;}
+table{width:100%;border-collapse:collapse;font-size:.9rem;}
+th,td{border:1px solid var(--border);padding:9px 11px;text-align:start;vertical-align:top;}
+th{background:#F8FAFC;width:38%;font-weight:700;}
+input,select,textarea{width:100%;padding:8px 10px;border:1px solid #CBD5E1;border-radius:8px;font:inherit;font-size:.9rem;background:#fff;}
+input[readonly]{background:#F8FAFC;font-weight:700;}
+textarea{min-height:70px;resize:vertical;}
+.total{background:#FEF3C7;font-weight:800;}
+.total input{background:#FEF3C7;}
+.note{font-size:.8rem;color:var(--muted);background:#F8FAFC;border-inline-start:3px solid #94A3B8;padding:11px 13px;border-radius:6px;margin-top:16px;}
+.submit{width:100%;padding:13px;border:none;border-radius:10px;background:var(--sky);color:#fff;font-size:1rem;font-weight:800;cursor:pointer;margin-top:18px;}
+.submit:hover{background:var(--sky-dark);}
+#status{text-align:center;font-weight:700;margin-top:12px;font-size:.92rem;}
+</style>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
-    <a class="btn" href="index.html">← العودة للرئيسية</a>
-    <a class="btn" href="index.html#services">قائمة الخدمات</a>
+    <a class="btn" href="index.html" data-i18n="back">← العودة للرئيسية</a>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <div class="lang-switch">
+        <button data-lang="ar" class="active">AR</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="fr">FR</button>
+      </div>
+      <a class="btn" href="index.html#services" data-i18n="servicesBtn">قائمة الخدمات</a>
+    </div>
   </div>
-  <h1>طلب خدمة تدقيق</h1>
-  <div class="sub">نموذج مستقل لطلب خدمة تدقيق (مجال واحد، أو حزمة شاملة، أو Retainer شهري).</div>
+
+  <h1 data-i18n="title">طلب خدمة تدقيق</h1>
+  <div class="sub" data-i18n="sub">نموذج مستقل لطلب خدمة تدقيق (مجال واحد، حزمة شاملة، أو Retainer شهري).</div>
 
   <form id="auditForm">
     <input type="hidden" name="access_key" value="ضع_مفتاح_Web3Forms_هنا" />
     <input type="hidden" name="subject" value="New Audit Service Order — VeriLedger Assurance" />
     <input type="hidden" name="from_name" value="VeriLedger Assurance" />
     <input type="hidden" name="form_type" value="audit_service" />
+    <input type="hidden" name="lang" id="formLang" value="ar" />
 
-    <div class="sec">1. بيانات العميل / الجهة</div>
+    <div class="sec" data-i18n="s1">1. بيانات العميل / الجهة</div>
     <table>
-      <tr><th>الاسم الكامل *</th><td><input required name="fullname"></td></tr>
-      <tr><th>الجهة / الشركة *</th><td><input required name="company"></td></tr>
-      <tr><th>القسم / الإدارة</th><td><input name="department"></td></tr>
-      <tr><th>البريد الإلكتروني *</th><td><input type="email" required name="email"></td></tr>
-      <tr><th>رقم الهاتف / واتساب *</th><td><input required name="phone"></td></tr>
-      <tr><th>الدولة / المدينة *</th><td><input required name="location"></td></tr>
-      <tr><th>الرقم الضريبي (إن وجد)</th><td><input name="vat"></td></tr>
+      <tr><th data-i18n="fName">الاسم الكامل *</th><td><input required name="fullname"></td></tr>
+      <tr><th data-i18n="fCompany">الجهة / الشركة *</th><td><input required name="company"></td></tr>
+      <tr><th data-i18n="fDept">القسم / الإدارة</th><td><input name="department"></td></tr>
+      <tr><th data-i18n="fEmail">البريد الإلكتروني *</th><td><input type="email" required name="email"></td></tr>
+      <tr><th data-i18n="fPhone">رقم الهاتف / واتساب *</th><td><input required name="phone"></td></tr>
+      <tr><th data-i18n="fLocation">الدولة / المدينة *</th><td><input required name="location"></td></tr>
+      <tr><th data-i18n="fVat">الرقم الضريبي (إن وجد)</th><td><input name="vat"></td></tr>
     </table>
 
-    <div class="sec">2. نوع الخدمة والنطاق</div>
+    <div class="sec" data-i18n="s2">2. نوع الخدمة والنطاق</div>
     <table>
-      <tr><th>نوع الخدمة *</th><td>
+      <tr><th data-i18n="fService">نوع الخدمة *</th><td>
         <select required name="service_type" id="auditType">
-          <option value="">— اختر —</option>
-          <option data-price="349">تدقيق مجال واحد (1. التدقيق والامتثال) — من $349</option>
-          <option data-price="349">تدقيق مجال واحد (2. الحوكمة) — من $349</option>
-          <option data-price="399">تدقيق مجال واحد (3. القوائم المالية والتحليل) — من $399</option>
-          <option data-price="449">تدقيق مجال واحد (4. الضوابط الرقابية) — من $449</option>
-          <option data-price="449">تدقيق مجال واحد (5. محاسبة التكاليف) — من $449</option>
-          <option data-price="1290">حزمة التدقيق الداخلي الشامل (5 محاور + تقرير تنفيذي) — من $1,290</option>
-          <option data-price="1200">اشتراك Retainer شهري (3 أيام عمل/شهر) — من $1,200/شهر</option>
+          <option value="" data-price="0">— اختر —</option>
+
+          <optgroup label="Single-Axis Audit">
+            <option data-price="349">1. التدقيق والامتثال — من $349</option>
+            <option data-price="349">2. الحوكمة — من $349</option>
+            <option data-price="399">3. القوائم المالية والتحليل — من $399</option>
+            <option data-price="449">4. الضوابط الرقابية — من $449</option>
+            <option data-price="449">5. محاسبة التكاليف — من $449</option>
+          </optgroup>
+
+          <optgroup label="Comprehensive Packages">
+            <option data-price="1290">حزمة التدقيق الداخلي الشامل (5 محاور + تقرير تنفيذي) — من $1,290</option>
+            <option data-price="1200">اشتراك Retainer شهري (3 أيام عمل/شهر) — من $1,200/شهر</option>
+          </optgroup>
         </select>
       </td></tr>
-      <tr><th>القطاع *</th><td>
+
+      <tr><th data-i18n="fSector">القطاع *</th><td>
         <select required name="sector">
-          <option>صناعي</option><option>مقاولات / إنشاءات</option><option>تجاري / تجزئة</option>
-          <option>مصارف / صرافة</option><option>خدمات</option><option>حكومي / غير ربحي</option><option>أخرى</option>
+          <option data-i18n="secInd">صناعي</option>
+          <option data-i18n="secCon">مقاولات / إنشاءات</option>
+          <option data-i18n="secCom">تجاري / تجزئة</option>
+          <option data-i18n="secBank">مصارف / صرافة</option>
+          <option data-i18n="secSrv">خدمات</option>
+          <option data-i18n="secGov">حكومي / غير ربحي</option>
+          <option data-i18n="optOther">أخرى</option>
         </select>
       </td></tr>
-      <tr><th>الفترة المشمولة</th><td>
-        من <input type="date" name="period_from" style="width:46%;display:inline-block;">
-        إلى <input type="date" name="period_to" style="width:46%;display:inline-block;">
+
+      <tr><th data-i18n="fPeriod">الفترة المشمولة</th><td>
+        <span data-i18n="from">من</span> <input type="date" name="period_from" style="width:46%;display:inline-block;">
+        <span data-i18n="to">إلى</span> <input type="date" name="period_to" style="width:46%;display:inline-block;">
       </td></tr>
-      <tr><th>حجم العمل</th><td>
-        <select name="size"><option>صغير (أقل من 50 معاملة)</option><option>متوسط (50-200)</option><option>كبير (أكثر من 200)</option></select>
+
+      <tr><th data-i18n="fSize">حجم العمل</th><td>
+        <select name="size">
+          <option data-i18n="szS">صغير (أقل من 50 معاملة)</option>
+          <option data-i18n="szM">متوسط (50-200)</option>
+          <option data-i18n="szL">كبير (أكثر من 200)</option>
+        </select>
       </td></tr>
-      <tr><th>المستندات المتوفرة</th><td>
-        <label><input type="checkbox" name="docs[]" value="كشف حساب"> كشف حساب</label>
-        <label><input type="checkbox" name="docs[]" value="فواتير"> فواتير</label>
-        <label><input type="checkbox" name="docs[]" value="عقود"> عقود</label>
-        <label><input type="checkbox" name="docs[]" value="إيصالات"> إيصالات</label>
-        <label><input type="checkbox" name="docs[]" value="سجلات محاسبية"> سجلات محاسبية</label>
+
+      <tr><th data-i18n="fDocs">المستندات المتوفرة</th><td>
+        <label><input type="checkbox" name="docs[]" value="كشف حساب" style="width:auto"> <span data-i18n="docBank">كشف حساب</span></label>
+        <label style="margin-inline-start:10px"><input type="checkbox" name="docs[]" value="فواتير" style="width:auto"> <span data-i18n="docInv">فواتير</span></label>
+        <label style="margin-inline-start:10px"><input type="checkbox" name="docs[]" value="عقود" style="width:auto"> <span data-i18n="docCon">عقود</span></label>
+        <label style="margin-inline-start:10px"><input type="checkbox" name="docs[]" value="إيصالات" style="width:auto"> <span data-i18n="docRec">إيصالات</span></label>
+        <label style="margin-inline-start:10px"><input type="checkbox" name="docs[]" value="سجلات محاسبية" style="width:auto"> <span data-i18n="docLedger">سجلات محاسبية</span></label>
       </td></tr>
-      <tr><th>السعر التقديري</th><td><input readonly id="price" name="price" value="0"> USD</td></tr>
-      <tr class="total"><th>الإجمالي</th><td><input readonly id="total" name="total" value="0"> USD</td></tr>
+
+      <tr><th data-i18n="fPrice">السعر التقديري</th><td><input readonly id="price" name="price" value="0"> <span data-i18n="usd">دولار أمريكي</span></td></tr>
+      <tr class="total"><th data-i18n="fTotal">الإجمالي</th><td><input readonly id="total" name="total" value="0"> <span data-i18n="usd">دولار أمريكي</span></td></tr>
     </table>
 
-    <div class="sec">3. متطلبات إضافية واتفاقية السرية</div>
+    <div class="sec" data-i18n="s3">3. متطلبات إضافية واتفاقية السرية</div>
     <table>
-      <tr><th>هل تحتاج NDA؟</th><td>
-        <label><input type="radio" name="nda" value="yes" checked> نعم (موصى به)</label>
-        <label><input type="radio" name="nda" value="no"> لا</label>
+      <tr><th data-i18n="fNda">هل تحتاج NDA؟</th><td>
+        <label><input type="radio" name="nda" value="yes" checked style="width:auto"> <span data-i18n="yes">نعم (موصى به)</span></label>
+        <label style="margin-inline-start:14px"><input type="radio" name="nda" value="no" style="width:auto"> <span data-i18n="no">لا</span></label>
       </td></tr>
-      <tr><th>طريقة العمل</th><td>
+      <tr><th data-i18n="fMode">طريقة العمل</th><td>
         <select name="mode">
-          <option>Local-First (داخل بيئة العميل)</option>
-          <option>مختلط (جزئي عن بُعد)</option>
-          <option>عن بُعد بالكامل</option>
+          <option data-i18n="modeLocal">Local-First (داخل بيئة العميل)</option>
+          <option data-i18n="modeMix">مختلط (جزئي عن بُعد)</option>
+          <option data-i18n="modeRemote">عن بُعد بالكامل</option>
         </select>
       </td></tr>
-      <tr><th>مدة التسليم المطلوبة</th><td>
+      <tr><th data-i18n="fDelivery">مدة التسليم المطلوبة</th><td>
         <select name="delivery">
-          <option>3 أيام</option><option>أسبوع</option><option>أسبوعان</option>
-          <option>4-6 أسابيع (حزمة شاملة)</option><option>حسب الاتفاق</option>
+          <option data-i18n="d3">3 أيام</option>
+          <option data-i18n="d1w">أسبوع</option>
+          <option data-i18n="d2w">أسبوعان</option>
+          <option data-i18n="d46w">4-6 أسابيع (حزمة شاملة)</option>
+          <option data-i18n="dAgree">حسب الاتفاق</option>
         </select>
       </td></tr>
-      <tr><th>ملاحظات</th><td><textarea name="notes" placeholder="دون بيانات سرية"></textarea></td></tr>
+      <tr><th data-i18n="fNotes">ملاحظات</th><td><textarea name="notes" data-i18n-ph="notesPh"></textarea></td></tr>
     </table>
 
-    <div class="note">
-      <strong>ملاحظات:</strong> الأسعار تقديرية وتُثبت بعد جلسة تحديد النطاق. خدمة التدقيق تتطلب توقيع NDA قبل البدء. الدفع 50% مقدماً + 50% عند التسليم (أو حسب شروط العقد).
+    <div class="note" data-i18n="note">
+      <strong>ملاحظات:</strong> الأسعار تقديرية وتُثبت بعد جلسة تحديد النطاق. خدمة التدقيق تتطلب توقيع NDA قبل البدء. الدفع: 50% مقدماً + 50% عند التسليم (أو حسب شروط العقد).
     </div>
 
-    <button class="submit" type="submit">إرسال طلب التدقيق</button>
+    <button class="submit" type="submit" data-i18n="submit">إرسال طلب التدقيق</button>
     <div id="status"></div>
   </form>
 </div>
 
 <script>
-  const sel = document.getElementById("auditType");
-  const priceEl = document.getElementById("price");
-  const totalEl = document.getElementById("total");
-  function updatePrice() {
-    const opt = sel.options[sel.selectedIndex];
-    const p = opt ? (opt.dataset.price || 0) : 0;
-    priceEl.value = p;
-    totalEl.value = p;
+const DICT = {
+  ar: {
+    back: "← العودة للرئيسية", servicesBtn: "قائمة الخدمات",
+    title: "طلب خدمة تدقيق", sub: "نموذج مستقل لطلب خدمة تدقيق (مجال واحد، حزمة شاملة، أو Retainer شهري).",
+    s1: "1. بيانات العميل / الجهة",
+    fName: "الاسم الكامل *", fCompany: "الجهة / الشركة *", fDept: "القسم / الإدارة",
+    fEmail: "البريد الإلكتروني *", fPhone: "رقم الهاتف / واتساب *",
+    fLocation: "الدولة / المدينة *", fVat: "الرقم الضريبي (إن وجد)",
+    s2: "2. نوع الخدمة والنطاق",
+    fService: "نوع الخدمة *",
+    fSector: "القطاع *",
+    secInd: "صناعي", secCon: "مقاولات / إنشاءات", secCom: "تجاري / تجزئة",
+    secBank: "مصارف / صرافة", secSrv: "خدمات", secGov: "حكومي / غير ربحي", optOther: "أخرى",
+    fPeriod: "الفترة المشمولة", from: "من", to: "إلى",
+    fSize: "حجم العمل", szS: "صغير (أقل من 50 معاملة)", szM: "متوسط (50-200)", szL: "كبير (أكثر من 200)",
+    fDocs: "المستندات المتوفرة",
+    docBank: "كشف حساب", docInv: "فواتير", docCon: "عقود", docRec: "إيصالات", docLedger: "سجلات محاسبية",
+    fPrice: "السعر التقديري", fTotal: "الإجمالي", usd: "دولار أمريكي",
+    s3: "3. متطلبات إضافية واتفاقية السرية",
+    fNda: "هل تحتاج NDA؟", yes: "نعم (موصى به)", no: "لا",
+    fMode: "طريقة العمل",
+    modeLocal: "Local-First (داخل بيئة العميل)",
+    modeMix: "مختلط (جزئي عن بُعد)",
+    modeRemote: "عن بُعد بالكامل",
+    fDelivery: "مدة التسليم المطلوبة",
+    d3: "3 أيام", d1w: "أسبوع", d2w: "أسبوعان", d46w: "4-6 أسابيع (حزمة شاملة)", dAgree: "حسب الاتفاق",
+    fNotes: "ملاحظات", notesPh: "ملاحظات دون بيانات سرية",
+    note: "<strong>ملاحظات:</strong> الأسعار تقديرية وتُثبت بعد جلسة تحديد النطاق. خدمة التدقيق تتطلب توقيع NDA قبل البدء. الدفع: 50% مقدماً + 50% عند التسليم (أو حسب شروط العقد).",
+    submit: "إرسال طلب التدقيق",
+    sending: "جارٍ الإرسال...", openedMail: "تم فتح البريد...",
+    success: "✅ تم إرسال طلب التدقيق بنجاح. سنراسلك خلال 24 ساعة.",
+    fail: "❌ فشل الإرسال: ", connErr: "❌ خطأ في الاتصال"
+  },
+  en: {
+    back: "← Back to Home", servicesBtn: "Services List",
+    title: "Request an Audit Service", sub: "Standalone form for requesting an audit service (single axis, comprehensive package, or monthly Retainer).",
+    s1: "1. Client / Entity Information",
+    fName: "Full Name *", fCompany: "Entity / Company *", fDept: "Department",
+    fEmail: "Email Address *", fPhone: "Phone / WhatsApp *",
+    fLocation: "Country / City *", fVat: "Tax Number (if any)",
+    s2: "2. Service Type and Scope",
+    fService: "Service Type *",
+    fSector: "Sector *",
+    secInd: "Industrial", secCon: "Contracting / Construction", secCom: "Commercial / Retail",
+    secBank: "Banking / FX", secSrv: "Services", secGov: "Government / Non-profit", optOther: "Other",
+    fPeriod: "Covered Period", from: "From", to: "To",
+    fSize: "Work Volume", szS: "Small (under 50 transactions)", szM: "Medium (50-200)", szL: "Large (over 200)",
+    fDocs: "Available Documents",
+    docBank: "Bank Statement", docInv: "Invoices", docCon: "Contracts", docRec: "Receipts", docLedger: "Accounting Records",
+    fPrice: "Estimated Price", fTotal: "Total", usd: "USD",
+    s3: "3. Additional Requirements & NDA",
+    fNda: "Need an NDA?", yes: "Yes (recommended)", no: "No",
+    fMode: "Working Mode",
+    modeLocal: "Local-First (inside client environment)",
+    modeMix: "Hybrid (partially remote)",
+    modeRemote: "Fully Remote",
+    fDelivery: "Required Delivery Time",
+    d3: "3 days", d1w: "1 week", d2w: "2 weeks", d46w: "4-6 weeks (comprehensive package)", dAgree: "Per agreement",
+    fNotes: "Notes", notesPh: "Notes without confidential data",
+    note: "<strong>Notes:</strong> Prices are estimates and are confirmed after the scoping session. Audit service requires signing an NDA before starting. Payment: 50% advance + 50% on delivery (or per contract terms).",
+    submit: "Submit Audit Request",
+    sending: "Sending...", openedMail: "Mail client opened...",
+    success: "✅ Audit request sent successfully. We will contact you within 24 hours.",
+    fail: "❌ Send failed: ", connErr: "❌ Connection error"
+  },
+  fr: {
+    back: "← Retour à l'accueil", servicesBtn: "Liste des services",
+    title: "Demander un service d'audit", sub: "Formulaire autonome pour demander un service d'audit (axe unique, forfait complet ou Retainer mensuel).",
+    s1: "1. Informations du client / de l'entité",
+    fName: "Nom complet *", fCompany: "Entité / Société *", fDept: "Département",
+    fEmail: "Adresse e-mail *", fPhone: "Téléphone / WhatsApp *",
+    fLocation: "Pays / Ville *", fVat: "Numéro fiscal (le cas échéant)",
+    s2: "2. Type de service et périmètre",
+    fService: "Type de service *",
+    fSector: "Secteur *",
+    secInd: "Industriel", secCon: "BTP / Construction", secCom: "Commercial / Retail",
+    secBank: "Banque / Change", secSrv: "Services", secGov: "Public / à but non lucratif", optOther: "Autre",
+    fPeriod: "Période couverte", from: "Du", to: "Au",
+    fSize: "Volume de travail", szS: "Petit (moins de 50 transactions)", szM: "Moyen (50-200)", szL: "Grand (plus de 200)",
+    fDocs: "Documents disponibles",
+    docBank: "Relevé bancaire", docInv: "Factures", docCon: "Contrats", docRec: "Reçus", docLedger: "Registres comptables",
+    fPrice: "Prix estimé", fTotal: "Total", usd: "USD",
+    s3: "3. Exigences supplémentaires et NDA",
+    fNda: "Besoin d'un NDA ?", yes: "Oui (recommandé)", no: "Non",
+    fMode: "Mode de travail",
+    modeLocal: "Local-First (dans l'environnement client)",
+    modeMix: "Hybride (partiellement à distance)",
+    modeRemote: "Entièrement à distance",
+    fDelivery: "Délai de livraison requis",
+    d3: "3 jours", d1w: "1 semaine", d2w: "2 semaines", d46w: "4-6 semaines (forfait complet)", dAgree: "Selon accord",
+    fNotes: "Notes", notesPh: "Notes sans données confidentielles",
+    note: "<strong>Notes :</strong> Les prix sont estimatifs et confirmés après la réunion de cadrage. Le service d'audit nécessite la signature d'un NDA avant le démarrage. Paiement : 50% d'avance + 50% à la livraison (ou selon les termes du contrat).",
+    submit: "Envoyer la demande d'audit",
+    sending: "Envoi en cours...", openedMail: "Messagerie ouverte...",
+    success: "✅ Demande d'audit envoyée avec succès. Nous vous contacterons sous 24 heures.",
+    fail: "❌ Échec de l'envoi : ", connErr: "❌ Erreur de connexion"
   }
-  sel.addEventListener("change", updatePrice);
-  updatePrice();
+};
 
-  document.getElementById("auditForm").addEventListener("submit", async function(e) {
-    e.preventDefault();
-    const form = e.target;
-    const status = document.getElementById("status");
-    const key = form.querySelector('input[name="access_key"]').value;
-    const fd = new FormData(form);
-    status.style.color = "#0369A1";
-    status.textContent = "جارٍ الإرسال...";
-    if (!key || key === "ضع_مفتاح_Web3Forms_هنا") {
-      const lines = [];
-      for (const [k,v] of fd.entries()) if (v) lines.push(k + ": " + v);
-      window.location.href = "mailto:esamalgaradi1@gmail.com?subject=" + encodeURIComponent("Audit Service Order") + "&body=" + encodeURIComponent(lines.join("\n"));
-      status.style.color = "#0369A1";
-      status.textContent = "تم فتح البريد...";
-      return;
-    }
-    try {
-      const r = await fetch("https://api.web3forms.com/submit", { method: "POST", body: fd });
-      const j = await r.json();
-      if (j.success) {
-        status.style.color = "#059669";
-        status.textContent = "✅ تم إرسال طلب التدقيق بنجاح. سنراسلك خلال 24 ساعة.";
-        form.reset();
-      } else {
-        status.style.color = "#DC2626";
-        status.textContent = "❌ فشل الإرسال: " + (j.message || "خطأ");
-      }
-    } catch (err) {
-      status.style.color = "#DC2626";
-      status.textContent = "❌ خطأ في الاتصال";
-    }
+let currentLang = localStorage.getItem("vl_lang") || "ar";
+function applyLang(lang) {
+  if (!DICT[lang]) lang = "ar";
+  currentLang = lang;
+  localStorage.setItem("vl_lang", lang);
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.title = DICT[lang].title + " — VeriLedger Assurance";
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.dataset.i18n;
+    if (DICT[lang][k]) el.innerHTML = DICT[lang][k];
   });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el => {
+    const k = el.dataset.i18nPh;
+    if (DICT[lang][k]) el.placeholder = DICT[lang][k];
+  });
+  document.querySelectorAll(".lang-switch button").forEach(b =>
+    b.classList.toggle("active", b.dataset.lang === lang)
+  );
+  const lf = document.getElementById("formLang");
+  if (lf) lf.value = lang;
+}
+document.querySelectorAll(".lang-switch button").forEach(btn =>
+  btn.addEventListener("click", () => applyLang(btn.dataset.lang))
+);
+
+/* Prefill + Price */
+const sel = document.getElementById("auditType");
+const priceEl = document.getElementById("price");
+const totalEl = document.getElementById("total");
+
+function updatePrice() {
+  const opt = sel.options[sel.selectedIndex];
+  const p = opt ? (parseFloat(opt.dataset.price) || 0) : 0;
+  priceEl.value = p.toFixed(2).replace(/\.00$/, "");
+  totalEl.value = p.toFixed(2).replace(/\.00$/, "");
+}
+
+(function prefill() {
+  const params = new URLSearchParams(location.search);
+  const type = params.get("type");
+  const price = params.get("price");
+  if (type) {
+    const exists = [...sel.options].some(o => o.text.startsWith(type) || o.value === type);
+    if (!exists) {
+      const opt = document.createElement("option");
+      opt.textContent = type + (price ? ` — $${price}` : "");
+      opt.dataset.price = price || "0";
+      sel.appendChild(opt);
+    }
+    const match = [...sel.options].find(o => o.text.startsWith(type) || o.value === type);
+    if (match) sel.value = match.value || match.textContent;
+    if (price) {
+      const p = parseFloat(price);
+      if (!isNaN(p) && p > 0) {
+        priceEl.value = p;
+        totalEl.value = p;
+      }
+    }
+  }
+})();
+
+sel.addEventListener("change", updatePrice);
+updatePrice();
+
+/* Submit */
+document.getElementById("auditForm").addEventListener("submit", async function (e) {
+  e.preventDefault();
+  const form = e.target;
+  const status = document.getElementById("status");
+  const dict = DICT[currentLang] || DICT.ar;
+  const key = form.querySelector('input[name="access_key"]').value;
+  const fd = new FormData(form);
+  status.style.color = "#0369A1";
+  status.textContent = dict.sending;
+
+  if (!key || key === "ضع_مفتاح_Web3Forms_هنا") {
+    const lines = [];
+    for (const [k, v] of fd.entries()) if (v) lines.push(k + ": " + v);
+    window.location.href = "mailto:esamalgaradi1@gmail.com?subject=" +
+      encodeURIComponent("Audit Service Order") + "&body=" +
+      encodeURIComponent(lines.join("\n"));
+    status.textContent = dict.openedMail;
+    return;
+  }
+
+  try {
+    const r = await fetch("https://api.web3forms.com/submit", { method: "POST", body: fd });
+    const j = await r.json();
+    if (j.success) {
+      status.style.color = "#059669";
+      status.textContent = dict.success;
+      form.reset();
+      updatePrice();
+    } else {
+      status.style.color = "#DC2626";
+      status.textContent = dict.fail + (j.message || "");
+    }
+  } catch (err) {
+    status.style.color = "#DC2626";
+    status.textContent = dict.connErr;
+  }
+});
+
+applyLang(currentLang);
 </script>
 </body>
 </html>
