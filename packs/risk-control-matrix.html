@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Risk & Control Matrix (RCM) — VeriLedger Assurance</title>
+<style>
+:root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#fff;--surface:#F8FAFC;--border:#E2E8F0;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;}
+.wrap{width:min(1000px,92vw);margin-inline:auto;padding:28px 0 60px;}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
+.btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
+.btn-primary:hover{background:var(--sky-dark);}
+.lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);}
+.lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
+.lang-switch button.active{background:var(--navy);color:#fff;}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#E0F2FE;color:var(--sky-dark);border-inline-start:3px solid var(--gold);font-size:.8rem;font-weight:700;margin-bottom:12px;}
+h1{font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.25;margin-bottom:10px;}
+h2{font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--sky-dark);margin:26px 0 10px;border-bottom:2px solid var(--border);padding-bottom:6px;}
+.lead{color:var(--slate);font-size:1rem;margin-bottom:18px;max-width:75ch;}
+ul.checks{list-style:none;display:flex;flex-direction:column;gap:8px;margin:10px 0 18px;}
+ul.checks li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.93rem;}
+ul.checks li strong{color:var(--sky-dark);}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top;}
+th{background:var(--surface);font-weight:800;white-space:nowrap;}
+.price{font-size:1.6rem;font-weight:800;color:var(--navy);margin:6px 0 4px;}
+.price small{font-size:.85rem;color:var(--muted);font-weight:600;}
+.notice{margin-top:18px;background:#FFFBEB;border:1px solid #FDE68A;border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px;color:var(--slate);font-size:.9rem;}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.ltr{direction:ltr;text-align:left;}
+footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn" href="../index.html" data-i18n="back">← العودة للرئيسية</a>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <div class="lang-switch"><button data-lang="ar" class="active">AR</button><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+      <a class="btn btn-primary" href="../order-template.html?item=Risk & Control Matrix (RCM)&price=99" data-i18n="orderBtn">طلب القالب</a>
+    </div>
+  </div>
+  <div class="badge" data-i18n="badge">Level 2 • Control & Governance • COSO / SOX</div>
+  <h1 data-i18n="title">مصفوفة المخاطر والضوابط — Risk & Control Matrix (RCM)</h1>
+  <p class="lead" data-i18n="intro">مصفوفة جاهزة لفرق التدقيق الداخلي والامتثال تربط الهدف الرقابي بالخطر، نوع الضابط (وقائي/كاشف)، تكرار الفحص، وعينة الاختبار، وفق مبادئ COSO/SOX.</p>
+  <div class="price">$99 <small data-i18n="priceNote">(قالب Excel/CSV + دليل استخدام)</small></div>
 
+  <h2 data-i18n="hChecks">ما يحتويه القالب</h2>
+  <ul class="checks">
+    <li data-i18n="c1"><strong>1. الهدف الرقابي (Control Objective):</strong> ما الذي نحميه؟</li>
+    <li data-i18n="c2"><strong>2. الخطر (Risk):</strong> وصف الخطر واحتماليته وأثره.</li>
+    <li data-i18n="c3"><strong>3. نوع الضابط (Control Type):</strong> وقائي / كاشف / يدوي / آلي.</li>
+    <li data-i18n="c4"><strong>4. تكرار الفحص (Frequency):</strong> يومي / أسبوعي / شهري / ربع سنوي.</li>
+    <li data-i18n="c5"><strong>5. عينة الاختبار (Test Sample):</strong> حجم العينة وطريقة الاختيار.</li>
+    <li data-i18n="c6"><strong>6. حالة التصميم والفعالية:</strong> Designed / Effective / Needs Improvement.</li>
+  </ul>
+
+  <h2 data-i18n="hObj">الأهداف</h2>
+  <ul class="checks">
+    <li data-i18n="o1">توحيد منهجية تقييم الضوابط عبر الإدارات.</li>
+    <li data-i18n="o2">دعم التوافق مع COSO/SOX والمراجعة الخارجية.</li>
+    <li data-i18n="o3">تحديد فجوات التصميم والفعالية بسرعة.</li>
+    <li data-i18n="o4">توفير أوراق عمل موحدة لفرق التدقيق.</li>
+  </ul>
+
+  <h2 data-i18n="hCols">هيكل الأعمدة (CSV)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th data-i18n="thCol">العمود</th><th data-i18n="thDesc">الوصف</th></tr></thead>
+      <tbody>
+        <tr><td class="ltr">control_id</td><td data-i18n="d1">معرّف الضابط</td></tr>
+        <tr><td class="ltr">process / area</td><td data-i18n="d2">العملية / المجال</td></tr>
+        <tr><td class="ltr">control_objective</td><td data-i18n="d3">الهدف الرقابي</td></tr>
+        <tr><td class="ltr">risk_description / risk_rating</td><td data-i18n="d4">وصف الخطر وتقييمه</td></tr>
+        <tr><td class="ltr">control_description / control_type</td><td data-i18n="d5">وصف الضابط ونوعه (Preventive/Detective/Manual/Automated)</td></tr>
+        <tr><td class="ltr">frequency / owner</td><td data-i18n="d6">التكرار والمالك</td></tr>
+        <tr><td class="ltr">test_sample_size / test_method</td><td data-i18n="d7">حجم العينة وطريقة الاختبار</td></tr>
+        <tr><td class="ltr">design_status / effectiveness_status</td><td data-i18n="d8">حالة التصميم والفعالية</td></tr>
+        <tr><td class="ltr">gap_description / remediation_plan</td><td data-i18n="d9">وصف الفجوة وخطة المعالجة</td></tr>
+        <tr><td class="ltr">append_only_note</td><td data-i18n="d10">ملاحظة المراجع غير القابلة للحذف</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="notice" data-i18n="notice"><strong>تنبيه مهني:</strong> القالب أداة توثيق وتقييم داخلي؛ لا يُعدّ شهادة امتثال SOX ولا يُصدر رأياً فنياً مستقلاً. التقييم النهائي يبقى للمراجع الداخلي/الخارجي المعتمد.</div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="../order-template.html?item=Risk & Control Matrix (RCM)&price=99" data-i18n="orderBtn">طلب القالب ($99)</a>
+    <a class="btn" href="../index.html#catalog" data-i18n="catalogBtn">جميع القوالب</a>
+  </div>
+  <footer>© 2026 VeriLedger Assurance — <span data-i18n="footer">جميع الحقوق محفوظة</span></footer>
+</div>
+<script>
+const DICT = {
+  ar:{back:"← العودة للرئيسية",orderBtn:"طلب القالب",badge:"المستوى 2 • الرقابة والحوكمة • COSO / SOX",title:"مصفوفة المخاطر والضوابط — Risk & Control Matrix (RCM)",intro:"مصفوفة جاهزة لفرق التدقيق الداخلي والامتثال تربط الهدف الرقابي بالخطر، نوع الضابط (وقائي/كاشف)، تكرار الفحص، وعينة الاختبار، وفق مبادئ COSO/SOX.",priceNote:"(قالب Excel/CSV + دليل استخدام)",hChecks:"ما يحتويه القالب",c1:"<strong>1. الهدف الرقابي (Control Objective):</strong> ما الذي نحميه؟",c2:"<strong>2. الخطر (Risk):</strong> وصف الخطر واحتماليته وأثره.",c3:"<strong>3. نوع الضابط (Control Type):</strong> وقائي / كاشف / يدوي / آلي.",c4:"<strong>4. تكرار الفحص (Frequency):</strong> يومي / أسبوعي / شهري / ربع سنوي.",c5:"<strong>5. عينة الاختبار (Test Sample):</strong> حجم العينة وطريقة الاختيار.",c6:"<strong>6. حالة التصميم والفعالية:</strong> Designed / Effective / Needs Improvement.",hObj:"الأهداف",o1:"توحيد منهجية تقييم الضوابط عبر الإدارات.",o2:"دعم التوافق مع COSO/SOX والمراجعة الخارجية.",o3:"تحديد فجوات التصميم والفعالية بسرعة.",o4:"توفير أوراق عمل موحدة لفرق التدقيق.",hCols:"هيكل الأعمدة (CSV)",thCol:"العمود",thDesc:"الوصف",d1:"معرّف الضابط",d2:"العملية / المجال",d3:"الهدف الرقابي",d4:"وصف الخطر وتقييمه",d5:"وصف الضابط ونوعه (Preventive/Detective/Manual/Automated)",d6:"التكرار والمالك",d7:"حجم العينة وطريقة الاختبار",d8:"حالة التصميم والفعالية",d9:"وصف الفجوة وخطة المعالجة",d10:"ملاحظة المراجع غير القابلة للحذف",notice:"<strong>تنبيه مهني:</strong> القالب أداة توثيق وتقييم داخلي؛ لا يُعدّ شهادة امتثال SOX ولا يُصدر رأياً فنياً مستقلاً. التقييم النهائي يبقى للمراجع الداخلي/الخارجي المعتمد.",catalogBtn:"جميع القوالب",footer:"جميع الحقوق محفوظة"},
+  en:{back:"← Back to Home",orderBtn:"Order Template",badge:"Level 2 • Control & Governance • COSO / SOX",title:"Risk & Control Matrix (RCM)",intro:"A ready matrix for internal audit and compliance teams linking control objectives to risks, control types (preventive/detective), testing frequency, and test samples, aligned with COSO/SOX principles.",priceNote:"(Excel/CSV template + usage guide)",hChecks:"What the template includes",c1:"<strong>1. Control Objective:</strong> what are we protecting?",c2:"<strong>2. Risk:</strong> risk description, likelihood, and impact.",c3:"<strong>3. Control Type:</strong> preventive / detective / manual / automated.",c4:"<strong>4. Frequency:</strong> daily / weekly / monthly / quarterly.",c5:"<strong>5. Test Sample:</strong> sample size and selection method.",c6:"<strong>6. Design & Effectiveness Status:</strong> Designed / Effective / Needs Improvement.",hObj:"Objectives",o1:"Standardize control assessment across departments.",o2:"Support COSO/SOX alignment and external audit.",o3:"Identify design and effectiveness gaps quickly.",o4:"Provide unified workpapers for audit teams.",hCols:"Column Structure (CSV)",thCol:"Column",thDesc:"Description",d1:"Control ID",d2:"Process / Area",d3:"Control objective",d4:"Risk description and rating",d5:"Control description and type (Preventive/Detective/Manual/Automated)",d6:"Frequency and owner",d7:"Test sample size and method",d8:"Design and effectiveness status",d9:"Gap description and remediation plan",d10:"Append-only reviewer note",notice:"<strong>Professional Notice:</strong> A documentation and internal assessment tool; not a SOX compliance certificate nor an independent professional opinion. Final assessment remains with the certified internal/external auditor.",catalogBtn:"All Templates",footer:"All rights reserved"},
+  fr:{back:"← Retour à l'accueil",orderBtn:"Commander le modèle",badge:"Niveau 2 • Contrôle et Gouvernance • COSO / SOX",title:"Risk & Control Matrix (RCM) — Matrice des risques et contrôles",intro:"Matrice prête pour les équipes d'audit interne et de conformité, reliant les objectifs de contrôle aux risques, aux types de contrôles (préventif/détectif), à la fréquence des tests et aux échantillons, alignée sur COSO/SOX.",priceNote:"(Modèle Excel/CSV + guide d'utilisation)",hChecks:"Ce que contient le modèle",c1:"<strong>1. Objectif de contrôle :</strong> que protégeons-nous ?",c2:"<strong>2. Risque :</strong> description, probabilité et impact.",c3:"<strong>3. Type de contrôle :</strong> préventif / détectif / manuel / automatisé.",c4:"<strong>4. Fréquence :</strong> quotidien / hebdomadaire / mensuel / trimestriel.",c5:"<strong>5. Échantillon de test :</strong> taille et méthode de sélection.",c6:"<strong>6. Statut de conception et d'efficacité :</strong> Designed / Effective / Needs Improvement.",hObj:"Objectifs",o1:"Uniformiser l'évaluation des contrôles entre départements.",o2:"Soutenir l'alignement COSO/SOX et l'audit externe.",o3:"Identifier rapidement les lacunes de conception et d'efficacité.",o4:"Fournir des feuilles de travail unifiées aux équipes d'audit.",hCols:"Structure des colonnes (CSV)",thCol:"Colonne",thDesc:"Description",d1:"ID du contrôle",d2:"Processus / Domaine",d3:"Objectif de contrôle",d4:"Description et notation du risque",d5:"Description et type de contrôle (Preventive/Detective/Manual/Automated)",d6:"Fréquence et responsable",d7:"Taille et méthode de l'échantillon",d8:"Statut de conception et d'efficacité",d9:"Description de la lacune et plan de remédiation",d10:"Note du réviseur en Append-Only",notice:"<strong>Avis professionnel :</strong> Outil de documentation et d'évaluation interne ; ne constitue pas un certificat de conformité SOX ni une opinion professionnelle indépendante. L'évaluation finale reste à l'auditeur certifié interne/externe.",catalogBtn:"Tous les modèles",footer:"Tous droits réservés"}
+};
+let currentLang = localStorage.getItem("vl_lang") || "ar";
+function applyLang(lang){if(!DICT[lang])lang="ar";currentLang=lang;localStorage.setItem("vl_lang",lang);document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";const dict=DICT[lang];document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(dict[k])el.innerHTML=dict[k];});document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));}
+document.querySelectorAll(".lang-switch button").forEach(btn=>btn.addEventListener("click",()=>applyLang(btn.dataset.lang)));
+applyLang(currentLang);
+</script>
+</body>
+</html>
