@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Subcontractor & Guarantee Tracker — VeriLedger Assurance</title>
+<style>
+:root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#fff;--surface:#F8FAFC;--border:#E2E8F0;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;}
+.wrap{width:min(1000px,92vw);margin-inline:auto;padding:28px 0 60px;}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
+.btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
+.btn-primary:hover{background:var(--sky-dark);}
+.lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);}
+.lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
+.lang-switch button.active{background:var(--navy);color:#fff;}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#E0F2FE;color:var(--sky-dark);border-inline-start:3px solid var(--gold);font-size:.8rem;font-weight:700;margin-bottom:12px;}
+h1{font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.25;margin-bottom:10px;}
+h2{font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--sky-dark);margin:26px 0 10px;border-bottom:2px solid var(--border);padding-bottom:6px;}
+.lead{color:var(--slate);font-size:1rem;margin-bottom:18px;max-width:75ch;}
+ul.checks{list-style:none;display:flex;flex-direction:column;gap:8px;margin:10px 0 18px;}
+ul.checks li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.93rem;}
+ul.checks li strong{color:var(--sky-dark);}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top;}
+th{background:var(--surface);font-weight:800;white-space:nowrap;}
+.price{font-size:1.6rem;font-weight:800;color:var(--navy);margin:6px 0 4px;}
+.price small{font-size:.85rem;color:var(--muted);font-weight:600;}
+.notice{margin-top:18px;background:#FFFBEB;border:1px solid #FDE68A;border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px;color:var(--slate);font-size:.9rem;}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.ltr{direction:ltr;text-align:left;}
+footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn" href="../index.html" data-i18n="back">← العودة للرئيسية</a>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <div class="lang-switch"><button data-lang="ar" class="active">AR</button><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+      <a class="btn btn-primary" href="../order-template.html?item=Subcontractor & Guarantee Tracker&price=79" data-i18n="orderBtn">طلب القالب</a>
+    </div>
+  </div>
+  <div class="badge" data-i18n="badge">Level 3 • Sector • Contracting / Guarantees</div>
+  <h1 data-i18n="title">متابعة مقاولي الباطن والضمانات البنكية — Subcontractor & Guarantee Tracker</h1>
+  <p class="lead" data-i18n="intro">أداة لقطاع المقاولات لمتابعة مقاولي الباطن، تواريخ انتهاء خطابات الضمان، التأمينات، والمخالفات، وإكمال حقيبة المقاولات بضبط دورة الضمانات.</p>
+  <div class="price">$79 <small data-i18n="priceNote">(قالب Excel/CSV جاهز)</small></div>
+  <h2 data-i18n="hChecks">ما يفحصه القالب</h2>
+  <ul class="checks">
+    <li data-i18n="c1"><strong>1. تواريخ انتهاء الضمانات:</strong> تنبيه قبل الانتهاء بـ 30/60/90 يوماً.</li>
+    <li data-i18n="c2"><strong>2. قيم الضمانات:</strong> مطابقة النسبة المئوية مع قيمة العقد.</li>
+    <li data-i18n="c3"><strong>3. التأمينات:</strong> تأمين ضد المخاطر/المسؤولية/العمال.</li>
+    <li data-i18n="c4"><strong>4. المخالفات:</strong> غرامات، تأخير، عدم مطابقة فنية.</li>
+    <li data-i18n="c5"><strong>5. دفعات المقاولين:</strong> مطابقة الدفعات مع نسب الإنجاز.</li>
+    <li data-i18n="c6"><strong>6. سجل التمديدات:</strong> تمديد الضمانات والموافقات.</li>
+  </ul>
+  <h2 data-i18n="hObj">الأهداف</h2>
+  <ul class="checks">
+    <li data-i18n="o1">منع انتهاء الضمانات دون تجديد.</li>
+    <li data-i18n="o2">حماية حقوق المنشأة تجاه مقاولي الباطن.</li>
+    <li data-i18n="o3">توثيق المخالفات ومعالجتها قبل الإغلاق.</li>
+    <li data-i18n="o4">دعم حقيبة تدقيق المقاولات بأوراق عمل جاهزة.</li>
+  </ul>
+  <h2 data-i18n="hCols">هيكل الأعمدة (CSV)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th data-i18n="thCol">العمود</th><th data-i18n="thDesc">الوصف</th></tr></thead>
+      <tbody>
+        <tr><td class="ltr">doc_id</td><td data-i18n="d1">معرّف داخلي</td></tr>
+        <tr><td class="ltr">subcontractor_name</td><td data-i18n="d2">اسم مقاول الباطن</td></tr>
+        <tr><td class="ltr">contract_ref / contract_value</td><td data-i18n="d3">مرجع العقد وقيمته</td></tr>
+        <tr><td class="ltr">guarantee_type / guarantee_value</td><td data-i18n="d4">نوع الضمان وقيمته</td></tr>
+        <tr><td class="ltr">guarantee_issue_date / guarantee_expiry_date</td><td data-i18n="d5">تاريخ الإصدار والانتهاء</td></tr>
+        <tr><td class="ltr">insurance_type / expiry_date</td><td data-i18n="d6">نوع التأمين وتاريخ انتهائه</td></tr>
+        <tr><td class="ltr">penalties / violations</td><td data-i18n="d7">الغرامات والمخالفات</td></tr>
+        <tr><td class="ltr">status</td><td data-i18n="d8">الحالة (Active/Expiring/Expired/Closed)</td></tr>
+        <tr><td class="ltr">reviewer_decision</td><td data-i18n="d9">قرار المراجع (Cleared, Hold_For_Review, Escalated)</td></tr>
+        <tr><td class="ltr">append_only_note</td><td data-i18n="d10">ملاحظة المراجع غير القابلة للحذف</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="notice" data-i18n="notice"><strong>تنبيه مهني:</strong> أداة متابعة وتوثيق داخلي؛ لا تُصدر حكماً قانونياً على الضمانات ولا تُعدّ بديلاً عن المستشار القانوني. القرار النهائي للمسؤول المخوّل.</div>
+  <div class="actions">
+    <a class="btn btn-primary" href="../order-template.html?item=Subcontractor & Guarantee Tracker&price=79" data-i18n="orderBtn">طلب القالب ($79)</a>
+    <a class="btn" href="../index.html#catalog" data-i18n="catalogBtn">جميع القوالب</a>
+  </div>
+  <footer>© 2026 VeriLedger Assurance — <span data-i18n="footer">جميع الحقوق محفوظة</span></footer>
+</div>
+<script>
+const DICT = {
+  ar:{back:"← العودة للرئيسية",orderBtn:"طلب القالب",badge:"المستوى 3 • قطاعي • المقاولات والضمانات",title:"متابعة مقاولي الباطن والضمانات البنكية — Subcontractor & Guarantee Tracker",intro:"أداة لقطاع المقاولات لمتابعة مقاولي الباطن، تواريخ انتهاء خطابات الضمان، التأمينات، والمخالفات، وإكمال حقيبة المقاولات بضبط دورة الضمانات.",priceNote:"(قالب Excel/CSV جاهز)",hChecks:"ما يفحصه القالب",c1:"<strong>1. تواريخ انتهاء الضمانات:</strong> تنبيه قبل الانتهاء بـ 30/60/90 يوماً.",c2:"<strong>2. قيم الضمانات:</strong> مطابقة النسبة المئوية مع قيمة العقد.",c3:"<strong>3. التأمينات:</strong> تأمين ضد المخاطر/المسؤولية/العمال.",c4:"<strong>4. المخالفات:</strong> غرامات، تأخير، عدم مطابقة فنية.",c5:"<strong>5. دفعات المقاولين:</strong> مطابقة الدفعات مع نسب الإنجاز.",c6:"<strong>6. سجل التمديدات:</strong> تمديد الضمانات والموافقات.",hObj:"الأهداف",o1:"منع انتهاء الضمانات دون تجديد.",o2:"حماية حقوق المنشأة تجاه مقاولي الباطن.",o3:"توثيق المخالفات ومعالجتها قبل الإغلاق.",o4:"دعم حقيبة تدقيق المقاولات بأوراق عمل جاهزة.",hCols:"هيكل الأعمدة (CSV)",thCol:"العمود",thDesc:"الوصف",d1:"معرّف داخلي",d2:"اسم مقاول الباطن",d3:"مرجع العقد وقيمته",d4:"نوع الضمان وقيمته",d5:"تاريخ الإصدار والانتهاء",d6:"نوع التأمين وتاريخ انتهائه",d7:"الغرامات والمخالفات",d8:"الحالة (Active/Expiring/Expired/Closed)",d9:"قرار المراجع (Cleared, Hold_For_Review, Escalated)",d10:"ملاحظة المراجع غير القابلة للحذف",notice:"<strong>تنبيه مهني:</strong> أداة متابعة وتوثيق داخلي؛ لا تُصدر حكماً قانونياً على الضمانات ولا تُعدّ بديلاً عن المستشار القانوني. القرار النهائي للمسؤول المخوّل.",catalogBtn:"جميع القوالب",footer:"جميع الحقوق محفوظة"},
+  en:{back:"← Back to Home",orderBtn:"Order Template",badge:"Level 3 • Sector • Contracting / Guarantees",title:"Subcontractor & Guarantee Tracker",intro:"A tool for the contracting sector to track subcontractors, guarantee expiry dates, insurance, and violations, completing the contracting audit pack by managing the guarantees cycle.",priceNote:"(Ready Excel/CSV template)",hChecks:"What the template checks",c1:"<strong>1. Guarantee Expiry Dates:</strong> alerts 30/60/90 days before expiry.",c2:"<strong>2. Guarantee Values:</strong> percentage match against the contract value.",c3:"<strong>3. Insurance:</strong> risk/liability/workers insurance.",c4:"<strong>4. Violations:</strong> penalties, delay, technical non-compliance.",c5:"<strong>5. Subcontractor Payments:</strong> match payments with progress percentages.",c6:"<strong>6. Extension Log:</strong> guarantee extensions and approvals.",hObj:"Objectives",o1:"Prevent guarantees from expiring without renewal.",o2:"Protect the entity's rights towards subcontractors.",o3:"Document and address violations before closure.",o4:"Support the contracting audit pack with ready workpapers.",hCols:"Column Structure (CSV)",thCol:"Column",thDesc:"Description",d1:"Internal ID",d2:"Subcontractor name",d3:"Contract reference and value",d4:"Guarantee type and value",d5:"Issue date and expiry date",d6:"Insurance type and expiry date",d7:"Penalties and violations",d8:"Status (Active/Expiring/Expired/Closed)",d9:"Reviewer decision (Cleared, Hold_For_Review, Escalated)",d10:"Append-only reviewer note",notice:"<strong>Professional Notice:</strong> Internal follow-up and documentation tool; does not issue a legal judgment on guarantees nor replace legal counsel. Final judgment remains with the authorized manager.",catalogBtn:"All Templates",footer:"All rights reserved"},
+  fr:{back:"← Retour à l'accueil",orderBtn:"Commander le modèle",badge:"Niveau 3 • Sectoriel • Contrats / Garanties",title:"Subcontractor & Guarantee Tracker — Suivi des sous-traitants et garanties bancaires",intro:"Outil pour le secteur du BTP afin de suivre les sous-traitants, les dates d'expiration des garanties, les assurances et les violations, complétant le pack d'audit contrats par la gestion du cycle des garanties.",priceNote:"(Modèle Excel/CSV prêt)",hChecks:"Ce que vérifie le modèle",c1:"<strong>1. Dates d'expiration des garanties :</strong> alertes 30/60/90 jours avant expiration.",c2:"<strong>2. Valeurs des garanties :</strong> correspondance du pourcentage avec la valeur du contrat.",c3:"<strong>3. Assurances :</strong> risques/responsabilité/ouvriers.",c4:"<strong>4. Violations :</strong> pénalités, retard, non-conformité technique.",c5:"<strong>5. Paiements des sous-traitants :</strong> rapprochement avec les pourcentages d'avancement.",c6:"<strong>6. Journal des prolongations :</strong> prolongations et approbations des garanties.",hObj:"Objectifs",o1:"Empêcher l'expiration des garanties sans renouvellement.",o2:"Protéger les droits de l'entité vis-à-vis des sous-traitants.",o3:"Documenter et traiter les violations avant clôture.",o4:"Soutenir le pack d'audit contrats avec des feuilles prêtes.",hCols:"Structure des colonnes (CSV)",thCol:"Colonne",thDesc:"Description",d1:"ID interne",d2:"Nom du sous-traitant",d3:"Référence du contrat et valeur",d4:"Type et valeur de la garantie",d5:"Date d'émission et d'expiration",d6:"Type d'assurance et date d'expiration",d7:"Pénalités et violations",d8:"Statut (Active/Expiring/Expired/Closed)",d9:"Décision du réviseur (Cleared, Hold_For_Review, Escalated)",d10:"Note du réviseur en Append-Only",notice:"<strong>Avis professionnel :</strong> Outil de suivi et de documentation interne ; n'émet pas de jugement juridique sur les garanties ni ne remplace un conseil juridique. Le jugement final reste au responsable autorisé.",catalogBtn:"Tous les modèles",footer:"Tous droits réservés"}
+};
+let currentLang = localStorage.getItem("vl_lang") || "ar";
+function applyLang(lang){if(!DICT[lang])lang="ar";currentLang=lang;localStorage.setItem("vl_lang",lang);document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";const dict=DICT[lang];document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(dict[k])el.innerHTML=dict[k];});document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));}
+document.querySelectorAll(".lang-switch button").forEach(btn=>btn.addEventListener("click",()=>applyLang(btn.dataset.lang)));
+applyLang(currentLang);
+</script>
+</body>
+</html>
