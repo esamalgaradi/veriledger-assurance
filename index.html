@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
@@ -138,11 +138,11 @@
       <details class="drawer-group" open>
         <summary><span data-i18n="menuServices">الخدمات</span><span>▾</span></summary>
         <div class="drawer-sub">
-          <a href="#services" data-route="services">1. التدقيق والامتثال</a>
-          <a href="#services" data-route="services">2. الحوكمة</a>
-          <a href="#services" data-route="services">3. القوائم المالية والتحليل</a>
-          <a href="#services" data-route="services">4. الضوابط الرقابية</a>
-          <a href="#services" data-route="services">5. محاسبة التكاليف</a>
+          <a href="#services" data-route="services" data-i18n="sub1">1. التدقيق والامتثال</a>
+          <a href="#services" data-route="services" data-i18n="sub2">2. الحوكمة</a>
+          <a href="#services" data-route="services" data-i18n="sub3">3. القوائم المالية والتحليل</a>
+          <a href="#services" data-route="services" data-i18n="sub4">4. الضوابط الرقابية</a>
+          <a href="#services" data-route="services" data-i18n="sub5">5. محاسبة التكاليف</a>
         </div>
       </details>
       <a class="drawer-link" href="#sectors" data-route="sectors" data-i18n="menuSectors">حقائب التدقيق حسب القطاع</a>
@@ -170,13 +170,13 @@
       <div class="container">
         <div class="hero-panel" style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;">
           <div style="flex-shrink:0;">
-            <img src="assets/profile.jpg" alt="ESAM Abdulrasheed Ahmed Farea ALGARADI"
+            <img src="assets/profile.jpg" alt="ESAM Al GARADI"
                  onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22140%22 height=%22140%22><rect width=%22140%22 height=%22140%22 fill=%22%23E2E8F0%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2250%22 text-anchor=%22middle%22 fill=%22%2364748B%22 dy=%22.35em%22>EA</text></svg>'"
                  style="width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #E0F2FE;box-shadow:0 4px 16px rgba(2,132,199,0.15);" />
           </div>
           <div style="flex:1;min-width:240px;">
             <div class="badge" data-i18n="badge">حوكمة وضبط حتمي • Local-First • Append-Only</div>
-            <h1 data-i18n="heroTitle">إطار عمل مستقل لتنظيم الفحص الرقابي وتتبع الأدلة.</h1>
+            <h1 data-i18n="heroTitle">إطار عمل مستقل للتدقيق الداخلي والحوكمة وضبط الأدلة.</h1>
             <p class="lead" data-i18n="heroDesc">تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.</p>
             <div class="actions">
               <a class="btn btn-primary" href="order-template.html" data-i18n="btnOrderTpl">طلب قالب</a>
@@ -199,18 +199,18 @@
         <h2 data-i18n="aboutTitle">من نحن</h2>
         <div style="display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start;margin-top:18px;">
           <div style="flex:0 0 220px;text-align:center;">
-            <img src="assets/profile.jpg" alt="ESAM Abdulrasheed Ahmed Farea ALGARADI"
+            <img src="assets/profile.jpg" alt="ESAM Al GARADI"
                  onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22220%22 height=%22280%22><rect width=%22220%22 height=%22280%22 fill=%22%23E2E8F0%22/><text x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2272%22 text-anchor=%22middle%22 fill=%22%2364748B%22 dy=%22.35em%22>EA</text></svg>'"
                  style="width:220px;height:280px;object-fit:cover;border-radius:14px;border:1px solid var(--border);box-shadow:0 6px 20px rgba(15,23,42,0.08);" />
             <div style="margin-top:10px;font-weight:800;font-size:.95rem;">ESAM Al GARADI</div>
-            <div style="font-size:.82rem;color:var(--muted);">Executive Director &amp; Lead Auditor</div>
+            <div style="font-size:.82rem;color:var(--muted);" data-i18n="founderTitle">المدير التنفيذي ورئيس التدقيق</div>
           </div>
           <div style="flex:1;min-width:280px;">
             <h3 style="color:var(--sky-dark);font-size:1.25rem;margin-bottom:8px;" data-i18n="aboutH1">خبرة تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي.</h3>
-            <p class="lead" data-i18n="aboutP1" style="margin-bottom:14px;">تأسّست <strong>VeriLedger Assurance</strong> لتلبية حاجة حقيقية في السوق: منشآت تريد تنظيم الفحص الرقابي وتوثيق الأدلة دون رفع دفاترها إلى خوادم خارجية، ودون أن تشتري "منتجاً جاهزاً" لا يتناسب مع بيئتها. نحن نقدّم أدوات ومنهجية تعمل محلياً (Local-First)، وتُخزّن القرارات في سجل إلحاقي (Append-Only) لضمان القابلية للمراجعة.</p>
-            <p data-i18n="aboutP2" style="margin-bottom:14px;color:var(--slate);font-size:.96rem;">خبرتنا العملية تمتد لأكثر من عقدين في المراجعة الداخلية، والضبط المالي، والامتثال الضريبي (ZATCA / VAT)، ومحاسبة التكاليف، وتقييم المخاطر، وتصميم الضوابط الرقابية. عملنا مع منشآت صناعية، ومقاولات، ومؤسسات تجارية، ومصارف وشركات صرافة — وهذا ما انعكس على "حقائب التدقيق" القطاعية التي نقدّمها.</p>
-            <p data-i18n="aboutP3" style="margin-bottom:14px;color:var(--slate);font-size:.96rem;">نحن لا نبيع "وعوداً"؛ نبيع <strong>آلية عمل موثّقة</strong>: قوالب Excel/CSV حتمية، حقائب تدقيق قطاعية، وخدمة Audit Sprint تشخيصية في 5–7 أيام. ما لا نقدّمه: لا نصدر حكماً فنياً أو شهادة امتثال، ولا نستبدل المراجع الخارجي أو المستشار القانوني أو المهندس. أدواتنا تُنظّم العمل، والقرار الفني يبقى لأصحابه.</p>
-            <div class="notice" style="margin-top:10px;" data-i18n="aboutValues"><strong>قيمنا الثلاث:</strong> (1) <strong>الشفافية</strong> — نُعلن نطاق العمل والحدود قبل أي ارتباط؛ (2) <strong>الخصوصية</strong> — بيانات العميل تبقى محلياً؛ (3) <strong>الحتمية</strong> — كل خطوة قابلة للتتبع عبر سجل إلحاقي.</div>
+            <p class="lead" data-i18n="aboutP1" style="margin-bottom:14px;"></p>
+            <p data-i18n="aboutP2" style="margin-bottom:14px;color:var(--slate);font-size:.96rem;"></p>
+            <p data-i18n="aboutP3" style="margin-bottom:14px;color:var(--slate);font-size:.96rem;"></p>
+            <div class="notice" style="margin-top:10px;" data-i18n="aboutValues"></div>
             <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;">
               <a class="btn btn-primary" href="order-audit.html" data-i18n="aboutCta1">طلب خدمة تدقيق</a>
               <a class="btn btn-outline" href="order-advisory.html" data-i18n="aboutCta2">طلب استشارة</a>
@@ -220,214 +220,213 @@
         </div>
       </div>
     </section>
-
-    <!-- 3. القوالب الرقمية والأسعار -->
+        <!-- 3. القوالب الرقمية والأسعار -->
     <section id="view-catalog" class="view-section">
       <div class="container">
         <div class="view-bar">
-          <span class="crumb">الرئيسية / القوالب الرقمية والأسعار</span>
-          <a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a>
+          <span class="crumb" data-i18n="crumbCatalog">الرئيسية / القوالب الرقمية والأسعار</span>
+          <a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a>
         </div>
         <div class="section-kicker">CATALOG</div>
-        <h2>القوالب الرقمية والأسعار</h2>
-        <p class="lead">الشراء المباشر للقوالب الجاهزة. جميع القوالب تُسلّم بصيغة نهائية قابلة للاستخدام الفوري، وتحديثات مجانية لمدة 12 شهراً.</p>
+        <h2 data-i18n="catalogTitle">القوالب الرقمية والأسعار</h2>
+        <p class="lead" data-i18n="catalogDesc">الشراء المباشر للقوالب الجاهزة. جميع القوالب تُسلّم بصيغة نهائية قابلة للاستخدام الفوري، وتحديثات مجانية لمدة 12 شهراً.</p>
 
         <!-- Level 1 -->
         <div class="section-kicker" style="margin-top:20px;">LEVEL 1 — OPERATIONAL RED FLAGS</div>
-        <h3 style="color:var(--sky-dark);margin-bottom:10px;">المستوى 1 — الألم المباشر</h3>
+        <h3 style="color:var(--sky-dark);margin-bottom:10px;" data-i18n="l1Title">المستوى 1 — الألم المباشر</h3>
         <div class="cards-grid">
           <article class="info-card">
             <span class="card-meta">L1 • TEMPLATE</span>
             <h3>P2P Red-Flag Tracker</h3>
             <div class="price-tag">$59</div>
-            <p>كشف الفواتير المكررة، تقسيم أوامر الشراء، والمطابقة الثلاثية في المشتريات.</p>
+            <p data-i18n="t1d">كشف الفواتير المكررة، تقسيم أوامر الشراء، والمطابقة الثلاثية في المشتريات.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/p2p-red-flag.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=P2P Red-Flag Tracker&price=59">طلب</a>
+              <a class="btn btn-outline" href="./packs/p2p-red-flag.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=P2P Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card">
             <span class="card-meta">L1 • TEMPLATE</span>
             <h3>Sales &amp; AR Red-Flag Tracker</h3>
             <div class="price-tag">$59</div>
-            <p>كشف الفواتير المكررة، فجوات التسلسل، الخصومات غير المصرح بها، وأخطاء VAT.</p>
+            <p data-i18n="t2d">كشف الفواتير المكررة، فجوات التسلسل، الخصومات غير المصرح بها، وأخطاء VAT.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/sales-ar-red-flag.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Sales & AR Red-Flag Tracker&price=59">طلب</a>
+              <a class="btn btn-outline" href="./packs/sales-ar-red-flag.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Sales & AR Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card">
             <span class="card-meta">L1 • TEMPLATE</span>
             <h3>Inventory Variance &amp; Shrinkage</h3>
             <div class="price-tag">$69</div>
-            <p>تسوية الجرد وتصنيف العجز والتالف حسب السبب مع اعتماد التسوية.</p>
+            <p data-i18n="t3d">تسوية الجرد وتصنيف العجز والتالف حسب السبب مع اعتماد التسوية.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/inventory-variance.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Inventory Variance & Shrinkage Ledger&price=69">طلب</a>
+              <a class="btn btn-outline" href="./packs/inventory-variance.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Inventory Variance & Shrinkage Ledger&price=69" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card">
             <span class="card-meta">L1 • TEMPLATE</span>
             <h3>ZATCA / VAT Reconciliation</h3>
             <div class="price-tag">$89</div>
-            <p>مطابقة الإقرارات الضريبية مع الأستاذ العام وإبراز البنود المستثناة.</p>
+            <p data-i18n="t4d">مطابقة الإقرارات الضريبية مع الأستاذ العام وإبراز البنود المستثناة.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/zatca-vat-reconciliation.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=ZATCA / VAT Reconciliation Pack&price=89">طلب</a>
+              <a class="btn btn-outline" href="./packs/zatca-vat-reconciliation.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=ZATCA / VAT Reconciliation Pack&price=89" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card accent-gold">
             <span class="card-meta">L1 • BUNDLE — SAVE 32%</span>
-            <h3>حزمة المستوى 1</h3>
-            <div class="price-tag">$189 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;">(بدلاً من $276)</span></div>
-            <p>تضم القوالب الأربعة للمستوى الأول (Operational Red Flags) معاً.</p>
+            <h3 data-i18n="b1t">حزمة المستوى 1</h3>
+            <div class="price-tag">$189 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b1o">(بدلاً من $276)</span></div>
+            <p data-i18n="b1d">تضم القوالب الأربعة للمستوى الأول (Operational Red Flags) معاً.</p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Level 1 Bundle&price=189">طلب الحزمة</a>
+              <a class="btn btn-primary" href="order-template.html?item=Level 1 Bundle&price=189" data-i18n="orderBundle">طلب الحزمة</a>
             </div>
           </article>
         </div>
 
         <!-- Level 2 -->
         <div class="section-kicker" style="margin-top:30px;">LEVEL 2 — CONTROL &amp; GOVERNANCE</div>
-        <h3 style="color:var(--sky-dark);margin-bottom:10px;">المستوى 2 — الرقابة والحوكمة</h3>
+        <h3 style="color:var(--sky-dark);margin-bottom:10px;" data-i18n="l2Title">المستوى 2 — الرقابة والحوكمة</h3>
         <div class="cards-grid">
           <article class="info-card">
             <span class="card-meta">L2 • TEMPLATE</span>
             <h3>Payroll &amp; Commission Control</h3>
             <div class="price-tag">$69</div>
-            <p>فحص تغييرات الرواتب والعمولات والازدواجية في الحسابات.</p>
+            <p data-i18n="t5d">فحص تغييرات الرواتب والعمولات والازدواجية في الحسابات.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/payroll-control.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Payroll & Commission Control Pack&price=69">طلب</a>
+              <a class="btn btn-outline" href="./packs/payroll-control.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Payroll & Commission Control Pack&price=69" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card">
             <span class="card-meta">L2 • TEMPLATE</span>
             <h3>AR Aging &amp; Credit Limit Sentinel</h3>
             <div class="price-tag">$59</div>
-            <p>مراقبة أعمار الذمم وتجاوز السقوف الائتمانية والدفعات غير المطبقة.</p>
+            <p data-i18n="t6d">مراقبة أعمار الذمم وتجاوز السقوف الائتمانية والدفعات غير المطبقة.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/ar-aging-sentinel.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=AR Aging & Credit Limit Sentinel&price=59">طلب</a>
+              <a class="btn btn-outline" href="./packs/ar-aging-sentinel.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=AR Aging & Credit Limit Sentinel&price=59" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card">
             <span class="card-meta">L2 • TEMPLATE</span>
             <h3>Risk &amp; Control Matrix (RCM)</h3>
             <div class="price-tag">$99</div>
-            <p>مصفوفة مخاطر وضوابط وفق COSO/SOX مع عينات اختبار.</p>
+            <p data-i18n="t7d">مصفوفة مخاطر وضوابط وفق COSO/SOX مع عينات اختبار.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/risk-control-matrix.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Risk & Control Matrix (RCM)&price=99">طلب</a>
+              <a class="btn btn-outline" href="./packs/risk-control-matrix.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Risk & Control Matrix (RCM)&price=99" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card">
             <span class="card-meta">L2 • TEMPLATE</span>
             <h3>Fixed Assets &amp; CapEx Register</h3>
             <div class="price-tag">$79</div>
-            <p>تدقيق الرسملة والإهلاك والاستبعادات ومطابقة سجل الأصول.</p>
+            <p data-i18n="t8d">تدقيق الرسملة والإهلاك والاستبعادات ومطابقة سجل الأصول.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/fixed-assets-capex.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Fixed Assets & CapEx Register&price=79">طلب</a>
+              <a class="btn btn-outline" href="./packs/fixed-assets-capex.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Fixed Assets & CapEx Register&price=79" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card accent-gold">
             <span class="card-meta">L2 • BUNDLE — SAVE 28%</span>
-            <h3>حزمة المستوى 2</h3>
-            <div class="price-tag">$219 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;">(بدلاً من $306)</span></div>
-            <p>تضم قوالب الرقابة والحوكمة الأربعة معاً.</p>
+            <h3 data-i18n="b2t">حزمة المستوى 2</h3>
+            <div class="price-tag">$219 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b2o">(بدلاً من $306)</span></div>
+            <p data-i18n="b2d">تضم قوالب الرقابة والحوكمة الأربعة معاً.</p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Level 2 Bundle&price=219">طلب الحزمة</a>
+              <a class="btn btn-primary" href="order-template.html?item=Level 2 Bundle&price=219" data-i18n="orderBundle">طلب الحزمة</a>
             </div>
           </article>
         </div>
 
         <!-- Level 3 -->
         <div class="section-kicker" style="margin-top:30px;">LEVEL 3 — SPECIALIZED &amp; SECTOR</div>
-        <h3 style="color:var(--sky-dark);margin-bottom:10px;">المستوى 3 — المتخصصة والقطاعية</h3>
+        <h3 style="color:var(--sky-dark);margin-bottom:10px;" data-i18n="l3Title">المستوى 3 — المتخصصة والقطاعية</h3>
         <div class="cards-grid">
           <article class="info-card">
             <span class="card-meta">L3 • TEMPLATE</span>
             <h3>Fraud Investigation &amp; Evidence Log</h3>
             <div class="price-tag">$119</div>
-            <p>توثيق التحقيق: تسلسل الحيازة، المقابلات، الفرضيات، والتوصيات.</p>
+            <p data-i18n="t9d">توثيق التحقيق: تسلسل الحيازة، المقابلات، الفرضيات، والتوصيات.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/fraud-investigation.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Fraud Investigation & Evidence Log&price=119">طلب</a>
+              <a class="btn btn-outline" href="./packs/fraud-investigation.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Fraud Investigation & Evidence Log&price=119" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card">
             <span class="card-meta">L3 • TEMPLATE</span>
             <h3>Subcontractor &amp; Guarantee Tracker</h3>
             <div class="price-tag">$79</div>
-            <p>متابعة مقاولي الباطن وتواريخ انتهاء الضمانات والتأمينات والمخالفات.</p>
+            <p data-i18n="t10d">متابعة مقاولي الباطن وتواريخ انتهاء الضمانات والتأمينات والمخالفات.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/subcontractor-guarantee.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Subcontractor & Guarantee Tracker&price=79">طلب</a>
+              <a class="btn btn-outline" href="./packs/subcontractor-guarantee.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Subcontractor & Guarantee Tracker&price=79" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card">
             <span class="card-meta">L3 • TEMPLATE</span>
             <h3>Petty Cash &amp; Advance Settlement</h3>
             <div class="price-tag">$49</div>
-            <p>ضبط العهد والسلف ومنع التدوير دون إغلاق فعلي.</p>
+            <p data-i18n="t11d">ضبط العهد والسلف ومنع التدوير دون إغلاق فعلي.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/petty-cash-advance.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Petty Cash & Advance Settlement Log&price=49">طلب</a>
+              <a class="btn btn-outline" href="./packs/petty-cash-advance.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Petty Cash & Advance Settlement Log&price=49" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card accent-gold">
             <span class="card-meta">L3 • BUNDLE — SAVE 27%</span>
-            <h3>حزمة المستوى 3</h3>
-            <div class="price-tag">$179 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;">(بدلاً من $247)</span></div>
-            <p>تضم القوالب المتخصصة والقطاعية الثلاثة معاً.</p>
+            <h3 data-i18n="b3t">حزمة المستوى 3</h3>
+            <div class="price-tag">$179 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b3o">(بدلاً من $247)</span></div>
+            <p data-i18n="b3d">تضم القوالب المتخصصة والقطاعية الثلاثة معاً.</p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Level 3 Bundle&price=179">طلب الحزمة</a>
+              <a class="btn btn-primary" href="order-template.html?item=Level 3 Bundle&price=179" data-i18n="orderBundle">طلب الحزمة</a>
             </div>
           </article>
         </div>
 
-        <!-- Level 4 - Leadership -->
+        <!-- Level 4 -->
         <div class="section-kicker" style="margin-top:30px;">LEVEL 4 — LEADERSHIP SERIES</div>
-        <h3 style="color:var(--sky-dark);margin-bottom:10px;">قوالب القيادة — للمديرين ورؤساء التدقيق</h3>
+        <h3 style="color:var(--sky-dark);margin-bottom:10px;" data-i18n="l4Title">قوالب القيادة — للمديرين ورؤساء التدقيق</h3>
         <div class="cards-grid">
           <article class="info-card accent-gold">
             <span class="card-meta">LEADERSHIP</span>
-            <h3>تقرير التدقيق الداخلي وخطة العمل</h3>
+            <h3 data-i18n="t12t">تقرير التدقيق الداخلي وخطة العمل</h3>
             <div class="price-tag">$99</div>
-            <p>ملخص تنفيذي، جدول نتائج، توصيات، خطة عمل إدارية.</p>
+            <p data-i18n="t12d">ملخص تنفيذي، جدول نتائج، توصيات، خطة عمل إدارية.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/audit-report-template.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Internal Audit Report & Action Plan&price=99">طلب</a>
+              <a class="btn btn-outline" href="./packs/audit-report-template.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Internal Audit Report & Action Plan&price=99" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card accent-gold">
             <span class="card-meta">LEADERSHIP</span>
-            <h3>خطة التدقيق السنوية القائمة على المخاطر</h3>
+            <h3 data-i18n="t13t">خطة التدقيق السنوية القائمة على المخاطر</h3>
             <div class="price-tag">$129</div>
-            <p>مصفوفة مخاطر، ترتيب أولويات، موارد، KPI.</p>
+            <p data-i18n="t13d">مصفوفة مخاطر، ترتيب أولويات، موارد، KPI.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/annual-audit-plan.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Risk-Based Annual Audit Plan&price=129">طلب</a>
+              <a class="btn btn-outline" href="./packs/annual-audit-plan.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Risk-Based Annual Audit Plan&price=129" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card accent-gold">
             <span class="card-meta">LEADERSHIP</span>
-            <h3>متابعة النتائج والتصحيحات</h3>
+            <h3 data-i18n="t14t">متابعة النتائج والتصحيحات</h3>
             <div class="price-tag">$79</div>
-            <p>حالة الملاحظات، التأخر، المسؤول، سجل قرارات.</p>
+            <p data-i18n="t14d">حالة الملاحظات، التأخر، المسؤول، سجل قرارات.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/findings-tracker.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Findings & Remediation Tracker&price=79">طلب</a>
+              <a class="btn btn-outline" href="./packs/findings-tracker.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=Findings & Remediation Tracker&price=79" data-i18n="orderBtn">طلب</a>
             </div>
           </article>
           <article class="info-card accent-gold">
             <span class="card-meta">L4 • BUNDLE — SAVE 25%</span>
-            <h3>حزمة القيادة</h3>
-            <div class="price-tag">$229 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;">(بدلاً من $307)</span></div>
-            <p>تضم قوالب القيادة الثلاثة معاً.</p>
+            <h3 data-i18n="b4t">حزمة القيادة</h3>
+            <div class="price-tag">$229 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b4o">(بدلاً من $307)</span></div>
+            <p data-i18n="b4d">تضم قوالب القيادة الثلاثة معاً.</p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Leadership Bundle&price=229">طلب الحزمة</a>
+              <a class="btn btn-primary" href="order-template.html?item=Leadership Bundle&price=229" data-i18n="orderBundle">طلب الحزمة</a>
             </div>
           </article>
         </div>
@@ -437,11 +436,11 @@
         <div class="cards-grid">
           <article class="info-card accent-gold">
             <span class="card-meta">BUNDLE — SAVE 52%</span>
-            <h3>الحزمة الرقمية الكاملة</h3>
-            <div class="price-tag">$549 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;">(بدلاً من $1,136)</span></div>
-            <p>تضم جميع القوالب الـ 14 + تحديثات 12 شهراً + أولوية وصول للإصدارات الجديدة + خصم 30% على الإصدارات القطاعية.</p>
+            <h3 data-i18n="fbTitle">الحزمة الرقمية الكاملة</h3>
+            <div class="price-tag">$549 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="fbOld">(بدلاً من $1,136)</span></div>
+            <p data-i18n="fbDesc">تضم جميع القوالب الـ 14 + تحديثات 12 شهراً + أولوية وصول للإصدارات الجديدة + خصم 30% على الإصدارات القطاعية.</p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Full Digital Bundle&price=549">طلب الحزمة الكاملة</a>
+              <a class="btn btn-primary" href="order-template.html?item=Full Digital Bundle&price=549" data-i18n="fbBtn">طلب الحزمة الكاملة</a>
             </div>
           </article>
         </div>
@@ -451,20 +450,20 @@
     <!-- 4. الخدمات -->
     <section id="view-services" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb">الرئيسية / الخدمات</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb" data-i18n="crumbServices">الرئيسية / الخدمات</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
         <div class="section-kicker">SERVICES</div>
-        <h2>الخدمات (5 محاور)</h2>
+        <h2 data-i18n="servicesTitle">الخدمات (5 محاور)</h2>
         <div class="table-wrap">
           <table>
-            <thead><tr><th>المحور</th><th>النطاق</th><th>السعر التقديري</th><th>الإجراء</th></tr></thead>
+            <thead><tr><th data-i18n="thAxis">المحور</th><th data-i18n="thScope">النطاق</th><th data-i18n="thPrice">السعر التقديري</th><th data-i18n="thAction">الإجراء</th></tr></thead>
             <tbody>
-              <tr><td>1. التدقيق والامتثال</td><td>فحص مستقل للعمليات والالتزامات الضريبية والنظامية.</td><td>يبدأ من $349</td><td><a href="order-audit.html?type=1. التدقيق والامتثال&price=349">طلب الخدمة</a></td></tr>
-              <tr><td>2. الحوكمة</td><td>مصفوفات الصلاحيات وسجلات القرارات الإلحاقية.</td><td>يبدأ من $349</td><td><a href="order-audit.html?type=2. الحوكمة&price=349">طلب الخدمة</a></td></tr>
-              <tr><td>3. القوائم المالية والتحليل</td><td>مطابقة الأرصدة والانحرافات واتساق التقارير.</td><td>يبدأ من $399</td><td><a href="order-audit.html?type=3. القوائم المالية والتحليل&price=399">طلب الخدمة</a></td></tr>
-              <tr><td>4. الضوابط الرقابية</td><td>اختبار الضوابط الوقائية والكشفية وفصل المهام.</td><td>يبدأ من $449</td><td><a href="order-audit.html?type=4. الضوابط الرقابية&price=449">طلب الخدمة</a></td></tr>
-              <tr><td>5. محاسبة التكاليف</td><td>مراكز التكلفة وتحليل الفروقات والإحالة لقالب التكلفة.</td><td>يبدأ من $449</td><td><a href="order-audit.html?type=5. محاسبة التكاليف&price=449">طلب الخدمة</a></td></tr>
-              <tr style="background:#FEF3C7;font-weight:800;"><td>حزمة التدقيق الداخلي الشامل</td><td>5 محاور كاملة + تقرير تنفيذي + جلسة عرض النتائج.</td><td>يبدأ من $1,290</td><td><a href="order-audit.html?type=حزمة التدقيق الداخلي الشامل&price=1290">طلب الحزمة</a></td></tr>
-              <tr style="background:#F0F9FF;font-weight:800;"><td>اشتراك Retainer شهري</td><td>3 أيام عمل شهرياً (نطاق متفق عليه).</td><td>يبدأ من $1,200/شهر</td><td><a href="order-audit.html?type=اشتراك Retainer شهري&price=1200">طلب الاشتراك</a></td></tr>
+              <tr><td data-i18n="sv1t">1. التدقيق والامتثال</td><td data-i18n="sv1d">فحص مستقل للعمليات والالتزامات الضريبية والنظامية.</td><td data-i18n="svp349">يبدأ من $349</td><td><a href="order-audit.html?type=1. التدقيق والامتثال&price=349" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td data-i18n="sv2t">2. الحوكمة</td><td data-i18n="sv2d">مصفوفات الصلاحيات وسجلات القرارات الإلحاقية.</td><td data-i18n="svp349">يبدأ من $349</td><td><a href="order-audit.html?type=2. الحوكمة&price=349" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td data-i18n="sv3t">3. القوائم المالية والتحليل</td><td data-i18n="sv3d">مطابقة الأرصدة والانحرافات واتساق التقارير.</td><td data-i18n="svp399">يبدأ من $399</td><td><a href="order-audit.html?type=3. القوائم المالية والتحليل&price=399" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td data-i18n="sv4t">4. الضوابط الرقابية</td><td data-i18n="sv4d">اختبار الضوابط الوقائية والكشفية وفصل المهام.</td><td data-i18n="svp449">يبدأ من $449</td><td><a href="order-audit.html?type=4. الضوابط الرقابية&price=449" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td data-i18n="sv5t">5. محاسبة التكاليف</td><td data-i18n="sv5d">مراكز التكلفة وتحليل الفروقات والإحالة لقالب التكلفة.</td><td data-i18n="svp449">يبدأ من $449</td><td><a href="order-audit.html?type=5. محاسبة التكاليف&price=449" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr style="background:#FEF3C7;font-weight:800;"><td data-i18n="sv6t">حزمة التدقيق الداخلي الشامل</td><td data-i18n="sv6d">5 محاور كاملة + تقرير تنفيذي + جلسة عرض النتائج.</td><td data-i18n="svp1290">يبدأ من $1,290</td><td><a href="order-audit.html?type=حزمة التدقيق الداخلي الشامل&price=1290" data-i18n="reqBundle">طلب الحزمة</a></td></tr>
+              <tr style="background:#F0F9FF;font-weight:800;"><td data-i18n="sv7t">اشتراك Retainer شهري</td><td data-i18n="sv7d">3 أيام عمل شهرياً (نطاق متفق عليه).</td><td data-i18n="svp1200">يبدأ من $1,200/شهر</td><td><a href="order-audit.html?type=اشتراك Retainer شهري&price=1200" data-i18n="reqSub">طلب الاشتراك</a></td></tr>
             </tbody>
           </table>
         </div>
@@ -474,49 +473,49 @@
     <!-- 5. حقائب التدقيق حسب القطاع -->
     <section id="view-sectors" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb">الرئيسية / حقائب التدقيق حسب القطاع</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb" data-i18n="crumbSectors">الرئيسية / حقائب التدقيق حسب القطاع</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
         <div class="section-kicker">SECTOR PACKS</div>
-        <h2>حقائب التدقيق حسب القطاع</h2>
-        <p class="lead">حقائب تدقيق منظمة حسب طبيعة النشاط. البيانات محلياً (Local-First) والقرارات في سجل إلحاقي (Append-Only).</p>
+        <h2 data-i18n="sectorsTitle">حقائب التدقيق حسب القطاع</h2>
+        <p class="lead" data-i18n="sectorsDesc">حقائب تدقيق منظمة حسب طبيعة النشاط. البيانات محلياً (Local-First) والقرارات في سجل إلحاقي (Append-Only).</p>
         <div class="cards-grid">
           <article class="info-card accent-gold">
-            <span class="status-pill">جاهز للعرض</span>
-            <h3>حقيبة تدقيق المنشآت الصناعية</h3>
-            <div class="price-tag">يُحدّد حسب النطاق</div>
-            <p>دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك).</p>
+            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
+            <h3 data-i18n="sec1t">حقيبة تدقيق المنشآت الصناعية</h3>
+            <div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div>
+            <p data-i18n="sec1d">دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك).</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/industrial-audit.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المنشآت الصناعية&price=0">طلب الحقيبة</a>
+              <a class="btn btn-outline" href="./packs/industrial-audit.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المنشآت الصناعية&price=0" data-i18n="orderPack">طلب الحقيبة</a>
             </div>
           </article>
           <article class="info-card">
-            <span class="status-pill">جاهز للعرض</span>
-            <h3>حقيبة تدقيق المقاولات</h3>
+            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
+            <h3 data-i18n="sec2t">حقيبة تدقيق المقاولات</h3>
             <div class="price-tag">$79</div>
-            <p>العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة.</p>
+            <p data-i18n="sec2d">العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/contracts-audit.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المقاولات&price=79">طلب الحقيبة</a>
+              <a class="btn btn-outline" href="./packs/contracts-audit.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المقاولات&price=79" data-i18n="orderPack">طلب الحقيبة</a>
             </div>
           </article>
           <article class="info-card">
-            <span class="status-pill">جاهز للعرض</span>
-            <h3>حقيبة المنشآت التجارية</h3>
-            <div class="price-tag">يُحدّد حسب النطاق</div>
-            <p>المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات.</p>
+            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
+            <h3 data-i18n="sec3t">حقيبة المنشآت التجارية</h3>
+            <div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div>
+            <p data-i18n="sec3d">المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/commercial-audit.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=حقيبة المنشآت التجارية&price=0">طلب الحقيبة</a>
+              <a class="btn btn-outline" href="./packs/commercial-audit.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة المنشآت التجارية&price=0" data-i18n="orderPack">طلب الحقيبة</a>
             </div>
           </article>
           <article class="info-card">
-            <span class="status-pill">جاهز للعرض</span>
-            <h3>حقيبة المصارف ومنشآت الصرافة</h3>
-            <div class="price-tag">يُحدّد حسب النطاق</div>
-            <p>المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال.</p>
+            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
+            <h3 data-i18n="sec4t">حقيبة المصارف ومنشآت الصرافة</h3>
+            <div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div>
+            <p data-i18n="sec4d">المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال.</p>
             <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/banking-fx-audit.html">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=حقيبة المصارف ومنشآت الصرافة&price=0">طلب الحقيبة</a>
+              <a class="btn btn-outline" href="./packs/banking-fx-audit.html" data-i18n="detailsBtn">تفاصيل</a>
+              <a class="btn btn-primary" href="order-template.html?item=حقيبة المصارف ومنشآت الصرافة&price=0" data-i18n="orderPack">طلب الحقيبة</a>
             </div>
           </article>
         </div>
@@ -526,34 +525,34 @@
     <!-- 6. السجل والخصوصية -->
     <section id="view-governance" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb">الرئيسية / السجل والخصوصية</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb" data-i18n="crumbGov">الرئيسية / السجل والخصوصية</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
         <div class="section-kicker">GOVERNANCE</div>
-        <h2>السجل والخصوصية</h2>
-        <p class="lead">تبقى دفاتر العملاء في بيئة التشغيل المحلية، ويُحفظ سجل القرارات بصيغة إلحاقية (Append-Only).</p>
-        <div class="notice"><strong>تنبيه مهني:</strong> هذه القوالب والحقائب أدوات لتنظيم الفحص والتوثيق؛ لا تمثل تدقيقاً مهنياً منفذاً أو شهادة امتثال أو مشورة قانونية أو ضريبية.</div>
+        <h2 data-i18n="govTitle">السجل والخصوصية</h2>
+        <p class="lead" data-i18n="govDesc">تبقى دفاتر العملاء في بيئة التشغيل المحلية، ويُحفظ سجل القرارات بصيغة إلحاقية (Append-Only).</p>
+        <div class="notice" data-i18n="govNotice"></div>
       </div>
     </section>
 
     <!-- 7. الاستشارات و Audit Sprint -->
     <section id="view-advisory" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb">الرئيسية / الاستشارات و Audit Sprint</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb" data-i18n="crumbAdv">الرئيسية / الاستشارات و Audit Sprint</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
         <div class="section-kicker">ADVISORY</div>
-        <h2>الاستشارات و Audit Sprint</h2>
+        <h2 data-i18n="advTitle">الاستشارات و Audit Sprint</h2>
         <div class="cards-grid">
           <article class="info-card accent-gold">
             <span class="card-meta">FLAGSHIP</span>
-            <h3>Audit Sprint — 5-7 أيام عمل</h3>
+            <h3 data-i18n="adv1t">Audit Sprint — 5-7 أيام عمل</h3>
             <div class="price-tag">$790</div>
-            <p>تشخيص سريع عالي الأثر: نطاق محدد، مخرجات واضحة، تقرير تنفيذي + جلسة عرض.</p>
-            <div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=Audit Sprint&price=790">طلب Audit Sprint</a></div>
+            <p data-i18n="adv1d">تشخيص سريع عالي الأثر: نطاق محدد، مخرجات واضحة، تقرير تنفيذي + جلسة عرض.</p>
+            <div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=Audit Sprint&price=790" data-i18n="reqSprint">طلب Audit Sprint</a></div>
           </article>
           <article class="info-card">
             <span class="card-meta">HOURLY</span>
-            <h3>استشارة بالساعة</h3>
-            <div class="price-tag">$150–$250/ساعة</div>
-            <p>جلسة استشارية مكثفة (60 دقيقة) مع ملخص مكتوب وتوصيات أولية.</p>
-            <div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=استشارة بالساعة&price=150">طلب استشارة</a></div>
+            <h3 data-i18n="adv2t">استشارة بالساعة</h3>
+            <div class="price-tag">$150–$250</div>
+            <p data-i18n="adv2d">جلسة استشارية مكثفة (60 دقيقة) مع ملخص مكتوب وتوصيات أولية.</p>
+            <div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=استشارة بالساعة&price=150" data-i18n="reqAdv">طلب استشارة</a></div>
           </article>
         </div>
       </div>
@@ -562,13 +561,13 @@
     <!-- 8. الأسئلة الشائعة -->
     <section id="view-faq" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb">الرئيسية / الأسئلة الشائعة</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb" data-i18n="crumbFaq">الرئيسية / الأسئلة الشائعة</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
         <div class="section-kicker">FAQ</div>
-        <h2>الأسئلة الشائعة</h2>
+        <h2 data-i18n="faqTitle">الأسئلة الشائعة</h2>
         <div class="faq-list">
-          <details class="faq-item"><summary>كيف يتم الدفع للقوالب مقابل خدمات التدقيق؟</summary><p>القوالب تُشترى عبر نموذج طلب القالب (Web3Forms) وتُرسل الفاتورة لك. خدمات التدقيق تُدار عبر نموذج مستقل بعد تحديد النطاق.</p></details>
-          <details class="faq-item"><summary>هل تُرفع بيانات العملاء إلى خوادم خارجية؟</summary><p>لا. المنهج Local-First، وتبقى الجداول والسجلات محلياً.</p></details>
-          <details class="faq-item"><summary>هل الحزم تشمل تحديثات مجانية؟</summary><p>نعم، جميع الحزم تشمل تحديثات مجانية لمدة 12 شهراً + أولوية وصول للإصدارات الجديدة.</p></details>
+          <details class="faq-item"><summary data-i18n="faq1q">كيف يتم الدفع للقوالب مقابل خدمات التدقيق؟</summary><p data-i18n="faq1a">القوالب تُشترى عبر نموذج طلب القالب (Web3Forms) وتُرسل الفاتورة لك. خدمات التدقيق تُدار عبر نموذج مستقل بعد تحديد النطاق.</p></details>
+          <details class="faq-item"><summary data-i18n="faq2q">هل تُرفع بيانات العملاء إلى خوادم خارجية؟</summary><p data-i18n="faq2a">لا. المنهج Local-First، وتبقى الجداول والسجلات محلياً.</p></details>
+          <details class="faq-item"><summary data-i18n="faq3q">هل الحزم تشمل تحديثات مجانية؟</summary><p data-i18n="faq3a">نعم، جميع الحزم تشمل تحديثات مجانية لمدة 12 شهراً + أولوية وصول للإصدارات الجديدة.</p></details>
         </div>
       </div>
     </section>
@@ -576,17 +575,17 @@
     <!-- 9. التواصل -->
     <section id="view-contact" class="view-section">
       <div class="container">
-        <div class="view-bar"><span class="crumb">الرئيسية / التواصل</span><a class="btn btn-outline" href="#home" data-route="home">العودة للرئيسية</a></div>
+        <div class="view-bar"><span class="crumb" data-i18n="crumbContact">الرئيسية / التواصل</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
         <div class="section-kicker">CONTACT</div>
-        <h2>التواصل</h2>
+        <h2 data-i18n="contactTitle">التواصل</h2>
         <div class="actions">
-          <a class="btn btn-primary" href="mailto:esamalgaradi1@gmail.com">البريد المباشر</a>
-          <a class="btn btn-outline" href="tel:+967737825750">اتصال مباشر</a>
-          <a class="btn btn-outline" href="https://wa.me/967737825750" target="_blank" rel="noopener">واتساب</a>
+          <a class="btn btn-primary" href="mailto:esamalgaradi1@gmail.com" data-i18n="emailDirect">البريد المباشر</a>
+          <a class="btn btn-outline" href="tel:+967737825750" data-i18n="callDirect">اتصال مباشر</a>
+          <a class="btn btn-outline" href="https://wa.me/967737825750" target="_blank" rel="noopener" data-i18n="waBtn">واتساب</a>
         </div>
         <div class="contact-cards">
-          <div class="contact-item"><span class="contact-label">البريد الإلكتروني</span><a class="contact-value" href="mailto:esamalgaradi1@gmail.com">esamalgaradi1@gmail.com</a></div>
-          <div class="contact-item"><span class="contact-label">رقم الجوال</span><a class="contact-value" href="tel:+967737825750">+967 737 825 750</a></div>
+          <div class="contact-item"><span class="contact-label" data-i18n="cLabelEmail">البريد الإلكتروني</span><a class="contact-value" href="mailto:esamalgaradi1@gmail.com">esamalgaradi1@gmail.com</a></div>
+          <div class="contact-item"><span class="contact-label" data-i18n="cLabelPhone">رقم الجوال</span><a class="contact-value" href="tel:+967737825750">+967 737 825 750</a></div>
         </div>
       </div>
     </section>
@@ -610,20 +609,77 @@
           menuHome: "الرئيسية", menuAbout: "من نحن", menuTemplates: "القوالب الرقمية والأسعار",
           menuServices: "الخدمات", menuSectors: "حقائب التدقيق حسب القطاع", menuGovernance: "السجل والخصوصية",
           menuAdvisory: "الاستشارات و Audit Sprint", menuOrderTpl: "طلب قالب", menuOrderAudit: "طلب خدمة تدقيق", menuOrderAdv: "طلب استشارة",
-          menuFaq: "الأسئلة الشائعة", menuContact: "التواصل",
-          requestBtn: "طلب قالب أو استشارة",
+          menuFaq: "الأسئلة الشائعة", menuContact: "التواصل", requestBtn: "طلب قالب أو استشارة",
+          sub1: "1. التدقيق والامتثال", sub2: "2. الحوكمة", sub3: "3. القوائم المالية والتحليل", sub4: "4. الضوابط الرقابية", sub5: "5. محاسبة التكاليف",
           badge: "حوكمة وضبط حتمي • Local-First • Append-Only",
-          heroTitle: "إطار عمل مستقل لتنظيم الفحص الرقابي وتتبع الأدلة.",
+          heroTitle: "إطار عمل مستقل للتدقيق الداخلي والحوكمة وضبط الأدلة.",
           heroDesc: "تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.",
           btnOrderTpl: "طلب قالب", btnOrderAudit: "طلب خدمة تدقيق", btnOrderAdv: "طلب استشارة",
-          backHome: "العودة للرئيسية",
-          crumbAbout: "الرئيسية / من نحن", aboutTitle: "من نحن",
+          backHome: "العودة للرئيسية", crumbAbout: "الرئيسية / من نحن", aboutTitle: "من نحن", founderTitle: "المدير التنفيذي ورئيس التدقيق",
           aboutH1: "خبرة تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي.",
           aboutP1: "تأسّست <strong>VeriLedger Assurance</strong> لتلبية حاجة حقيقية في السوق: منشآت تريد تنظيم الفحص الرقابي وتوثيق الأدلة دون رفع دفاترها إلى خوادم خارجية، ودون أن تشتري \"منتجاً جاهزاً\" لا يتناسب مع بيئتها. نحن نقدّم أدوات ومنهجية تعمل محلياً (Local-First)، وتُخزّن القرارات في سجل إلحاقي (Append-Only) لضمان القابلية للمراجعة.",
           aboutP2: "خبرتنا العملية تمتد لأكثر من عقدين في المراجعة الداخلية، والضبط المالي، والامتثال الضريبي (ZATCA / VAT)، ومحاسبة التكاليف، وتقييم المخاطر، وتصميم الضوابط الرقابية. عملنا مع منشآت صناعية، ومقاولات، ومؤسسات تجارية، ومصارف وشركات صرافة — وهذا ما انعكس على \"حقائب التدقيق\" القطاعية التي نقدّمها.",
           aboutP3: "نحن لا نبيع \"وعوداً\"؛ نبيع <strong>آلية عمل موثّقة</strong>: قوالب Excel/CSV حتمية، حقائب تدقيق قطاعية، وخدمة Audit Sprint تشخيصية في 5–7 أيام. ما لا نقدّمه: لا نصدر حكماً فنياً أو شهادة امتثال، ولا نستبدل المراجع الخارجي أو المستشار القانوني أو المهندس. أدواتنا تُنظّم العمل، والقرار الفني يبقى لأصحابه.",
           aboutValues: "<strong>قيمنا الثلاث:</strong> (1) <strong>الشفافية</strong> — نُعلن نطاق العمل والحدود قبل أي ارتباط؛ (2) <strong>الخصوصية</strong> — بيانات العميل تبقى محلياً؛ (3) <strong>الحتمية</strong> — كل خطوة قابلة للتتبع عبر سجل إلحاقي.",
           aboutCta1: "طلب خدمة تدقيق", aboutCta2: "طلب استشارة", aboutCta3: "تواصل مباشر",
+          crumbCatalog: "الرئيسية / القوالب الرقمية والأسعار", catalogTitle: "القوالب الرقمية والأسعار",
+          catalogDesc: "الشراء المباشر للقوالب الجاهزة. جميع القوالب تُسلّم بصيغة نهائية قابلة للاستخدام الفوري، وتحديثات مجانية لمدة 12 شهراً.",
+          l1Title: "المستوى 1 — الألم المباشر", l2Title: "المستوى 2 — الرقابة والحوكمة", l3Title: "المستوى 3 — المتخصصة والقطاعية", l4Title: "قوالب القيادة — للمديرين ورؤساء التدقيق",
+          detailsBtn: "تفاصيل", orderBtn: "طلب", orderBundle: "طلب الحزمة",
+          t1d: "كشف الفواتير المكررة، تقسيم أوامر الشراء، والمطابقة الثلاثية في المشتريات.",
+          t2d: "كشف الفواتير المكررة، فجوات التسلسل، الخصومات غير المصرح بها، وأخطاء VAT.",
+          t3d: "تسوية الجرد وتصنيف العجز والتالف حسب السبب مع اعتماد التسوية.",
+          t4d: "مطابقة الإقرارات الضريبية مع الأستاذ العام وإبراز البنود المستثناة.",
+          b1t: "حزمة المستوى 1", b1o: "(بدلاً من $276)", b1d: "تضم القوالب الأربعة للمستوى الأول (Operational Red Flags) معاً.",
+          t5d: "فحص تغييرات الرواتب والعمولات والازدواجية في الحسابات.",
+          t6d: "مراقبة أعمار الذمم وتجاوز السقوف الائتمانية والدفعات غير المطبقة.",
+          t7d: "مصفوفة مخاطر وضوابط وفق COSO/SOX مع عينات اختبار.",
+          t8d: "تدقيق الرسملة والإهلاك والاستبعادات ومطابقة سجل الأصول.",
+          b2t: "حزمة المستوى 2", b2o: "(بدلاً من $306)", b2d: "تضم قوالب الرقابة والحوكمة الأربعة معاً.",
+          t9d: "توثيق التحقيق: تسلسل الحيازة، المقابلات، الفرضيات، والتوصيات.",
+          t10d: "متابعة مقاولي الباطن وتواريخ انتهاء الضمانات والتأمينات والمخالفات.",
+          t11d: "ضبط العهد والسلف ومنع التدوير دون إغلاق فعلي.",
+          b3t: "حزمة المستوى 3", b3o: "(بدلاً من $247)", b3d: "تضم القوالب المتخصصة والقطاعية الثلاثة معاً.",
+          t12t: "تقرير التدقيق الداخلي وخطة العمل", t12d: "ملخص تنفيذي، جدول نتائج، توصيات، خطة عمل إدارية.",
+          t13t: "خطة التدقيق السنوية القائمة على المخاطر", t13d: "مصفوفة مخاطر، ترتيب أولويات، موارد، KPI.",
+          t14t: "متابعة النتائج والتصحيحات", t14d: "حالة الملاحظات، التأخر، المسؤول، سجل قرارات.",
+          b4t: "حزمة القيادة", b4o: "(بدلاً من $307)", b4d: "تضم قوالب القيادة الثلاثة معاً.",
+          fbTitle: "الحزمة الرقمية الكاملة", fbOld: "(بدلاً من $1,136)",
+          fbDesc: "تضم جميع القوالب الـ 14 + تحديثات 12 شهراً + أولوية وصول للإصدارات الجديدة + خصم 30% على الإصدارات القطاعية.",
+          fbBtn: "طلب الحزمة الكاملة",
+          crumbServices: "الرئيسية / الخدمات", servicesTitle: "الخدمات (5 محاور)",
+          thAxis: "المحور", thScope: "النطاق", thPrice: "السعر التقديري", thAction: "الإجراء",
+          sv1t: "1. التدقيق والامتثال", sv1d: "فحص مستقل للعمليات والالتزامات الضريبية والنظامية.",
+          sv2t: "2. الحوكمة", sv2d: "مصفوفات الصلاحيات وسجلات القرارات الإلحاقية.",
+          sv3t: "3. القوائم المالية والتحليل", sv3d: "مطابقة الأرصدة والانحرافات واتساق التقارير.",
+          sv4t: "4. الضوابط الرقابية", sv4d: "اختبار الضوابط الوقائية والكشفية وفصل المهام.",
+          sv5t: "5. محاسبة التكاليف", sv5d: "مراكز التكلفة وتحليل الفروقات والإحالة لقالب التكلفة.",
+          sv6t: "حزمة التدقيق الداخلي الشامل", sv6d: "5 محاور كاملة + تقرير تنفيذي + جلسة عرض النتائج.",
+          sv7t: "اشتراك Retainer شهري", sv7d: "3 أيام عمل شهرياً (نطاق متفق عليه).",
+          svp349: "يبدأ من $349", svp399: "يبدأ من $399", svp449: "يبدأ من $449", svp1290: "يبدأ من $1,290", svp1200: "يبدأ من $1,200/شهر",
+          reqService: "طلب الخدمة", reqBundle: "طلب الحزمة", reqSub: "طلب الاشتراك",
+          crumbSectors: "الرئيسية / حقائب التدقيق حسب القطاع", sectorsTitle: "حقائب التدقيق حسب القطاع",
+          sectorsDesc: "حقائب تدقيق منظمة حسب طبيعة النشاط. البيانات محلياً (Local-First) والقرارات في سجل إلحاقي (Append-Only).",
+          statusReady: "جاهز للعرض", scopePrice: "يُحدّد حسب النطاق",
+          sec1t: "حقيبة تدقيق المنشآت الصناعية", sec1d: "دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك).",
+          sec2t: "حقيبة تدقيق المقاولات", sec2d: "العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة.",
+          sec3t: "حقيبة المنشآت التجارية", sec3d: "المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات.",
+          sec4t: "حقيبة المصارف ومنشآت الصرافة", sec4d: "المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال.",
+          orderPack: "طلب الحقيبة",
+          crumbGov: "الرئيسية / السجل والخصوصية", govTitle: "السجل والخصوصية",
+          govDesc: "تبقى دفاتر العملاء في بيئة التشغيل المحلية، ويُحفظ سجل القرارات بصيغة إلحاقية (Append-Only).",
+          govNotice: "<strong>تنبيه مهني:</strong> هذه القوالب والحقائب أدوات لتنظيم الفحص والتوثيق؛ لا تمثل تدقيقاً مهنياً منفذاً أو شهادة امتثال أو مشورة قانونية أو ضريبية.",
+          crumbAdv: "الرئيسية / الاستشارات و Audit Sprint", advTitle: "الاستشارات و Audit Sprint",
+          adv1t: "Audit Sprint — 5-7 أيام عمل", adv1d: "تشخيص سريع عالي الأثر: نطاق محدد، مخرجات واضحة، تقرير تنفيذي + جلسة عرض.",
+          adv2t: "استشارة بالساعة", adv2d: "جلسة استشارية مكثفة (60 دقيقة) مع ملخص مكتوب وتوصيات أولية.",
+          reqSprint: "طلب Audit Sprint", reqAdv: "طلب استشارة",
+          crumbFaq: "الرئيسية / الأسئلة الشائعة", faqTitle: "الأسئلة الشائعة",
+          faq1q: "كيف يتم الدفع للقوالب مقابل خدمات التدقيق؟", faq1a: "القوالب تُشترى عبر نموذج طلب القالب (Web3Forms) وتُرسل الفاتورة لك. خدمات التدقيق تُدار عبر نموذج مستقل بعد تحديد النطاق.",
+          faq2q: "هل تُرفع بيانات العملاء إلى خوادم خارجية؟", faq2a: "لا. المنهج Local-First، وتبقى الجداول والسجلات محلياً.",
+          faq3q: "هل الحزم تشمل تحديثات مجانية؟", faq3a: "نعم، جميع الحزم تشمل تحديثات مجانية لمدة 12 شهراً + أولوية وصول للإصدارات الجديدة.",
+          crumbContact: "الرئيسية / التواصل", contactTitle: "التواصل",
+          emailDirect: "البريد المباشر", callDirect: "اتصال مباشر", waBtn: "واتساب",
+          cLabelEmail: "البريد الإلكتروني", cLabelPhone: "رقم الجوال",
           footerExec: "Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI"
         },
         en: {
@@ -632,20 +688,77 @@
           menuHome: "Home", menuAbout: "About Us", menuTemplates: "Digital Templates & Pricing",
           menuServices: "Services", menuSectors: "Sector Audit Packs", menuGovernance: "Ledger & Privacy",
           menuAdvisory: "Advisory & Audit Sprint", menuOrderTpl: "Order Template", menuOrderAudit: "Order Audit Service", menuOrderAdv: "Order Advisory",
-          menuFaq: "FAQ", menuContact: "Contact",
-          requestBtn: "Request Template or Advisory",
+          menuFaq: "FAQ", menuContact: "Contact", requestBtn: "Request Template or Advisory",
+          sub1: "1. Audit & Compliance", sub2: "2. Governance", sub3: "3. Financial Statements & Analysis", sub4: "4. Internal Controls", sub5: "5. Cost Accounting",
           badge: "Deterministic Assurance • Local-First • Append-Only",
-          heroTitle: "Independent framework for structured controls and evidence tracking.",
+          heroTitle: "An independent framework for internal audit, governance, and evidence assurance.",
           heroDesc: "VeriLedger Assurance provides deterministic Excel/CSV templates, sector audit packs, and Audit Sprint with Local-First privacy.",
           btnOrderTpl: "Order Template", btnOrderAudit: "Order Audit Service", btnOrderAdv: "Order Advisory",
-          backHome: "Back to Home",
-          crumbAbout: "Home / About Us", aboutTitle: "About Us",
+          backHome: "Back to Home", crumbAbout: "Home / About Us", aboutTitle: "About Us", founderTitle: "Executive Director & Lead Auditor",
           aboutH1: "Over 21 years of experience in internal audit and financial control.",
           aboutP1: "<strong>VeriLedger Assurance</strong> was founded to meet a real market need: organizations seeking to structure audit review and evidence documentation without uploading ledgers to external servers — and without buying an off-the-shelf product that doesn't fit their environment. We offer tools and a methodology that works locally (Local-First), with decisions recorded in an append-only log for auditability.",
           aboutP2: "Our practical experience spans over two decades in internal audit, financial control, tax compliance (ZATCA / VAT), cost accounting, risk assessment, and internal control design. We have worked with industrial, contracting, commercial, banking, and FX organizations — reflected in our sector-specific audit packs.",
           aboutP3: "We do not sell \"promises\"; we sell <strong>a documented way of working</strong>: deterministic Excel/CSV templates, sector audit packs, and a 5–7 day Audit Sprint diagnostic. What we don't provide: no professional opinion, no compliance certificate, and no replacement for an external auditor, legal counsel, or engineer. Our tools organize the work; the technical judgment remains with its owners.",
           aboutValues: "<strong>Our three values:</strong> (1) <strong>Transparency</strong> — we declare scope and limits before any engagement; (2) <strong>Privacy</strong> — client data stays local; (3) <strong>Determinism</strong> — every step is traceable through an append-only log.",
           aboutCta1: "Request Audit Service", aboutCta2: "Request Advisory", aboutCta3: "Direct Contact",
+          crumbCatalog: "Home / Templates & Pricing", catalogTitle: "Digital Templates & Pricing",
+          catalogDesc: "Direct purchase for ready templates. All templates are delivered in final, ready-to-use format with free updates for 12 months.",
+          l1Title: "Level 1 — Operational Red Flags", l2Title: "Level 2 — Control & Governance", l3Title: "Level 3 — Specialized & Sector", l4Title: "Leadership Series — for Managers & Audit Heads",
+          detailsBtn: "Details", orderBtn: "Order", orderBundle: "Order Bundle",
+          t1d: "Detect duplicate invoices, split purchase orders, and 3-way matching in procurement.",
+          t2d: "Detect duplicate invoices, sequence gaps, unauthorized discounts, and VAT errors.",
+          t3d: "Reconcile inventory variance and classify shrinkage/damage by cause with settlement approval.",
+          t4d: "Reconcile tax returns with the general ledger and highlight exempt items.",
+          b1t: "Level 1 Bundle", b1o: "(was $276)", b1d: "Includes the four Level 1 templates (Operational Red Flags).",
+          t5d: "Review unjustified salary changes, commissions, and duplicate accounts.",
+          t6d: "Monitor AR aging, credit limit breaches, and unapplied payments.",
+          t7d: "Risk & Control Matrix aligned with COSO/SOX with test samples.",
+          t8d: "Audit capitalization, depreciation, disposals, and register reconciliation.",
+          b2t: "Level 2 Bundle", b2o: "(was $306)", b2d: "Includes the four Control & Governance templates.",
+          t9d: "Document investigations: chain of custody, interviews, hypotheses, and recommendations.",
+          t10d: "Track subcontractors, guarantee expiry dates, insurance, and violations.",
+          t11d: "Control petty cash and advances, preventing rolling without actual settlement.",
+          b3t: "Level 3 Bundle", b3o: "(was $247)", b3d: "Includes the three Specialized & Sector templates.",
+          t12t: "Internal Audit Report & Action Plan", t12d: "Executive summary, findings table, recommendations, management action plan.",
+          t13t: "Risk-Based Annual Audit Plan", t13d: "Risk matrix, prioritization, resources, KPIs.",
+          t14t: "Findings & Remediation Tracker", t14d: "Findings status, overdue days, owner, decision log.",
+          b4t: "Leadership Bundle", b4o: "(was $307)", b4d: "Includes the three Leadership templates.",
+          fbTitle: "Full Digital Bundle", fbOld: "(was $1,136)",
+          fbDesc: "Includes all 14 templates + 12-month updates + priority access to new releases + 30% discount on sector releases.",
+          fbBtn: "Order Full Bundle",
+          crumbServices: "Home / Services", servicesTitle: "Services (5 Axes)",
+          thAxis: "Axis", thScope: "Scope", thPrice: "Estimated Price", thAction: "Action",
+          sv1t: "1. Audit & Compliance", sv1d: "Independent review of operations and tax/regulatory obligations.",
+          sv2t: "2. Governance", sv2d: "Authority matrices and append-only decision logs.",
+          sv3t: "3. Financial Statements & Analysis", sv3d: "Balance reconciliation, variances, and report consistency.",
+          sv4t: "4. Internal Controls", sv4d: "Preventive and detective control testing and segregation of duties.",
+          sv5t: "5. Cost Accounting", sv5d: "Cost centers, variance analysis, and cross-reference to the cost template.",
+          sv6t: "Comprehensive Internal Audit Package", sv6d: "All 5 axes + executive report + presentation session.",
+          sv7t: "Monthly Retainer Subscription", sv7d: "3 working days per month (agreed scope).",
+          svp349: "Starts at $349", svp399: "Starts at $399", svp449: "Starts at $449", svp1290: "Starts at $1,290", svp1200: "Starts at $1,200/month",
+          reqService: "Request Service", reqBundle: "Request Bundle", reqSub: "Request Subscription",
+          crumbSectors: "Home / Sector Audit Packs", sectorsTitle: "Sector Audit Packs",
+          sectorsDesc: "Audit packs structured by industry. Data stays local (Local-First) and decisions in an Append-Only log.",
+          statusReady: "Ready to View", scopePrice: "Scoped by Engagement",
+          sec1t: "Industrial Facilities Audit Pack", sec1d: "Production cycle, inventory, cost, procurement, maintenance, and workpapers (A–K).",
+          sec2t: "Contracts Audit Pack", sec2d: "Contracts, interim certificates, quantities, change orders, and advances.",
+          sec3t: "Commercial Enterprises Audit Pack", sec3d: "Procurement, inventory, reconciliations, gross margins, and variance follow-up.",
+          sec4t: "Banking & FX Audit Pack", sec4d: "Reconciliations, authority limits, follow-up, and compliance logs.",
+          orderPack: "Order Pack",
+          crumbGov: "Home / Ledger & Privacy", govTitle: "Ledger & Privacy",
+          govDesc: "Client ledgers remain in the local operating environment, and decision records are stored in append-only format.",
+          govNotice: "<strong>Professional Notice:</strong> These templates and packs are tools for organizing review and documentation; they do not represent an executed professional audit, a compliance certificate, legal or tax advice, or an engineering judgment.",
+          crumbAdv: "Home / Advisory & Audit Sprint", advTitle: "Advisory & Audit Sprint",
+          adv1t: "Audit Sprint — 5–7 working days", adv1d: "Fast high-impact diagnostic: defined scope, clear deliverables, executive report + presentation.",
+          adv2t: "Hourly Advisory", adv2d: "Intensive advisory session (60 min) with written summary and initial recommendations.",
+          reqSprint: "Request Audit Sprint", reqAdv: "Request Advisory",
+          crumbFaq: "Home / FAQ", faqTitle: "FAQ",
+          faq1q: "How is payment handled for templates vs. audit services?", faq1a: "Templates are purchased via the template order form (Web3Forms) and an invoice is sent. Audit services are managed via a separate form after scoping.",
+          faq2q: "Are client data uploaded to external servers?", faq2a: "No. The approach is Local-First; tables and records remain local.",
+          faq3q: "Do bundles include free updates?", faq3a: "Yes, all bundles include free updates for 12 months + priority access to new releases.",
+          crumbContact: "Home / Contact", contactTitle: "Contact",
+          emailDirect: "Direct Email", callDirect: "Direct Call", waBtn: "WhatsApp",
+          cLabelEmail: "Email", cLabelPhone: "Phone",
           footerExec: "Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI"
         },
         fr: {
@@ -654,20 +767,77 @@
           menuHome: "Accueil", menuAbout: "À propos", menuTemplates: "Modèles & Tarifs",
           menuServices: "Services", menuSectors: "Packs sectoriels", menuGovernance: "Journal & Confidentialité",
           menuAdvisory: "Conseil & Audit Sprint", menuOrderTpl: "Commander un modèle", menuOrderAudit: "Commander un audit", menuOrderAdv: "Demander un conseil",
-          menuFaq: "FAQ", menuContact: "Contact",
-          requestBtn: "Demander un modèle ou conseil",
+          menuFaq: "FAQ", menuContact: "Contact", requestBtn: "Demander un modèle ou conseil",
+          sub1: "1. Audit & Conformité", sub2: "2. Gouvernance", sub3: "3. États financiers & Analyse", sub4: "4. Contrôles internes", sub5: "5. Comptabilité analytique",
           badge: "Assurance Déterministe • Local-First • Append-Only",
-          heroTitle: "Cadre indépendant pour le contrôle structuré et la traçabilité.",
+          heroTitle: "Un cadre indépendant pour l'audit interne, la gouvernance et l'assurance des preuves.",
           heroDesc: "VeriLedger Assurance propose des modèles déterministes Excel/CSV, des packs d'audit sectoriels et Audit Sprint en mode Local-First.",
           btnOrderTpl: "Commander un modèle", btnOrderAudit: "Commander un audit", btnOrderAdv: "Demander un conseil",
-          backHome: "Retour à l'accueil",
-          crumbAbout: "Accueil / À propos", aboutTitle: "À propos",
+          backHome: "Retour à l'accueil", crumbAbout: "Accueil / À propos", aboutTitle: "À propos", founderTitle: "Directeur Exécutif & Auditeur Principal",
           aboutH1: "Plus de 21 ans d'expérience en audit interne et contrôle financier.",
           aboutP1: "<strong>VeriLedger Assurance</strong> a été fondée pour répondre à un besoin réel : des organisations souhaitant structurer la revue d'audit et la documentation des preuves sans téléverser leurs registres sur des serveurs externes — et sans acheter un produit standard inadapté à leur environnement. Nous proposons des outils et une méthodologie Local-First, avec des décisions consignées dans un journal append-only pour l'auditabilité.",
           aboutP2: "Notre expérience pratique couvre plus de deux décennies en audit interne, contrôle financier, conformité fiscale (ZATCA / TVA), comptabilité analytique, évaluation des risques et conception des contrôles internes. Nous avons travaillé avec des organisations industrielles, de BTP, commerciales, bancaires et de change — ce qui se reflète dans nos packs d'audit sectoriels.",
           aboutP3: "Nous ne vendons pas de « promesses » ; nous vendons <strong>une méthode documentée</strong> : modèles Excel/CSV déterministes, packs d'audit sectoriels et un diagnostic Audit Sprint en 5–7 jours. Ce que nous ne fournissons pas : pas d'opinion professionnelle, pas de certificat de conformité, et pas de remplacement d'un auditeur externe, d'un conseil juridique ou d'un ingénieur. Nos outils organisent le travail ; le jugement technique reste à ses propriétaires.",
           aboutValues: "<strong>Nos trois valeurs :</strong> (1) <strong>Transparence</strong> — nous déclarons le périmètre et les limites avant tout engagement ; (2) <strong>Confidentialité</strong> — les données clients restent locales ; (3) <strong>Déterminisme</strong> — chaque étape est traçable via un journal append-only.",
           aboutCta1: "Demander un service d'audit", aboutCta2: "Demander un conseil", aboutCta3: "Contact direct",
+          crumbCatalog: "Accueil / Modèles & Tarifs", catalogTitle: "Modèles & Tarifs",
+          catalogDesc: "Achat direct de modèles prêts. Tous les modèles sont livrés dans un format final prêt à l'emploi, avec mises à jour gratuites pendant 12 mois.",
+          l1Title: "Niveau 1 — Alertes opérationnelles", l2Title: "Niveau 2 — Contrôle & Gouvernance", l3Title: "Niveau 3 — Spécialisés & Sectoriels", l4Title: "Série Leadership — pour Managers & Responsables d'Audit",
+          detailsBtn: "Détails", orderBtn: "Commander", orderBundle: "Commander le pack",
+          t1d: "Détecter les factures en double, le fractionnement des commandes et le rapprochement 3 voies.",
+          t2d: "Détecter les factures en double, les écarts de séquence, les remises non autorisées et les erreurs de TVA.",
+          t3d: "Rapprocher les écarts d'inventaire et classer les pertes/dommages par cause avec approbation.",
+          t4d: "Rapprocher les déclarations fiscales avec le grand livre et mettre en évidence les éléments exonérés.",
+          b1t: "Pack Niveau 1", b1o: "(au lieu de $276)", b1d: "Inclut les quatre modèles du Niveau 1 (Operational Red Flags).",
+          t5d: "Examiner les changements de salaire non justifiés, les commissions et les doublons de comptes.",
+          t6d: "Surveiller l'ancienneté des créances, les dépassements de limite et les paiements non appliqués.",
+          t7d: "Matrice des risques et contrôles alignée COSO/SOX avec échantillons de test.",
+          t8d: "Auditer la capitalisation, l'amortissement, les cessions et le rapprochement du registre.",
+          b2t: "Pack Niveau 2", b2o: "(au lieu de $306)", b2d: "Inclut les quatre modèles Contrôle & Gouvernance.",
+          t9d: "Documenter l'enquête : chaîne de possession, entretiens, hypothèses et recommandations.",
+          t10d: "Suivre les sous-traitants, les dates d'expiration des garanties, les assurances et les violations.",
+          t11d: "Contrôler la petite caisse et les avances, en prévenant le roulement sans règlement effectif.",
+          b3t: "Pack Niveau 3", b3o: "(au lieu de $247)", b3d: "Inclut les trois modèles Spécialisés & Sectoriels.",
+          t12t: "Rapport d'audit interne & plan d'action", t12d: "Synthèse exécutive, tableau des constats, recommandations, plan d'action.",
+          t13t: "Plan annuel d'audit basé sur les risques", t13d: "Matrice des risques, priorisation, ressources, KPI.",
+          t14t: "Suivi des constats & remédiations", t14d: "Statut des constats, jours de retard, responsable, journal des décisions.",
+          b4t: "Pack Leadership", b4o: "(au lieu de $307)", b4d: "Inclut les trois modèles Leadership.",
+          fbTitle: "Pack Numérique Complet", fbOld: "(au lieu de $1,136)",
+          fbDesc: "Inclut les 14 modèles + mises à jour 12 mois + accès prioritaire aux nouvelles versions + 30% de remise sur les versions sectorielles.",
+          fbBtn: "Commander le pack complet",
+          crumbServices: "Accueil / Services", servicesTitle: "Services (5 axes)",
+          thAxis: "Axe", thScope: "Périmètre", thPrice: "Prix estimé", thAction: "Action",
+          sv1t: "1. Audit & Conformité", sv1d: "Examen indépendant des opérations et obligations fiscales/réglementaires.",
+          sv2t: "2. Gouvernance", sv2d: "Matrices d'autorité et journaux de décisions append-only.",
+          sv3t: "3. États financiers & Analyse", sv3d: "Rapprochement des soldes, écarts et cohérence des rapports.",
+          sv4t: "4. Contrôles internes", sv4d: "Tests des contrôles préventifs et détectifs et séparation des tâches.",
+          sv5t: "5. Comptabilité analytique", sv5d: "Centres de coûts, analyse des écarts et renvoi au modèle Coûts.",
+          sv6t: "Pack d'audit interne complet", sv6d: "Les 5 axes complets + rapport exécutif + session de présentation.",
+          sv7t: "Abonnement Retainer mensuel", sv7d: "3 jours ouvrés par mois (périmètre convenu).",
+          svp349: "À partir de $349", svp399: "À partir de $399", svp449: "À partir de $449", svp1290: "À partir de $1,290", svp1200: "À partir de $1,200/mois",
+          reqService: "Demander le service", reqBundle: "Demander le pack", reqSub: "Demander l'abonnement",
+          crumbSectors: "Accueil / Packs sectoriels", sectorsTitle: "Packs d'audit sectoriels",
+          sectorsDesc: "Packs d'audit structurés par secteur. Les données restent locales (Local-First) et les décisions dans un journal Append-Only.",
+          statusReady: "Prêt à consulter", scopePrice: "Selon périmètre",
+          sec1t: "Pack d'audit industriel", sec1d: "Cycle de production, stocks, coûts, achats, maintenance et dossiers (A–K).",
+          sec2t: "Pack d'audit des marchés", sec2d: "Contrats, situations, quantités, avenants et avances.",
+          sec3t: "Pack entreprises commerciales", sec3d: "Achats, inventaires, rapprochements, marges brutes et suivi des écarts.",
+          sec4t: "Pack banque & change (FX)", sec4d: "Rapprochements, délégations, suivi et journaux de conformité.",
+          orderPack: "Commander le pack",
+          crumbGov: "Accueil / Journal & Confidentialité", govTitle: "Journal & Confidentialité",
+          govDesc: "Les registres clients restent dans l'environnement local, et les décisions sont conservées en format append-only.",
+          govNotice: "<strong>Avis professionnel :</strong> Ces modèles et packs sont des outils d'organisation de la revue et de la documentation ; ils ne constituent ni un audit professionnel exécuté, ni un certificat de conformité, ni un conseil juridique ou fiscal, ni un jugement d'ingénierie.",
+          crumbAdv: "Accueil / Conseil & Audit Sprint", advTitle: "Conseil & Audit Sprint",
+          adv1t: "Audit Sprint — 5 à 7 jours ouvrés", adv1d: "Diagnostic rapide à fort impact : périmètre défini, livrables clairs, rapport exécutif + présentation.",
+          adv2t: "Conseil horaire", adv2d: "Session de conseil intensive (60 min) avec synthèse écrite et recommandations initiales.",
+          reqSprint: "Demander Audit Sprint", reqAdv: "Demander un conseil",
+          crumbFaq: "Accueil / FAQ", faqTitle: "FAQ",
+          faq1q: "Comment se déroule le paiement des modèles vs services d'audit ?", faq1a: "Les modèles s'achètent via le formulaire de commande (Web3Forms) et une facture est envoyée. Les services d'audit sont gérés via un formulaire séparé après cadrage.",
+          faq2q: "Les données clients sont-elles téléversées sur des serveurs externes ?", faq2a: "Non. L'approche est Local-First ; les tableaux et registres restent locaux.",
+          faq3q: "Les packs incluent-ils des mises à jour gratuites ?", faq3a: "Oui, tous les packs incluent des mises à jour gratuites pendant 12 mois + un accès prioritaire aux nouvelles versions.",
+          crumbContact: "Accueil / Contact", contactTitle: "Contact",
+          emailDirect: "E-mail direct", callDirect: "Appel direct", waBtn: "WhatsApp",
+          cLabelEmail: "E-mail", cLabelPhone: "Téléphone",
           footerExec: "Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI"
         }
       };
@@ -724,4 +894,4 @@
     })();
   </script>
 </body>
-</html> 
+</html>
