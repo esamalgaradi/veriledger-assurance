@@ -1,1 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AR Aging & Credit Limit Sentinel — VeriLedger Assurance</title>
+<style>
+:root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#fff;--surface:#F8FAFC;--border:#E2E8F0;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;}
+.wrap{width:min(1000px,92vw);margin-inline:auto;padding:28px 0 60px;}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
+.btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
+.btn-primary:hover{background:var(--sky-dark);}
+.lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);}
+.lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
+.lang-switch button.active{background:var(--navy);color:#fff;}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#E0F2FE;color:var(--sky-dark);border-inline-start:3px solid var(--gold);font-size:.8rem;font-weight:700;margin-bottom:12px;}
+h1{font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.25;margin-bottom:10px;}
+h2{font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--sky-dark);margin:26px 0 10px;border-bottom:2px solid var(--border);padding-bottom:6px;}
+.lead{color:var(--slate);font-size:1rem;margin-bottom:18px;max-width:75ch;}
+ul.checks{list-style:none;display:flex;flex-direction:column;gap:8px;margin:10px 0 18px;}
+ul.checks li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.93rem;}
+ul.checks li strong{color:var(--sky-dark);}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top;}
+th{background:var(--surface);font-weight:800;white-space:nowrap;}
+.price{font-size:1.6rem;font-weight:800;color:var(--navy);margin:6px 0 4px;}
+.price small{font-size:.85rem;color:var(--muted);font-weight:600;}
+.notice{margin-top:18px;background:#FFFBEB;border:1px solid #FDE68A;border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px;color:var(--slate);font-size:.9rem;}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.ltr{direction:ltr;text-align:left;}
+footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn" href="../index.html" data-i18n="back">← العودة للرئيسية</a>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <div class="lang-switch"><button data-lang="ar" class="active">AR</button><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+      <a class="btn btn-primary" href="../order-template.html?item=AR Aging & Credit Limit Sentinel&price=59" data-i18n="orderBtn">طلب القالب</a>
+    </div>
+  </div>
+  <div class="badge" data-i18n="badge">Level 2 • Control & Governance • Local-First</div>
+  <h1 data-i18n="title">مراقبة الذمم المدينة والائتمان — AR Aging & Credit Limit Sentinel</h1>
+  <p class="lead" data-i18n="intro">أداة لمراقبة أعمار الذمم المدينة، تجاوز السقوف الائتمانية، الفواتير المتأخرة، والدفعات غير المطبقة، مع توليد قائمة متابعة تحصيل منظمة.</p>
+  <div class="price">$59 <small data-i18n="priceNote">(قالب Excel/CSV جاهز للاستخدام)</small></div>
 
+  <h2 data-i18n="hChecks">ما يفحصه القالب</h2>
+  <ul class="checks">
+    <li data-i18n="c1"><strong>1. أعمار الذمم (Aging Buckets):</strong> 0-30 / 31-60 / 61-90 / +90 يوماً.</li>
+    <li data-i18n="c2"><strong>2. تجاوز السقوف الائتمانية:</strong> رصيد العميل مقابل الحد المعتمد.</li>
+    <li data-i18n="c3"><strong>3. الفواتير المتأخرة:</strong> تجاوز تاريخ الاستحقاق دون سبب موثق.</li>
+    <li data-i18n="c4"><strong>4. الدفعات غير المطبقة:</strong> مدفوعات مستلمة لم تُسند لفواتير.</li>
+    <li data-i18n="c5"><strong>5. العملاء المتعثرون:</strong> عملاء بأكثر من فاتورة متأخرة أو تعثر سابق.</li>
+    <li data-i18n="c6"><strong>6. قائمة التحصيل:</strong> أولويات المتابعة حسب العمر والمبلغ.</li>
+  </ul>
+
+  <h2 data-i18n="hObj">الأهداف</h2>
+  <ul class="checks">
+    <li data-i18n="o1">تقليل أيام التحصيل (DSO) وتحسين التدفق النقدي.</li>
+    <li data-i18n="o2">منع البيع للعملاء الذين تجاوزوا السقوف.</li>
+    <li data-i18n="o3">تسريع المتابعة المنظمة للذمم المتأخرة.</li>
+    <li data-i18n="o4">دعم قرارات تمديد الائتمان بمعلومات موثقة.</li>
+  </ul>
+
+  <h2 data-i18n="hCols">هيكل الأعمدة (CSV)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th data-i18n="thCol">العمود</th><th data-i18n="thDesc">الوصف</th></tr></thead>
+      <tbody>
+        <tr><td class="ltr">doc_id</td><td data-i18n="d1">معرّف داخلي فريد</td></tr>
+        <tr><td class="ltr">customer_id / customer_name</td><td data-i18n="d2">رمز واسم العميل</td></tr>
+        <tr><td class="ltr">credit_limit / current_balance</td><td data-i18n="d3">الحد الائتماني والرصيد القائم</td></tr>
+        <tr><td class="ltr">invoice_number / invoice_date / due_date</td><td data-i18n="d4">رقم الفاتورة وتاريخها وتاريخ الاستحقاق</td></tr>
+        <tr><td class="ltr">aging_bucket</td><td data-i18n="d5">شريحة العمر (0-30, 31-60, 61-90, +90)</td></tr>
+        <tr><td class="ltr">days_overdue</td><td data-i18n="d6">أيام التأخر</td></tr>
+        <tr><td class="ltr">unapplied_payment</td><td data-i18n="d7">دفعة غير مطبقة (إن وجدت)</td></tr>
+        <tr><td class="ltr">red_flag_type</td><td data-i18n="d8">نوع الخطر (Over_Credit_Limit, Overdue, Unapplied_Payment, Default_Customer)</td></tr>
+        <tr><td class="ltr">follow_up_action</td><td data-i18n="d9">إجراء المتابعة (Call, Email, Hold_Sales, Escalate)</td></tr>
+        <tr><td class="ltr">append_only_note</td><td data-i18n="d10">ملاحظة المراجع غير القابلة للحذف</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="notice" data-i18n="notice"><strong>تنبيه مهني:</strong> أداة متابعة وتوثيق داخلي؛ لا تُصدر حكماً ائتمانياً نهائياً ولا تُعدّ بديلاً عن سياسة الائتمان المعتمدة. القرار الائتماني النهائي يبقى للإدارة المخوّلة.</div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="../order-template.html?item=AR Aging & Credit Limit Sentinel&price=59" data-i18n="orderBtn">طلب القالب ($59)</a>
+    <a class="btn" href="../index.html#catalog" data-i18n="catalogBtn">جميع القوالب</a>
+  </div>
+  <footer>© 2026 VeriLedger Assurance — <span data-i18n="footer">جميع الحقوق محفوظة</span></footer>
+</div>
+<script>
+const DICT = {
+  ar:{back:"← العودة للرئيسية",orderBtn:"طلب القالب",badge:"المستوى 2 • الرقابة والحوكمة • Local-First",title:"مراقبة الذمم المدينة والائتمان — AR Aging & Credit Limit Sentinel",intro:"أداة لمراقبة أعمار الذمم المدينة، تجاوز السقوف الائتمانية، الفواتير المتأخرة، والدفعات غير المطبقة، مع توليد قائمة متابعة تحصيل منظمة.",priceNote:"(قالب Excel/CSV جاهز للاستخدام)",hChecks:"ما يفحصه القالب",c1:"<strong>1. أعمار الذمم (Aging Buckets):</strong> 0-30 / 31-60 / 61-90 / +90 يوماً.",c2:"<strong>2. تجاوز السقوف الائتمانية:</strong> رصيد العميل مقابل الحد المعتمد.",c3:"<strong>3. الفواتير المتأخرة:</strong> تجاوز تاريخ الاستحقاق دون سبب موثق.",c4:"<strong>4. الدفعات غير المطبقة:</strong> مدفوعات مستلمة لم تُسند لفواتير.",c5:"<strong>5. العملاء المتعثرون:</strong> عملاء بأكثر من فاتورة متأخرة أو تعثر سابق.",c6:"<strong>6. قائمة التحصيل:</strong> أولويات المتابعة حسب العمر والمبلغ.",hObj:"الأهداف",o1:"تقليل أيام التحصيل (DSO) وتحسين التدفق النقدي.",o2:"منع البيع للعملاء الذين تجاوزوا السقوف.",o3:"تسريع المتابعة المنظمة للذمم المتأخرة.",o4:"دعم قرارات تمديد الائتمان بمعلومات موثقة.",hCols:"هيكل الأعمدة (CSV)",thCol:"العمود",thDesc:"الوصف",d1:"معرّف داخلي فريد",d2:"رمز واسم العميل",d3:"الحد الائتماني والرصيد القائم",d4:"رقم الفاتورة وتاريخها وتاريخ الاستحقاق",d5:"شريحة العمر (0-30, 31-60, 61-90, +90)",d6:"أيام التأخر",d7:"دفعة غير مطبقة (إن وجدت)",d8:"نوع الخطر (Over_Credit_Limit, Overdue, Unapplied_Payment, Default_Customer)",d9:"إجراء المتابعة (Call, Email, Hold_Sales, Escalate)",d10:"ملاحظة المراجع غير القابلة للحذف",notice:"<strong>تنبيه مهني:</strong> أداة متابعة وتوثيق داخلي؛ لا تُصدر حكماً ائتمانياً نهائياً ولا تُعدّ بديلاً عن سياسة الائتمان المعتمدة. القرار الائتماني النهائي يبقى للإدارة المخوّلة.",catalogBtn:"جميع القوالب",footer:"جميع الحقوق محفوظة"},
+  en:{back:"← Back to Home",orderBtn:"Order Template",badge:"Level 2 • Control & Governance • Local-First",title:"AR Aging & Credit Limit Sentinel",intro:"A tool to monitor AR aging, credit limit breaches, overdue invoices, and unapplied payments, with a structured collection follow-up list.",priceNote:"(Ready-to-use Excel/CSV template)",hChecks:"What the template checks",c1:"<strong>1. Aging Buckets:</strong> 0-30 / 31-60 / 61-90 / +90 days.",c2:"<strong>2. Credit Limit Breach:</strong> customer balance vs approved limit.",c3:"<strong>3. Overdue Invoices:</strong> past due date without documented reason.",c4:"<strong>4. Unapplied Payments:</strong> payments received but not matched to invoices.",c5:"<strong>5. Default Customers:</strong> customers with multiple overdue invoices or prior default.",c6:"<strong>6. Collection List:</strong> follow-up priorities by age and amount.",hObj:"Objectives",o1:"Reduce DSO and improve cash flow.",o2:"Prevent sales to customers over their limits.",o3:"Speed up structured follow-up on overdue AR.",o4:"Support credit extension decisions with documented data.",hCols:"Column Structure (CSV)",thCol:"Column",thDesc:"Description",d1:"Unique internal ID",d2:"Customer code and name",d3:"Credit limit and current balance",d4:"Invoice number, invoice date, due date",d5:"Aging bucket (0-30, 31-60, 61-90, +90)",d6:"Days overdue",d7:"Unapplied payment (if any)",d8:"Red flag type (Over_Credit_Limit, Overdue, Unapplied_Payment, Default_Customer)",d9:"Follow-up action (Call, Email, Hold_Sales, Escalate)",d10:"Append-only reviewer note",notice:"<strong>Professional Notice:</strong> Internal follow-up and documentation tool; not a final credit decision nor a replacement for the approved credit policy. Final credit judgment remains with the authorized management.",catalogBtn:"All Templates",footer:"All rights reserved"},
+  fr:{back:"← Retour à l'accueil",orderBtn:"Commander le modèle",badge:"Niveau 2 • Contrôle et Gouvernance • Local-First",title:"AR Aging & Credit Limit Sentinel — Suivi des créances clients et limites de crédit",intro:"Outil pour suivre l'ancienneté des créances, les dépassements de limite de crédit, les factures en retard et les paiements non appliqués, avec une liste de relance structurée.",priceNote:"(Modèle Excel/CSV prêt à l'emploi)",hChecks:"Ce que vérifie le modèle",c1:"<strong>1. Tranches d'ancienneté :</strong> 0-30 / 31-60 / 61-90 / +90 jours.",c2:"<strong>2. Dépassement de limite de crédit :</strong> solde client vs limite approuvée.",c3:"<strong>3. Factures en retard :</strong> au-delà de l'échéance sans raison documentée.",c4:"<strong>4. Paiements non appliqués :</strong> encaissements non rapprochés aux factures.",c5:"<strong>5. Clients défaillants :</strong> clients avec plusieurs factures en retard ou défaut antérieur.",c6:"<strong>6. Liste de recouvrement :</strong> priorités de relance par ancienneté et montant.",hObj:"Objectifs",o1:"Réduire le DSO et améliorer la trésorerie.",o2:"Empêcher les ventes aux clients au-delà de leur limite.",o3:"Accélérer le suivi structuré des créances en retard.",o4:"Soutenir les décisions d'extension de crédit avec des données documentées.",hCols:"Structure des colonnes (CSV)",thCol:"Colonne",thDesc:"Description",d1:"ID interne unique",d2:"Code et nom du client",d3:"Limite de crédit et solde actuel",d4:"N° facture, date de facture, échéance",d5:"Tranche d'ancienneté (0-30, 31-60, 61-90, +90)",d6:"Jours de retard",d7:"Paiement non appliqué (le cas échéant)",d8:"Type d'alerte (Over_Credit_Limit, Overdue, Unapplied_Payment, Default_Customer)",d9:"Action de suivi (Call, Email, Hold_Sales, Escalate)",d10:"Note du réviseur en Append-Only",notice:"<strong>Avis professionnel :</strong> Outil de suivi et de documentation interne ; ne constitue pas une décision de crédit finale ni un remplacement de la politique de crédit approuvée. Le jugement final reste à la direction autorisée.",catalogBtn:"Tous les modèles",footer:"Tous droits réservés"}
+};
+let currentLang = localStorage.getItem("vl_lang") || "ar";
+function applyLang(lang){if(!DICT[lang])lang="ar";currentLang=lang;localStorage.setItem("vl_lang",lang);document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";const dict=DICT[lang];document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(dict[k])el.innerHTML=dict[k];});document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));}
+document.querySelectorAll(".lang-switch button").forEach(btn=>btn.addEventListener("click",()=>applyLang(btn.dataset.lang)));
+applyLang(currentLang);
+</script>
+</body>
+</html>
