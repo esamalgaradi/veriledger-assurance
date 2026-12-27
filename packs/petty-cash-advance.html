@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Petty Cash & Advance Settlement Log — VeriLedger Assurance</title>
+<style>
+:root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#fff;--surface:#F8FAFC;--border:#E2E8F0;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;}
+.wrap{width:min(1000px,92vw);margin-inline:auto;padding:28px 0 60px;}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px;}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.85rem;border:1px solid var(--border);background:#fff;color:var(--navy);cursor:pointer;}
+.btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
+.btn-primary:hover{background:var(--sky-dark);}
+.lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;background:var(--surface);}
+.lang-switch button{border:0;background:transparent;padding:6px 9px;font-size:.76rem;font-weight:700;color:var(--slate);cursor:pointer;}
+.lang-switch button.active{background:var(--navy);color:#fff;}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;background:#E0F2FE;color:var(--sky-dark);border-inline-start:3px solid var(--gold);font-size:.8rem;font-weight:700;margin-bottom:12px;}
+h1{font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.25;margin-bottom:10px;}
+h2{font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--sky-dark);margin:26px 0 10px;border-bottom:2px solid var(--border);padding-bottom:6px;}
+.lead{color:var(--slate);font-size:1rem;margin-bottom:18px;max-width:75ch;}
+ul.checks{list-style:none;display:flex;flex-direction:column;gap:8px;margin:10px 0 18px;}
+ul.checks li{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:11px 14px;font-size:.93rem;}
+ul.checks li strong{color:var(--sky-dark);}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;margin:12px 0;}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;}
+th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:start;vertical-align:top;}
+th{background:var(--surface);font-weight:800;white-space:nowrap;}
+.price{font-size:1.6rem;font-weight:800;color:var(--navy);margin:6px 0 4px;}
+.price small{font-size:.85rem;color:var(--muted);font-weight:600;}
+.notice{margin-top:18px;background:#FFFBEB;border:1px solid #FDE68A;border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 16px;color:var(--slate);font-size:.9rem;}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.ltr{direction:ltr;text-align:left;}
+footer{border-top:1px solid var(--border);padding:18px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:40px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="btn" href="../index.html" data-i18n="back">← العودة للرئيسية</a>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+      <div class="lang-switch"><button data-lang="ar" class="active">AR</button><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+      <a class="btn btn-primary" href="../order-template.html?item=Petty Cash & Advance Settlement Log&price=49" data-i18n="orderBtn">طلب القالب</a>
+    </div>
+  </div>
+  <div class="badge" data-i18n="badge">Level 3 • Sector • Cash / Advances</div>
+  <h1 data-i18n="title">متابعة العهد والسلف والتسويات النقدية — Petty Cash & Advance Settlement Log</h1>
+  <p class="lead" data-i18n="intro">أداة لضبط العهد والسلف النقدية: تتبع أعمار السلف، منع التدوير دون إغلاق فعلي، وربط الصرف بالتسوية والمستندات. مثالية للشركات التجارية والمقاولات.</p>
+  <div class="price">$49 <small data-i18n="priceNote">(قالب Excel/CSV جاهز)</small></div>
+  <h2 data-i18n="hChecks">ما يفحصه القالب</h2>
+  <ul class="checks">
+    <li data-i18n="c1"><strong>1. أعمار السلف:</strong> السلف المفتوحة منذ أكثر من 30/60/90 يوماً.</li>
+    <li data-i18n="c2"><strong>2. التدوير دون إغلاق:</strong> تجديد العهدة قبل تصفية القديمة.</li>
+    <li data-i18n="c3"><strong>3. المستندات:</strong> صرف بدون فواتير/إيصالات.</li>
+    <li data-i18n="c4"><strong>4. التجاوزات:</strong> صرف يتجاوز السقف المصرح به.</li>
+    <li data-i18n="c5"><strong>5. التسويات:</strong> مطابقة المصروف الفعلي مقابل المبلغ المصروف.</li>
+    <li data-i18n="c6"><strong>6. الرصيد المعلق:</strong> رصيد العهدة في نهاية الفترة.</li>
+  </ul>
+  <h2 data-i18n="hObj">الأهداف</h2>
+  <ul class="checks">
+    <li data-i18n="o1">منع تضخم السلف المفتوحة دون تسوية.</li>
+    <li data-i18n="o2">ضمان استناد كل صرف إلى مستندات صحيحة.</li>
+    <li data-i18n="o3">تسريع الإغلاق الشهري للعهد.</li>
+    <li data-i18n="o4">كشف التجاوزات مبكراً قبل التراكم.</li>
+  </ul>
+  <h2 data-i18n="hCols">هيكل الأعمدة (CSV)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th data-i18n="thCol">العمود</th><th data-i18n="thDesc">الوصف</th></tr></thead>
+      <tbody>
+        <tr><td class="ltr">doc_id</td><td data-i18n="d1">معرّف داخلي</td></tr>
+        <tr><td class="ltr">custodian / department</td><td data-i18n="d2">أمين العهدة / الإدارة</td></tr>
+        <tr><td class="ltr">advance_id / advance_date</td><td data-i18n="d3">رقم السلفة وتاريخها</td></tr>
+        <tr><td class="ltr">amount / purpose</td><td data-i18n="d4">المبلغ والغرض</td></tr>
+        <tr><td class="ltr">approval_ref</td><td data-i18n="d5">مرجع الاعتماد</td></tr>
+        <tr><td class="ltr">settlement_date / settled_amount</td><td data-i18n="d6">تاريخ التسوية والمبلغ المسوّى</td></tr>
+        <tr><td class="ltr">supporting_docs</td><td data-i18n="d7">المستندات المؤيدة</td></tr>
+        <tr><td class="ltr">status</td><td data-i18n="d8">الحالة (Open/Partially_Settled/Settled)</td></tr>
+        <tr><td class="ltr">reviewer_decision</td><td data-i18n="d9">قرار المراجع (Cleared, Hold_For_Review, Escalated)</td></tr>
+        <tr><td class="ltr">append_only_note</td><td data-i18n="d10">ملاحظة المراجع غير القابلة للحذف</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="notice" data-i18n="notice"><strong>تنبيه مهني:</strong> أداة ضبط وتوثيق داخلي؛ لا تُعدّ إثباتاً محاسبياً نهائياً ولا تُصدر حكماً على المسؤولية المالية. الإغلاق النهائي يتطلب مراجعة المستندات والاعتماد من المسؤول المخوّل.</div>
+  <div class="actions">
+    <a class="btn btn-primary" href="../order-template.html?item=Petty Cash & Advance Settlement Log&price=49" data-i18n="orderBtn">طلب القالب ($49)</a>
+    <a class="btn" href="../index.html#catalog" data-i18n="catalogBtn">جميع القوالب</a>
+  </div>
+  <footer>© 2026 VeriLedger Assurance — <span data-i18n="footer">جميع الحقوق محفوظة</span></footer>
+</div>
+<script>
+const DICT = {
+  ar:{back:"← العودة للرئيسية",orderBtn:"طلب القالب",badge:"المستوى 3 • قطاعي • نقد / سلف",title:"متابعة العهد والسلف والتسويات النقدية — Petty Cash & Advance Settlement Log",intro:"أداة لضبط العهد والسلف النقدية: تتبع أعمار السلف، منع التدوير دون إغلاق فعلي، وربط الصرف بالتسوية والمستندات. مثالية للشركات التجارية والمقاولات.",priceNote:"(قالب Excel/CSV جاهز)",hChecks:"ما يفحصه القالب",c1:"<strong>1. أعمار السلف:</strong> السلف المفتوحة منذ أكثر من 30/60/90 يوماً.",c2:"<strong>2. التدوير دون إغلاق:</strong> تجديد العهدة قبل تصفية القديمة.",c3:"<strong>3. المستندات:</strong> صرف بدون فواتير/إيصالات.",c4:"<strong>4. التجاوزات:</strong> صرف يتجاوز السقف المصرح به.",c5:"<strong>5. التسويات:</strong> مطابقة المصروف الفعلي مقابل المبلغ المصروف.",c6:"<strong>6. الرصيد المعلق:</strong> رصيد العهدة في نهاية الفترة.",hObj:"الأهداف",o1:"منع تضخم السلف المفتوحة دون تسوية.",o2:"ضمان استناد كل صرف إلى مستندات صحيحة.",o3:"تسريع الإغلاق الشهري للعهد.",o4:"كشف التجاوزات مبكراً قبل التراكم.",hCols:"هيكل الأعمدة (CSV)",thCol:"العمود",thDesc:"الوصف",d1:"معرّف داخلي",d2:"أمين العهدة / الإدارة",d3:"رقم السلفة وتاريخها",d4:"المبلغ والغرض",d5:"مرجع الاعتماد",d6:"تاريخ التسوية والمبلغ المسوّى",d7:"المستندات المؤيدة",d8:"الحالة (Open/Partially_Settled/Settled)",d9:"قرار المراجع (Cleared, Hold_For_Review, Escalated)",d10:"ملاحظة المراجع غير القابلة للحذف",notice:"<strong>تنبيه مهني:</strong> أداة ضبط وتوثيق داخلي؛ لا تُعدّ إثباتاً محاسبياً نهائياً ولا تُصدر حكماً على المسؤولية المالية. الإغلاق النهائي يتطلب مراجعة المستندات والاعتماد من المسؤول المخوّل.",catalogBtn:"جميع القوالب",footer:"جميع الحقوق محفوظة"},
+  en:{back:"← Back to Home",orderBtn:"Order Template",badge:"Level 3 • Sector • Cash / Advances",title:"Petty Cash & Advance Settlement Log",intro:"A tool to control petty cash and cash advances: track advance aging, prevent rolling without actual settlement, and link disbursements to settlement and documents. Ideal for commercial and contracting companies.",priceNote:"(Ready Excel/CSV template)",hChecks:"What the template checks",c1:"<strong>1. Advance Aging:</strong> open advances older than 30/60/90 days.",c2:"<strong>2. Rolling Without Settlement:</strong> renewing custody before closing the old one.",c3:"<strong>3. Documentation:</strong> disbursement without invoices/receipts.",c4:"<strong>4. Exceedances:</strong> disbursement above the authorized ceiling.",c5:"<strong>5. Settlements:</strong> reconcile actual expense against amount disbursed.",c6:"<strong>6. Outstanding Balance:</strong> custody balance at period end.",hObj:"Objectives",o1:"Prevent accumulation of open advances without settlement.",o2:"Ensure each disbursement is based on valid documentation.",o3:"Accelerate monthly custody closing.",o4:"Detect exceedances early before they accumulate.",hCols:"Column Structure (CSV)",thCol:"Column",thDesc:"Description",d1:"Internal ID",d2:"Custodian / Department",d3:"Advance ID and date",d4:"Amount and purpose",d5:"Approval reference",d6:"Settlement date and settled amount",d7:"Supporting documents",d8:"Status (Open/Partially_Settled/Settled)",d9:"Reviewer decision (Cleared, Hold_For_Review, Escalated)",d10:"Append-only reviewer note",notice:"<strong>Professional Notice:</strong> Internal control and documentation tool; not final accounting proof nor judgment on financial responsibility. Final closure requires document review and approval by the authorized manager.",catalogBtn:"All Templates",footer:"All rights reserved"},
+  fr:{back:"← Retour à l'accueil",orderBtn:"Commander le modèle",badge:"Niveau 3 • Sectoriel • Caisse / Avances",title:"Petty Cash & Advance Settlement Log — Journal de caisse et règlement des avances",intro:"Outil de contrôle de la petite caisse et des avances : suivi de l'ancienneté, prévention du roulement sans règlement effectif, et lien entre décaissements, règlements et documents. Idéal pour les entreprises commerciales et de BTP.",priceNote:"(Modèle Excel/CSV prêt)",hChecks:"Ce que vérifie le modèle",c1:"<strong>1. Ancienneté des avances :</strong> avances ouvertes depuis plus de 30/60/90 jours.",c2:"<strong>2. Roulement sans règlement :</strong> renouvellement de la caisse avant clôture de l'ancienne.",c3:"<strong>3. Justificatifs :</strong> décaissement sans factures/reçus.",c4:"<strong>4. Dépassements :</strong> décaissement au-delà du plafond autorisé.",c5:"<strong>5. Règlements :</strong> rapprochement de la dépense réelle avec le montant décaissé.",c6:"<strong>6. Solde en cours :</strong> solde de caisse en fin de période.",hObj:"Objectifs",o1:"Empêcher l'accumulation d'avances ouvertes sans règlement.",o2:"Assurer que chaque décaissement repose sur des justificatifs valides.",o3:"Accélérer la clôture mensuelle des caisses.",o4:"Détecter les dépassements tôt avant accumulation.",hCols:"Structure des colonnes (CSV)",thCol:"Colonne",thDesc:"Description",d1:"ID interne",d2:"Responsable de caisse / Département",d3:"N° d'avance et date",d4:"Montant et objet",d5:"Référence d'approbation",d6:"Date de règlement et montant réglé",d7:"Justificatifs",d8:"Statut (Open/Partially_Settled/Settled)",d9:"Décision du réviseur (Cleared, Hold_For_Review, Escalated)",d10:"Note du réviseur en Append-Only",notice:"<strong>Avis professionnel :</strong> Outil de contrôle et de documentation interne ; ne constitue pas une preuve comptable finale ni un jugement sur la responsabilité financière. La clôture finale exige une revue des justificatifs et l'approbation du responsable autorisé.",catalogBtn:"Tous les modèles",footer:"Tous droits réservés"}
+};
+let currentLang = localStorage.getItem("vl_lang") || "ar";
+function applyLang(lang){if(!DICT[lang])lang="ar";currentLang=lang;localStorage.setItem("vl_lang",lang);document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";const dict=DICT[lang];document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(dict[k])el.innerHTML=dict[k];});document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));}
+document.querySelectorAll(".lang-switch button").forEach(btn=>btn.addEventListener("click",()=>applyLang(btn.dataset.lang)));
+applyLang(currentLang);
+</script>
+</body>
+</html>
