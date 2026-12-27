@@ -52,7 +52,7 @@ textarea{min-height:70px;resize:vertical;}
   <div class="sub" data-i18n="sub">نموذج مستقل لطلب خدمة تدقيق (مجال واحد، حزمة شاملة، أو Retainer شهري).</div>
 
   <form id="auditForm">
-    <input type="hidden" name="access_key" value="ضع_مفتاح_Web3Forms_هنا" />
+    <input type="hidden" name="access_key" value="d6cfc769-a733-4847-8a59-85a4ac017436" />
     <input type="hidden" name="subject" value="New Audit Service Order — VeriLedger Assurance" />
     <input type="hidden" name="from_name" value="VeriLedger Assurance" />
     <input type="hidden" name="form_type" value="audit_service" />
@@ -337,7 +337,7 @@ document.getElementById("auditForm").addEventListener("submit", async function (
   status.style.color = "#0369A1";
   status.textContent = dict.sending;
 
-  if (!key || key === "d6cfc769-a733-4847-8a59-85a4ac017436") {
+  if (!key || key === "ضع_مفتاح_Web3Forms_هنا") {
     const lines = [];
     for (const [k, v] of fd.entries()) if (v) lines.push(k + ": " + v);
     window.location.href = "mailto:esamalgaradi1@gmail.com?subject=" +
