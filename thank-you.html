@@ -8,10 +8,13 @@
 :root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--success:#059669;--bg:#F8FAFC;--border:#E2E8F0;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Kufi Arabic",sans-serif;background:var(--bg);color:var(--navy);line-height:1.7;display:flex;align-items:center;justify-content:center;min-height:100dvh;padding:20px;}
-.card{max-width:560px;background:#fff;border:1px solid var(--border);border-radius:18px;padding:36px 28px;text-align:center;box-shadow:0 6px 24px rgba(15,23,42,.08);}
+.card{max-width:600px;background:#fff;border:1px solid var(--border);border-radius:18px;padding:36px 28px;text-align:center;box-shadow:0 6px 24px rgba(15,23,42,.08);}
 .icon{width:72px;height:72px;border-radius:50%;background:#ECFDF5;color:var(--success);display:grid;place-items:center;margin:0 auto 18px;font-size:2.2rem;}
 h1{color:var(--sky-dark);font-size:1.6rem;margin-bottom:10px;}
 p{color:var(--slate);font-size:.98rem;margin-bottom:14px;}
+.steps{text-align:start;background:#F8FAFC;border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin:18px 0;font-size:.92rem;}
+.steps ol{padding-inline-start:20px;}
+.steps li{margin-bottom:8px;}
 .actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px;}
 .btn{display:inline-flex;padding:10px 16px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.88rem;border:1px solid var(--border);background:#fff;color:var(--navy);}
 .btn-primary{background:var(--sky);color:#fff;border-color:var(--sky);}
@@ -22,8 +25,18 @@ p{color:var(--slate);font-size:.98rem;margin-bottom:14px;}
 <body>
 <div class="card">
   <div class="icon">✅</div>
-  <h1 data-i18n="title">تم إرسال طلبك بنجاح</h1>
-  <p data-i18n="desc">شكراً لتواصلك مع Aman — VeriLedger Assurance. سنراجع طلبك ونتواصل معك عبر البريد الإلكتروني خلال 24 ساعة.</p>
+  <h1 data-i18n="title">تم استلام طلبك بنجاح</h1>
+  <p data-i18n="desc">شكراً لتواصلك مع Aman — VeriLedger Assurance. تم استلام طلبك وسنتحقق من الدفع ثم نرسل القالب/الخدمة عبر بريدك الإلكتروني خلال 24 ساعة.</p>
+
+  <div class="steps" data-i18n="steps">
+    <strong>الخطوات التالية:</strong>
+    <ol>
+      <li>إذا لم تكن قد أرسلت الدفع بعد، أرسله عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى: ESAM Abdulrasheed Ahmed Farea Al GARADI — اليمن.</li>
+      <li>احتفظ برقم العملية (MTCN / Ria Ref) — أدخلته في النموذج.</li>
+      <li>سنتحقق من الدفع ونرسل القالب إلى بريدك خلال 24 ساعة.</li>
+    </ol>
+  </div>
+
   <p data-i18n="desc2">إذا لم تصلك رسالة تأكيد، تحقق من مجلد البريد العشوائي (Spam/Junk).</p>
   <div class="actions">
     <a class="btn btn-primary" href="index.html" data-i18n="home">العودة إلى الرئيسية</a>
@@ -33,9 +46,30 @@ p{color:var(--slate);font-size:.98rem;margin-bottom:14px;}
 </div>
 <script>
 const DICT = {
-  ar: { title:"تم إرسال طلبك بنجاح", desc:"شكراً لتواصلك مع Aman — VeriLedger Assurance. سنراجع طلبك ونتواصل معك عبر البريد الإلكتروني خلال 24 ساعة.", desc2:"إذا لم تصلك رسالة تأكيد، تحقق من مجلد البريد العشوائي (Spam/Junk).", home:"العودة إلى الرئيسية", wa:"تواصل عبر واتساب" },
-  en: { title:"Your Request Was Sent Successfully", desc:"Thank you for contacting Aman — VeriLedger Assurance. We will review your request and contact you by email within 24 hours.", desc2:"If you don't receive a confirmation email, check your Spam/Junk folder.", home:"Back to Home", wa:"Contact via WhatsApp" },
-  fr: { title:"Votre demande a été envoyée avec succès", desc:"Merci d'avoir contacté Aman — VeriLedger Assurance. Nous examinerons votre demande et vous contacterons par e-mail sous 24 heures.", desc2:"Si vous ne recevez pas d'e-mail de confirmation, vérifiez votre dossier Spam/Courrier indésirable.", home:"Retour à l'accueil", wa:"Contacter via WhatsApp" }
+  ar: {
+    title: "تم استلام طلبك بنجاح",
+    desc: "شكراً لتواصلك مع Aman — VeriLedger Assurance. تم استلام طلبك وسنتحقق من الدفع ثم نرسل القالب/الخدمة عبر بريدك الإلكتروني خلال 24 ساعة.",
+    steps: "<strong>الخطوات التالية:</strong><ol><li>إذا لم تكن قد أرسلت الدفع بعد، أرسله عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى: ESAM Abdulrasheed Ahmed Farea Al GARADI — اليمن.</li><li>احتفظ برقم العملية (MTCN / Ria Ref) — أدخلته في النموذج.</li><li>سنتحقق من الدفع ونرسل القالب إلى بريدك خلال 24 ساعة.</li></ol>",
+    desc2: "إذا لم تصلك رسالة تأكيد، تحقق من مجلد البريد العشوائي (Spam/Junk).",
+    home: "العودة إلى الرئيسية",
+    wa: "تواصل عبر واتساب"
+  },
+  en: {
+    title: "Your Request Was Received Successfully",
+    desc: "Thank you for contacting Aman — VeriLedger Assurance. Your request has been received. We will verify payment and send the template/service to your email within 24 hours.",
+    steps: "<strong>Next steps:</strong><ol><li>If you haven't sent payment yet, send it via <strong>Western Union</strong> or <strong>Ria Money Transfer</strong> to: ESAM Abdulrasheed Ahmed Farea Al GARADI — Yemen.</li><li>Keep your payment reference (MTCN / Ria Ref) — you entered it in the form.</li><li>We will verify payment and send the template to your email within 24 hours.</li></ol>",
+    desc2: "If you don't receive a confirmation email, check your Spam/Junk folder.",
+    home: "Back to Home",
+    wa: "Contact via WhatsApp"
+  },
+  fr: {
+    title: "Votre demande a été reçue avec succès",
+    desc: "Merci d'avoir contacté Aman — VeriLedger Assurance. Votre demande a été reçue. Nous vérifierons le paiement et enverrons le modèle/service à votre e-mail sous 24 heures.",
+    steps: "<strong>Étapes suivantes :</strong><ol><li>Si vous n'avez pas encore envoyé le paiement, envoyez-le via <strong>Western Union</strong> ou <strong>Ria Money Transfer</strong> à : ESAM Abdulrasheed Ahmed Farea Al GARADI — Yémen.</li><li>Conservez votre référence de paiement (MTCN / Ria Ref) — vous l'avez saisie dans le formulaire.</li><li>Nous vérifierons le paiement et enverrons le modèle à votre e-mail sous 24 heures.</li></ol>",
+    desc2: "Si vous ne recevez pas d'e-mail de confirmation, vérifiez votre dossier Spam/Courrier indésirable.",
+    home: "Retour à l'accueil",
+    wa: "Contacter via WhatsApp"
+  }
 };
 const lang = localStorage.getItem("vl_lang") || "ar";
 const d = DICT[lang] || DICT.ar;
@@ -47,4 +81,4 @@ document.querySelectorAll("[data-i18n]").forEach(el => {
 });
 </script>
 </body>
-</html>
+</html> 
