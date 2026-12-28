@@ -1,10 +1,28 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VeriLedger Assurance — حوكمة وضبط حتمي</title>
-  <meta name="description" content="منصة VeriLedger Assurance للقوالب الرقمية وحقائب التدقيق القطاعية وخدمة Audit Sprint وفق نهج Local-First." />
+  <title>Aman — VeriLedger Assurance | حوكمة وضبط حتمي</title>
+  <meta name="description" content="Aman — VeriLedger Assurance: قوالب Excel/CSV حتمية، حقائب تدقيق قطاعية، وخدمة Audit Sprint بنهج Local-First وحفظ الأدلة بسجل إلحاقي." />
+  <meta name="author" content="ESAM Abdulrasheed Ahmed Farea Al GARADI" />
+  <meta property="og:title" content="Aman — VeriLedger Assurance" />
+  <meta property="og:description" content="حوكمة وضبط حتمي • Local-First • Append-Only" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://esamalgaradi.github.io/veriledger-assurance/" />
+  <link rel="alternate" hreflang="ar" href="https://esamalgaradi.github.io/veriledger-assurance/" />
+  <link rel="alternate" hreflang="en" href="https://esamalgaradi.github.io/veriledger-assurance/?lang=en" />
+  <link rel="alternate" hreflang="fr" href="https://esamalgaradi.github.io/veriledger-assurance/?lang=fr" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Aman — VeriLedger Assurance",
+    "url": "https://esamalgaradi.github.io/veriledger-assurance/",
+    "founder": { "@type": "Person", "name": "ESAM Abdulrasheed Ahmed Farea Al GARADI" },
+    "description": "Deterministic assurance, internal audit, and governance templates with Local-First privacy."
+  }
+  </script>
   <style>
     :root {
       --navy: #0F172A; --slate: #334155; --muted: #64748B;
@@ -105,7 +123,7 @@
         <span class="brand-mark" aria-hidden="true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V7l8-4z"/><path d="M8.5 13l2.2 2.2L15.8 10"/></svg>
         </span>
-        <span>VeriLedger Assurance</span>
+        <span data-i18n="brandName">Aman — VeriLedger Assurance</span>
       </a>
       <div class="header-actions">
         <a class="btn btn-primary" href="#catalog" data-route="catalog" data-i18n="navCatalog">القوالب</a>
@@ -127,7 +145,7 @@
     <div class="drawer-head">
       <div>
         <div class="drawer-title" data-i18n="drawerTitle">أقسام المنصة</div>
-        <div class="drawer-meta">VeriLedger Assurance</div>
+        <div class="drawer-meta">Aman — VeriLedger Assurance</div>
       </div>
       <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="إغلاق القائمة">✕</button>
     </div>
@@ -177,7 +195,7 @@
           <div style="flex:1;min-width:240px;">
             <div class="badge" data-i18n="badge">حوكمة وضبط حتمي • Local-First • Append-Only</div>
             <h1 data-i18n="heroTitle">إطار عمل مستقل للتدقيق الداخلي والحوكمة وضبط الأدلة.</h1>
-            <p class="lead" data-i18n="heroDesc">تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.</p>
+            <p class="lead" data-i18n="heroDesc">تُقدّم Aman — VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.</p>
             <div class="actions">
               <a class="btn btn-primary" href="order-template.html" data-i18n="btnOrderTpl">طلب قالب</a>
               <a class="btn btn-outline" href="order-audit.html" data-i18n="btnOrderAudit">طلب خدمة تدقيق</a>
@@ -207,7 +225,7 @@
           </div>
           <div style="flex:1;min-width:280px;">
             <h3 style="color:var(--sky-dark);font-size:1.25rem;margin-bottom:8px;" data-i18n="aboutH1">خبرة تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي.</h3>
-            <p class="lead" data-i18n="aboutP1" style="margin-bottom:14px;"></p>
+            <p class="lead" data-i18n="aboutP1"></p>
             <p data-i18n="aboutP2" style="margin-bottom:14px;color:var(--slate);font-size:.96rem;"></p>
             <p data-i18n="aboutP3" style="margin-bottom:14px;color:var(--slate);font-size:.96rem;"></p>
             <div class="notice" style="margin-top:10px;" data-i18n="aboutValues"></div>
@@ -220,7 +238,8 @@
         </div>
       </div>
     </section>
-        <!-- 3. القوالب الرقمية والأسعار -->
+
+    <!-- 3. القوالب الرقمية والأسعار -->
     <section id="view-catalog" class="view-section">
       <div class="container">
         <div class="view-bar">
@@ -231,217 +250,52 @@
         <h2 data-i18n="catalogTitle">القوالب الرقمية والأسعار</h2>
         <p class="lead" data-i18n="catalogDesc">الشراء المباشر للقوالب الجاهزة. جميع القوالب تُسلّم بصيغة نهائية قابلة للاستخدام الفوري، وتحديثات مجانية لمدة 12 شهراً.</p>
 
-        <!-- Level 1 -->
         <div class="section-kicker" style="margin-top:20px;">LEVEL 1 — OPERATIONAL RED FLAGS</div>
         <h3 style="color:var(--sky-dark);margin-bottom:10px;" data-i18n="l1Title">المستوى 1 — الألم المباشر</h3>
         <div class="cards-grid">
-          <article class="info-card">
-            <span class="card-meta">L1 • TEMPLATE</span>
-            <h3>P2P Red-Flag Tracker</h3>
-            <div class="price-tag">$59</div>
-            <p data-i18n="t1d">كشف الفواتير المكررة، تقسيم أوامر الشراء، والمطابقة الثلاثية في المشتريات.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/p2p-red-flag.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=P2P Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">L1 • TEMPLATE</span>
-            <h3>Sales &amp; AR Red-Flag Tracker</h3>
-            <div class="price-tag">$59</div>
-            <p data-i18n="t2d">كشف الفواتير المكررة، فجوات التسلسل، الخصومات غير المصرح بها، وأخطاء VAT.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/sales-ar-red-flag.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Sales & AR Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">L1 • TEMPLATE</span>
-            <h3>Inventory Variance &amp; Shrinkage</h3>
-            <div class="price-tag">$69</div>
-            <p data-i18n="t3d">تسوية الجرد وتصنيف العجز والتالف حسب السبب مع اعتماد التسوية.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/inventory-variance.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Inventory Variance & Shrinkage Ledger&price=69" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">L1 • TEMPLATE</span>
-            <h3>ZATCA / VAT Reconciliation</h3>
-            <div class="price-tag">$89</div>
-            <p data-i18n="t4d">مطابقة الإقرارات الضريبية مع الأستاذ العام وإبراز البنود المستثناة.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/zatca-vat-reconciliation.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=ZATCA / VAT Reconciliation Pack&price=89" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card accent-gold">
-            <span class="card-meta">L1 • BUNDLE — SAVE 32%</span>
-            <h3 data-i18n="b1t">حزمة المستوى 1</h3>
-            <div class="price-tag">$189 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b1o">(بدلاً من $276)</span></div>
-            <p data-i18n="b1d">تضم القوالب الأربعة للمستوى الأول (Operational Red Flags) معاً.</p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Level 1 Bundle&price=189" data-i18n="orderBundle">طلب الحزمة</a>
-            </div>
-          </article>
+          <article class="info-card"><span class="card-meta">L1 • TEMPLATE</span><h3>P2P Red-Flag Tracker</h3><div class="price-tag">$59</div><p data-i18n="t1d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/p2p-red-flag.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=P2P Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card"><span class="card-meta">L1 • TEMPLATE</span><h3>Sales &amp; AR Red-Flag Tracker</h3><div class="price-tag">$59</div><p data-i18n="t2d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/sales-ar-red-flag.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Sales & AR Red-Flag Tracker&price=59" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card"><span class="card-meta">L1 • TEMPLATE</span><h3>Inventory Variance &amp; Shrinkage</h3><div class="price-tag">$69</div><p data-i18n="t3d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/inventory-variance.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Inventory Variance & Shrinkage Ledger&price=69" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card"><span class="card-meta">L1 • TEMPLATE</span><h3>ZATCA / VAT Reconciliation</h3><div class="price-tag">$89</div><p data-i18n="t4d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/zatca-vat-reconciliation.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=ZATCA / VAT Reconciliation Pack&price=89" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card accent-gold"><span class="card-meta">L1 • BUNDLE — SAVE 32%</span><h3 data-i18n="b1t"></h3><div class="price-tag">$189 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b1o"></span></div><p data-i18n="b1d"></p><div class="card-actions"><a class="btn btn-primary" href="order-template.html?item=Level 1 Bundle&price=189" data-i18n="orderBundle">طلب الحزمة</a></div></article>
         </div>
 
-        <!-- Level 2 -->
         <div class="section-kicker" style="margin-top:30px;">LEVEL 2 — CONTROL &amp; GOVERNANCE</div>
         <h3 style="color:var(--sky-dark);margin-bottom:10px;" data-i18n="l2Title">المستوى 2 — الرقابة والحوكمة</h3>
         <div class="cards-grid">
-          <article class="info-card">
-            <span class="card-meta">L2 • TEMPLATE</span>
-            <h3>Payroll &amp; Commission Control</h3>
-            <div class="price-tag">$69</div>
-            <p data-i18n="t5d">فحص تغييرات الرواتب والعمولات والازدواجية في الحسابات.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/payroll-control.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Payroll & Commission Control Pack&price=69" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">L2 • TEMPLATE</span>
-            <h3>AR Aging &amp; Credit Limit Sentinel</h3>
-            <div class="price-tag">$59</div>
-            <p data-i18n="t6d">مراقبة أعمار الذمم وتجاوز السقوف الائتمانية والدفعات غير المطبقة.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/ar-aging-sentinel.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=AR Aging & Credit Limit Sentinel&price=59" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">L2 • TEMPLATE</span>
-            <h3>Risk &amp; Control Matrix (RCM)</h3>
-            <div class="price-tag">$99</div>
-            <p data-i18n="t7d">مصفوفة مخاطر وضوابط وفق COSO/SOX مع عينات اختبار.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/risk-control-matrix.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Risk & Control Matrix (RCM)&price=99" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">L2 • TEMPLATE</span>
-            <h3>Fixed Assets &amp; CapEx Register</h3>
-            <div class="price-tag">$79</div>
-            <p data-i18n="t8d">تدقيق الرسملة والإهلاك والاستبعادات ومطابقة سجل الأصول.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/fixed-assets-capex.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Fixed Assets & CapEx Register&price=79" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card accent-gold">
-            <span class="card-meta">L2 • BUNDLE — SAVE 28%</span>
-            <h3 data-i18n="b2t">حزمة المستوى 2</h3>
-            <div class="price-tag">$219 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b2o">(بدلاً من $306)</span></div>
-            <p data-i18n="b2d">تضم قوالب الرقابة والحوكمة الأربعة معاً.</p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Level 2 Bundle&price=219" data-i18n="orderBundle">طلب الحزمة</a>
-            </div>
-          </article>
+          <article class="info-card"><span class="card-meta">L2 • TEMPLATE</span><h3>Payroll &amp; Commission Control</h3><div class="price-tag">$69</div><p data-i18n="t5d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/payroll-control.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Payroll & Commission Control Pack&price=69" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card"><span class="card-meta">L2 • TEMPLATE</span><h3>AR Aging &amp; Credit Limit Sentinel</h3><div class="price-tag">$59</div><p data-i18n="t6d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/ar-aging-sentinel.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=AR Aging & Credit Limit Sentinel&price=59" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card"><span class="card-meta">L2 • TEMPLATE</span><h3>Risk &amp; Control Matrix (RCM)</h3><div class="price-tag">$99</div><p data-i18n="t7d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/risk-control-matrix.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Risk & Control Matrix (RCM)&price=99" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card"><span class="card-meta">L2 • TEMPLATE</span><h3>Fixed Assets &amp; CapEx Register</h3><div class="price-tag">$79</div><p data-i18n="t8d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/fixed-assets-capex.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Fixed Assets & CapEx Register&price=79" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card accent-gold"><span class="card-meta">L2 • BUNDLE — SAVE 28%</span><h3 data-i18n="b2t"></h3><div class="price-tag">$219 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b2o"></span></div><p data-i18n="b2d"></p><div class="card-actions"><a class="btn btn-primary" href="order-template.html?item=Level 2 Bundle&price=219" data-i18n="orderBundle">طلب الحزمة</a></div></article>
         </div>
 
-        <!-- Level 3 -->
         <div class="section-kicker" style="margin-top:30px;">LEVEL 3 — SPECIALIZED &amp; SECTOR</div>
         <h3 style="color:var(--sky-dark);margin-bottom:10px;" data-i18n="l3Title">المستوى 3 — المتخصصة والقطاعية</h3>
         <div class="cards-grid">
-          <article class="info-card">
-            <span class="card-meta">L3 • TEMPLATE</span>
-            <h3>Fraud Investigation &amp; Evidence Log</h3>
-            <div class="price-tag">$119</div>
-            <p data-i18n="t9d">توثيق التحقيق: تسلسل الحيازة، المقابلات، الفرضيات، والتوصيات.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/fraud-investigation.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Fraud Investigation & Evidence Log&price=119" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">L3 • TEMPLATE</span>
-            <h3>Subcontractor &amp; Guarantee Tracker</h3>
-            <div class="price-tag">$79</div>
-            <p data-i18n="t10d">متابعة مقاولي الباطن وتواريخ انتهاء الضمانات والتأمينات والمخالفات.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/subcontractor-guarantee.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Subcontractor & Guarantee Tracker&price=79" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">L3 • TEMPLATE</span>
-            <h3>Petty Cash &amp; Advance Settlement</h3>
-            <div class="price-tag">$49</div>
-            <p data-i18n="t11d">ضبط العهد والسلف ومنع التدوير دون إغلاق فعلي.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/petty-cash-advance.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Petty Cash & Advance Settlement Log&price=49" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card accent-gold">
-            <span class="card-meta">L3 • BUNDLE — SAVE 27%</span>
-            <h3 data-i18n="b3t">حزمة المستوى 3</h3>
-            <div class="price-tag">$179 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b3o">(بدلاً من $247)</span></div>
-            <p data-i18n="b3d">تضم القوالب المتخصصة والقطاعية الثلاثة معاً.</p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Level 3 Bundle&price=179" data-i18n="orderBundle">طلب الحزمة</a>
-            </div>
-          </article>
+          <article class="info-card"><span class="card-meta">L3 • TEMPLATE</span><h3>Fraud Investigation &amp; Evidence Log</h3><div class="price-tag">$119</div><p data-i18n="t9d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/fraud-investigation.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Fraud Investigation & Evidence Log&price=119" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card"><span class="card-meta">L3 • TEMPLATE</span><h3>Subcontractor &amp; Guarantee Tracker</h3><div class="price-tag">$79</div><p data-i18n="t10d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/subcontractor-guarantee.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Subcontractor & Guarantee Tracker&price=79" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card"><span class="card-meta">L3 • TEMPLATE</span><h3>Petty Cash &amp; Advance Settlement</h3><div class="price-tag">$49</div><p data-i18n="t11d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/petty-cash-advance.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Petty Cash & Advance Settlement Log&price=49" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card accent-gold"><span class="card-meta">L3 • BUNDLE — SAVE 27%</span><h3 data-i18n="b3t"></h3><div class="price-tag">$179 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b3o"></span></div><p data-i18n="b3d"></p><div class="card-actions"><a class="btn btn-primary" href="order-template.html?item=Level 3 Bundle&price=179" data-i18n="orderBundle">طلب الحزمة</a></div></article>
         </div>
 
-        <!-- Level 4 -->
         <div class="section-kicker" style="margin-top:30px;">LEVEL 4 — LEADERSHIP SERIES</div>
         <h3 style="color:var(--sky-dark);margin-bottom:10px;" data-i18n="l4Title">قوالب القيادة — للمديرين ورؤساء التدقيق</h3>
         <div class="cards-grid">
-          <article class="info-card accent-gold">
-            <span class="card-meta">LEADERSHIP</span>
-            <h3 data-i18n="t12t">تقرير التدقيق الداخلي وخطة العمل</h3>
-            <div class="price-tag">$99</div>
-            <p data-i18n="t12d">ملخص تنفيذي، جدول نتائج، توصيات، خطة عمل إدارية.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/audit-report-template.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Internal Audit Report & Action Plan&price=99" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card accent-gold">
-            <span class="card-meta">LEADERSHIP</span>
-            <h3 data-i18n="t13t">خطة التدقيق السنوية القائمة على المخاطر</h3>
-            <div class="price-tag">$129</div>
-            <p data-i18n="t13d">مصفوفة مخاطر، ترتيب أولويات، موارد، KPI.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/annual-audit-plan.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Risk-Based Annual Audit Plan&price=129" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card accent-gold">
-            <span class="card-meta">LEADERSHIP</span>
-            <h3 data-i18n="t14t">متابعة النتائج والتصحيحات</h3>
-            <div class="price-tag">$79</div>
-            <p data-i18n="t14d">حالة الملاحظات، التأخر، المسؤول، سجل قرارات.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/findings-tracker.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=Findings & Remediation Tracker&price=79" data-i18n="orderBtn">طلب</a>
-            </div>
-          </article>
-          <article class="info-card accent-gold">
-            <span class="card-meta">L4 • BUNDLE — SAVE 25%</span>
-            <h3 data-i18n="b4t">حزمة القيادة</h3>
-            <div class="price-tag">$229 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b4o">(بدلاً من $307)</span></div>
-            <p data-i18n="b4d">تضم قوالب القيادة الثلاثة معاً.</p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Leadership Bundle&price=229" data-i18n="orderBundle">طلب الحزمة</a>
-            </div>
-          </article>
+          <article class="info-card accent-gold"><span class="card-meta">LEADERSHIP</span><h3 data-i18n="t12t"></h3><div class="price-tag">$99</div><p data-i18n="t12d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/audit-report-template.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Internal Audit Report & Action Plan&price=99" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card accent-gold"><span class="card-meta">LEADERSHIP</span><h3 data-i18n="t13t"></h3><div class="price-tag">$129</div><p data-i18n="t13d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/annual-audit-plan.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Risk-Based Annual Audit Plan&price=129" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card accent-gold"><span class="card-meta">LEADERSHIP</span><h3 data-i18n="t14t"></h3><div class="price-tag">$79</div><p data-i18n="t14d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/findings-tracker.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=Findings & Remediation Tracker&price=79" data-i18n="orderBtn">طلب</a></div></article>
+          <article class="info-card accent-gold"><span class="card-meta">L4 • BUNDLE — SAVE 25%</span><h3 data-i18n="b4t"></h3><div class="price-tag">$229 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="b4o"></span></div><p data-i18n="b4d"></p><div class="card-actions"><a class="btn btn-primary" href="order-template.html?item=Leadership Bundle&price=229" data-i18n="orderBundle">طلب الحزمة</a></div></article>
         </div>
 
-        <!-- Full Bundle -->
         <div class="section-kicker" style="margin-top:30px;">FULL DIGITAL BUNDLE</div>
         <div class="cards-grid">
           <article class="info-card accent-gold">
             <span class="card-meta">BUNDLE — SAVE 52%</span>
-            <h3 data-i18n="fbTitle">الحزمة الرقمية الكاملة</h3>
-            <div class="price-tag">$549 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="fbOld">(بدلاً من $1,136)</span></div>
-            <p data-i18n="fbDesc">تضم جميع القوالب الـ 14 + تحديثات 12 شهراً + أولوية وصول للإصدارات الجديدة + خصم 30% على الإصدارات القطاعية.</p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="order-template.html?item=Full Digital Bundle&price=549" data-i18n="fbBtn">طلب الحزمة الكاملة</a>
-            </div>
+            <h3 data-i18n="fbTitle"></h3>
+            <div class="price-tag">$549 <span style="font-size:0.82rem;color:var(--muted);font-weight:600;" data-i18n="fbOld"></span></div>
+            <p data-i18n="fbDesc"></p>
+            <div class="card-actions"><a class="btn btn-primary" href="order-template.html?item=Full Digital Bundle&price=549" data-i18n="fbBtn"></a></div>
           </article>
         </div>
       </div>
@@ -457,13 +311,13 @@
           <table>
             <thead><tr><th data-i18n="thAxis">المحور</th><th data-i18n="thScope">النطاق</th><th data-i18n="thPrice">السعر التقديري</th><th data-i18n="thAction">الإجراء</th></tr></thead>
             <tbody>
-              <tr><td data-i18n="sv1t">1. التدقيق والامتثال</td><td data-i18n="sv1d">فحص مستقل للعمليات والالتزامات الضريبية والنظامية.</td><td data-i18n="svp349">يبدأ من $349</td><td><a href="order-audit.html?type=1. التدقيق والامتثال&price=349" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr><td data-i18n="sv2t">2. الحوكمة</td><td data-i18n="sv2d">مصفوفات الصلاحيات وسجلات القرارات الإلحاقية.</td><td data-i18n="svp349">يبدأ من $349</td><td><a href="order-audit.html?type=2. الحوكمة&price=349" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr><td data-i18n="sv3t">3. القوائم المالية والتحليل</td><td data-i18n="sv3d">مطابقة الأرصدة والانحرافات واتساق التقارير.</td><td data-i18n="svp399">يبدأ من $399</td><td><a href="order-audit.html?type=3. القوائم المالية والتحليل&price=399" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr><td data-i18n="sv4t">4. الضوابط الرقابية</td><td data-i18n="sv4d">اختبار الضوابط الوقائية والكشفية وفصل المهام.</td><td data-i18n="svp449">يبدأ من $449</td><td><a href="order-audit.html?type=4. الضوابط الرقابية&price=449" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr><td data-i18n="sv5t">5. محاسبة التكاليف</td><td data-i18n="sv5d">مراكز التكلفة وتحليل الفروقات والإحالة لقالب التكلفة.</td><td data-i18n="svp449">يبدأ من $449</td><td><a href="order-audit.html?type=5. محاسبة التكاليف&price=449" data-i18n="reqService">طلب الخدمة</a></td></tr>
-              <tr style="background:#FEF3C7;font-weight:800;"><td data-i18n="sv6t">حزمة التدقيق الداخلي الشامل</td><td data-i18n="sv6d">5 محاور كاملة + تقرير تنفيذي + جلسة عرض النتائج.</td><td data-i18n="svp1290">يبدأ من $1,290</td><td><a href="order-audit.html?type=حزمة التدقيق الداخلي الشامل&price=1290" data-i18n="reqBundle">طلب الحزمة</a></td></tr>
-              <tr style="background:#F0F9FF;font-weight:800;"><td data-i18n="sv7t">اشتراك Retainer شهري</td><td data-i18n="sv7d">3 أيام عمل شهرياً (نطاق متفق عليه).</td><td data-i18n="svp1200">يبدأ من $1,200/شهر</td><td><a href="order-audit.html?type=اشتراك Retainer شهري&price=1200" data-i18n="reqSub">طلب الاشتراك</a></td></tr>
+              <tr><td data-i18n="sv1t">1. التدقيق والامتثال</td><td data-i18n="sv1d"></td><td data-i18n="svp349">يبدأ من $349</td><td><a href="order-audit.html?type=1. التدقيق والامتثال&price=349" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td data-i18n="sv2t">2. الحوكمة</td><td data-i18n="sv2d"></td><td data-i18n="svp349">يبدأ من $349</td><td><a href="order-audit.html?type=2. الحوكمة&price=349" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td data-i18n="sv3t">3. القوائم المالية والتحليل</td><td data-i18n="sv3d"></td><td data-i18n="svp399">يبدأ من $399</td><td><a href="order-audit.html?type=3. القوائم المالية والتحليل&price=399" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td data-i18n="sv4t">4. الضوابط الرقابية</td><td data-i18n="sv4d"></td><td data-i18n="svp449">يبدأ من $449</td><td><a href="order-audit.html?type=4. الضوابط الرقابية&price=449" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr><td data-i18n="sv5t">5. محاسبة التكاليف</td><td data-i18n="sv5d"></td><td data-i18n="svp449">يبدأ من $449</td><td><a href="order-audit.html?type=5. محاسبة التكاليف&price=449" data-i18n="reqService">طلب الخدمة</a></td></tr>
+              <tr style="background:#FEF3C7;font-weight:800;"><td data-i18n="sv6t">حزمة التدقيق الداخلي الشامل</td><td data-i18n="sv6d"></td><td data-i18n="svp1290">يبدأ من $1,290</td><td><a href="order-audit.html?type=حزمة التدقيق الداخلي الشامل&price=1290" data-i18n="reqBundle">طلب الحزمة</a></td></tr>
+              <tr style="background:#F0F9FF;font-weight:800;"><td data-i18n="sv7t">اشتراك Retainer شهري</td><td data-i18n="sv7d"></td><td data-i18n="svp1200">يبدأ من $1,200/شهر</td><td><a href="order-audit.html?type=اشتراك Retainer شهري&price=1200" data-i18n="reqSub">طلب الاشتراك</a></td></tr>
             </tbody>
           </table>
         </div>
@@ -478,46 +332,10 @@
         <h2 data-i18n="sectorsTitle">حقائب التدقيق حسب القطاع</h2>
         <p class="lead" data-i18n="sectorsDesc">حقائب تدقيق منظمة حسب طبيعة النشاط. البيانات محلياً (Local-First) والقرارات في سجل إلحاقي (Append-Only).</p>
         <div class="cards-grid">
-          <article class="info-card accent-gold">
-            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
-            <h3 data-i18n="sec1t">حقيبة تدقيق المنشآت الصناعية</h3>
-            <div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div>
-            <p data-i18n="sec1d">دورة الإنتاج والمخزون والتكاليف والمشتريات والصيانة والأوراق (أ–ك).</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/industrial-audit.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المنشآت الصناعية&price=0" data-i18n="orderPack">طلب الحقيبة</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
-            <h3 data-i18n="sec2t">حقيبة تدقيق المقاولات</h3>
-            <div class="price-tag">$79</div>
-            <p data-i18n="sec2d">العقود والمستخلصات والكميات وأوامر التغيير والدفعات المقدمة.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/contracts-audit.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المقاولات&price=79" data-i18n="orderPack">طلب الحقيبة</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
-            <h3 data-i18n="sec3t">حقيبة المنشآت التجارية</h3>
-            <div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div>
-            <p data-i18n="sec3d">المشتريات، الجرد، التسويات، هوامش الربحية، ومتابعة الفروقات.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/commercial-audit.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=حقيبة المنشآت التجارية&price=0" data-i18n="orderPack">طلب الحقيبة</a>
-            </div>
-          </article>
-          <article class="info-card">
-            <span class="status-pill" data-i18n="statusReady">جاهز للعرض</span>
-            <h3 data-i18n="sec4t">حقيبة المصارف ومنشآت الصرافة</h3>
-            <div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div>
-            <p data-i18n="sec4d">المطابقات، حدود الصلاحيات، وسجلات المتابعة والامتثال.</p>
-            <div class="card-actions">
-              <a class="btn btn-outline" href="./packs/banking-fx-audit.html" data-i18n="detailsBtn">تفاصيل</a>
-              <a class="btn btn-primary" href="order-template.html?item=حقيبة المصارف ومنشآت الصرافة&price=0" data-i18n="orderPack">طلب الحقيبة</a>
-            </div>
-          </article>
+          <article class="info-card accent-gold"><span class="status-pill" data-i18n="statusReady">جاهز للعرض</span><h3 data-i18n="sec1t"></h3><div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div><p data-i18n="sec1d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/industrial-audit.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المنشآت الصناعية&price=0" data-i18n="orderPack">طلب الحقيبة</a></div></article>
+          <article class="info-card"><span class="status-pill" data-i18n="statusReady">جاهز للعرض</span><h3 data-i18n="sec2t"></h3><div class="price-tag">$79</div><p data-i18n="sec2d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/contracts-audit.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=حقيبة تدقيق المقاولات&price=79" data-i18n="orderPack">طلب الحقيبة</a></div></article>
+          <article class="info-card"><span class="status-pill" data-i18n="statusReady">جاهز للعرض</span><h3 data-i18n="sec3t"></h3><div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div><p data-i18n="sec3d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/commercial-audit.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=حقيبة المنشآت التجارية&price=0" data-i18n="orderPack">طلب الحقيبة</a></div></article>
+          <article class="info-card"><span class="status-pill" data-i18n="statusReady">جاهز للعرض</span><h3 data-i18n="sec4t"></h3><div class="price-tag" data-i18n="scopePrice">يُحدّد حسب النطاق</div><p data-i18n="sec4d"></p><div class="card-actions"><a class="btn btn-outline" href="./packs/banking-fx-audit.html" data-i18n="detailsBtn">تفاصيل</a><a class="btn btn-primary" href="order-template.html?item=حقيبة المصارف ومنشآت الصرافة&price=0" data-i18n="orderPack">طلب الحقيبة</a></div></article>
         </div>
       </div>
     </section>
@@ -528,7 +346,7 @@
         <div class="view-bar"><span class="crumb" data-i18n="crumbGov">الرئيسية / السجل والخصوصية</span><a class="btn btn-outline" href="#home" data-route="home" data-i18n="backHome">العودة للرئيسية</a></div>
         <div class="section-kicker">GOVERNANCE</div>
         <h2 data-i18n="govTitle">السجل والخصوصية</h2>
-        <p class="lead" data-i18n="govDesc">تبقى دفاتر العملاء في بيئة التشغيل المحلية، ويُحفظ سجل القرارات بصيغة إلحاقية (Append-Only).</p>
+        <p class="lead" data-i18n="govDesc"></p>
         <div class="notice" data-i18n="govNotice"></div>
       </div>
     </section>
@@ -540,20 +358,8 @@
         <div class="section-kicker">ADVISORY</div>
         <h2 data-i18n="advTitle">الاستشارات و Audit Sprint</h2>
         <div class="cards-grid">
-          <article class="info-card accent-gold">
-            <span class="card-meta">FLAGSHIP</span>
-            <h3 data-i18n="adv1t">Audit Sprint — 5-7 أيام عمل</h3>
-            <div class="price-tag">$790</div>
-            <p data-i18n="adv1d">تشخيص سريع عالي الأثر: نطاق محدد، مخرجات واضحة، تقرير تنفيذي + جلسة عرض.</p>
-            <div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=Audit Sprint&price=790" data-i18n="reqSprint">طلب Audit Sprint</a></div>
-          </article>
-          <article class="info-card">
-            <span class="card-meta">HOURLY</span>
-            <h3 data-i18n="adv2t">استشارة بالساعة</h3>
-            <div class="price-tag">$150–$250</div>
-            <p data-i18n="adv2d">جلسة استشارية مكثفة (60 دقيقة) مع ملخص مكتوب وتوصيات أولية.</p>
-            <div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=استشارة بالساعة&price=150" data-i18n="reqAdv">طلب استشارة</a></div>
-          </article>
+          <article class="info-card accent-gold"><span class="card-meta">FLAGSHIP</span><h3 data-i18n="adv1t"></h3><div class="price-tag">$790</div><p data-i18n="adv1d"></p><div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=Audit Sprint&price=790" data-i18n="reqSprint">طلب Audit Sprint</a></div></article>
+          <article class="info-card"><span class="card-meta">HOURLY</span><h3 data-i18n="adv2t"></h3><div class="price-tag">$150–$250</div><p data-i18n="adv2d"></p><div class="card-actions"><a class="btn btn-primary" href="order-advisory.html?type=استشارة بالساعة&price=150" data-i18n="reqAdv">طلب استشارة</a></div></article>
         </div>
       </div>
     </section>
@@ -565,9 +371,9 @@
         <div class="section-kicker">FAQ</div>
         <h2 data-i18n="faqTitle">الأسئلة الشائعة</h2>
         <div class="faq-list">
-          <details class="faq-item"><summary data-i18n="faq1q">كيف يتم الدفع للقوالب مقابل خدمات التدقيق؟</summary><p data-i18n="faq1a">القوالب تُشترى عبر نموذج طلب القالب (Web3Forms) وتُرسل الفاتورة لك. خدمات التدقيق تُدار عبر نموذج مستقل بعد تحديد النطاق.</p></details>
-          <details class="faq-item"><summary data-i18n="faq2q">هل تُرفع بيانات العملاء إلى خوادم خارجية؟</summary><p data-i18n="faq2a">لا. المنهج Local-First، وتبقى الجداول والسجلات محلياً.</p></details>
-          <details class="faq-item"><summary data-i18n="faq3q">هل الحزم تشمل تحديثات مجانية؟</summary><p data-i18n="faq3a">نعم، جميع الحزم تشمل تحديثات مجانية لمدة 12 شهراً + أولوية وصول للإصدارات الجديدة.</p></details>
+          <details class="faq-item"><summary data-i18n="faq1q"></summary><p data-i18n="faq1a"></p></details>
+          <details class="faq-item"><summary data-i18n="faq2q"></summary><p data-i18n="faq2a"></p></details>
+          <details class="faq-item"><summary data-i18n="faq3q"></summary><p data-i18n="faq3a"></p></details>
         </div>
       </div>
     </section>
@@ -593,7 +399,7 @@
 
   <footer>
     <div class="container footer-row">
-      <span>© 2026 VeriLedger Assurance</span>
+      <span>© 2026 Aman — VeriLedger Assurance</span>
       <span data-i18n="footerExec">Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI</span>
     </div>
   </footer>
@@ -604,7 +410,8 @@
 
       const DICT = {
         ar: {
-          pageTitle: "VeriLedger Assurance — حوكمة وضبط حتمي",
+          pageTitle: "Aman — VeriLedger Assurance | حوكمة وضبط حتمي",
+          brandName: "Aman — VeriLedger Assurance",
           navCatalog: "القوالب", drawerTitle: "أقسام المنصة",
           menuHome: "الرئيسية", menuAbout: "من نحن", menuTemplates: "القوالب الرقمية والأسعار",
           menuServices: "الخدمات", menuSectors: "حقائب التدقيق حسب القطاع", menuGovernance: "السجل والخصوصية",
@@ -613,11 +420,11 @@
           sub1: "1. التدقيق والامتثال", sub2: "2. الحوكمة", sub3: "3. القوائم المالية والتحليل", sub4: "4. الضوابط الرقابية", sub5: "5. محاسبة التكاليف",
           badge: "حوكمة وضبط حتمي • Local-First • Append-Only",
           heroTitle: "إطار عمل مستقل للتدقيق الداخلي والحوكمة وضبط الأدلة.",
-          heroDesc: "تُقدّم VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.",
+          heroDesc: "تُقدّم Aman — VeriLedger Assurance قوالب Excel/CSV حتمية وحقائب تدقيق قطاعية وخدمة Audit Sprint دون رفع دفاتر العملاء خارجياً.",
           btnOrderTpl: "طلب قالب", btnOrderAudit: "طلب خدمة تدقيق", btnOrderAdv: "طلب استشارة",
           backHome: "العودة للرئيسية", crumbAbout: "الرئيسية / من نحن", aboutTitle: "من نحن", founderTitle: "المدير التنفيذي ورئيس التدقيق",
           aboutH1: "خبرة تتجاوز 21 عاماً في المراجعة الداخلية والضبط المالي.",
-          aboutP1: "تأسّست <strong>VeriLedger Assurance</strong> لتلبية حاجة حقيقية في السوق: منشآت تريد تنظيم الفحص الرقابي وتوثيق الأدلة دون رفع دفاترها إلى خوادم خارجية، ودون أن تشتري \"منتجاً جاهزاً\" لا يتناسب مع بيئتها. نحن نقدّم أدوات ومنهجية تعمل محلياً (Local-First)، وتُخزّن القرارات في سجل إلحاقي (Append-Only) لضمان القابلية للمراجعة.",
+          aboutP1: "تأسّست <strong>Aman — VeriLedger Assurance</strong> لتلبية حاجة حقيقية في السوق: منشآت تريد تنظيم الفحص الرقابي وتوثيق الأدلة دون رفع دفاترها إلى خوادم خارجية، ودون أن تشتري \"منتجاً جاهزاً\" لا يتناسب مع بيئتها. نحن نقدّم أدوات ومنهجية تعمل محلياً (Local-First)، وتُخزّن القرارات في سجل إلحاقي (Append-Only) لضمان القابلية للمراجعة.",
           aboutP2: "خبرتنا العملية تمتد لأكثر من عقدين في المراجعة الداخلية، والضبط المالي، والامتثال الضريبي (ZATCA / VAT)، ومحاسبة التكاليف، وتقييم المخاطر، وتصميم الضوابط الرقابية. عملنا مع منشآت صناعية، ومقاولات، ومؤسسات تجارية، ومصارف وشركات صرافة — وهذا ما انعكس على \"حقائب التدقيق\" القطاعية التي نقدّمها.",
           aboutP3: "نحن لا نبيع \"وعوداً\"؛ نبيع <strong>آلية عمل موثّقة</strong>: قوالب Excel/CSV حتمية، حقائب تدقيق قطاعية، وخدمة Audit Sprint تشخيصية في 5–7 أيام. ما لا نقدّمه: لا نصدر حكماً فنياً أو شهادة امتثال، ولا نستبدل المراجع الخارجي أو المستشار القانوني أو المهندس. أدواتنا تُنظّم العمل، والقرار الفني يبقى لأصحابه.",
           aboutValues: "<strong>قيمنا الثلاث:</strong> (1) <strong>الشفافية</strong> — نُعلن نطاق العمل والحدود قبل أي ارتباط؛ (2) <strong>الخصوصية</strong> — بيانات العميل تبقى محلياً؛ (3) <strong>الحتمية</strong> — كل خطوة قابلة للتتبع عبر سجل إلحاقي.",
@@ -683,7 +490,8 @@
           footerExec: "Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI"
         },
         en: {
-          pageTitle: "VeriLedger Assurance — Deterministic Assurance",
+          pageTitle: "Aman — VeriLedger Assurance | Deterministic Assurance",
+          brandName: "Aman — VeriLedger Assurance",
           navCatalog: "Templates", drawerTitle: "Platform Sections",
           menuHome: "Home", menuAbout: "About Us", menuTemplates: "Digital Templates & Pricing",
           menuServices: "Services", menuSectors: "Sector Audit Packs", menuGovernance: "Ledger & Privacy",
@@ -692,11 +500,11 @@
           sub1: "1. Audit & Compliance", sub2: "2. Governance", sub3: "3. Financial Statements & Analysis", sub4: "4. Internal Controls", sub5: "5. Cost Accounting",
           badge: "Deterministic Assurance • Local-First • Append-Only",
           heroTitle: "An independent framework for internal audit, governance, and evidence assurance.",
-          heroDesc: "VeriLedger Assurance provides deterministic Excel/CSV templates, sector audit packs, and Audit Sprint with Local-First privacy.",
+          heroDesc: "Aman — VeriLedger Assurance provides deterministic Excel/CSV templates, sector audit packs, and Audit Sprint with Local-First privacy.",
           btnOrderTpl: "Order Template", btnOrderAudit: "Order Audit Service", btnOrderAdv: "Order Advisory",
           backHome: "Back to Home", crumbAbout: "Home / About Us", aboutTitle: "About Us", founderTitle: "Executive Director & Lead Auditor",
           aboutH1: "Over 21 years of experience in internal audit and financial control.",
-          aboutP1: "<strong>VeriLedger Assurance</strong> was founded to meet a real market need: organizations seeking to structure audit review and evidence documentation without uploading ledgers to external servers — and without buying an off-the-shelf product that doesn't fit their environment. We offer tools and a methodology that works locally (Local-First), with decisions recorded in an append-only log for auditability.",
+          aboutP1: "<strong>Aman — VeriLedger Assurance</strong> was founded to meet a real market need: organizations seeking to structure audit review and evidence documentation without uploading ledgers to external servers — and without buying an off-the-shelf product that doesn't fit their environment. We offer tools and a methodology that works locally (Local-First), with decisions recorded in an append-only log for auditability.",
           aboutP2: "Our practical experience spans over two decades in internal audit, financial control, tax compliance (ZATCA / VAT), cost accounting, risk assessment, and internal control design. We have worked with industrial, contracting, commercial, banking, and FX organizations — reflected in our sector-specific audit packs.",
           aboutP3: "We do not sell \"promises\"; we sell <strong>a documented way of working</strong>: deterministic Excel/CSV templates, sector audit packs, and a 5–7 day Audit Sprint diagnostic. What we don't provide: no professional opinion, no compliance certificate, and no replacement for an external auditor, legal counsel, or engineer. Our tools organize the work; the technical judgment remains with its owners.",
           aboutValues: "<strong>Our three values:</strong> (1) <strong>Transparency</strong> — we declare scope and limits before any engagement; (2) <strong>Privacy</strong> — client data stays local; (3) <strong>Determinism</strong> — every step is traceable through an append-only log.",
@@ -762,7 +570,8 @@
           footerExec: "Executive Director: ESAM Abdulrasheed Ahmed Farea ALGARADI"
         },
         fr: {
-          pageTitle: "VeriLedger Assurance — Assurance Déterministe",
+          pageTitle: "Aman — VeriLedger Assurance | Assurance Déterministe",
+          brandName: "Aman — VeriLedger Assurance",
           navCatalog: "Modèles", drawerTitle: "Sections de la plateforme",
           menuHome: "Accueil", menuAbout: "À propos", menuTemplates: "Modèles & Tarifs",
           menuServices: "Services", menuSectors: "Packs sectoriels", menuGovernance: "Journal & Confidentialité",
@@ -771,11 +580,11 @@
           sub1: "1. Audit & Conformité", sub2: "2. Gouvernance", sub3: "3. États financiers & Analyse", sub4: "4. Contrôles internes", sub5: "5. Comptabilité analytique",
           badge: "Assurance Déterministe • Local-First • Append-Only",
           heroTitle: "Un cadre indépendant pour l'audit interne, la gouvernance et l'assurance des preuves.",
-          heroDesc: "VeriLedger Assurance propose des modèles déterministes Excel/CSV, des packs d'audit sectoriels et Audit Sprint en mode Local-First.",
+          heroDesc: "Aman — VeriLedger Assurance propose des modèles déterministes Excel/CSV, des packs d'audit sectoriels et Audit Sprint en mode Local-First.",
           btnOrderTpl: "Commander un modèle", btnOrderAudit: "Commander un audit", btnOrderAdv: "Demander un conseil",
           backHome: "Retour à l'accueil", crumbAbout: "Accueil / À propos", aboutTitle: "À propos", founderTitle: "Directeur Exécutif & Auditeur Principal",
           aboutH1: "Plus de 21 ans d'expérience en audit interne et contrôle financier.",
-          aboutP1: "<strong>VeriLedger Assurance</strong> a été fondée pour répondre à un besoin réel : des organisations souhaitant structurer la revue d'audit et la documentation des preuves sans téléverser leurs registres sur des serveurs externes — et sans acheter un produit standard inadapté à leur environnement. Nous proposons des outils et une méthodologie Local-First, avec des décisions consignées dans un journal append-only pour l'auditabilité.",
+          aboutP1: "<strong>Aman — VeriLedger Assurance</strong> a été fondée pour répondre à un besoin réel : des organisations souhaitant structurer la revue d'audit et la documentation des preuves sans téléverser leurs registres sur des serveurs externes — et sans acheter un produit standard inadapté à leur environnement. Nous proposons des outils et une méthodologie Local-First, avec des décisions consignées dans un journal append-only pour l'auditabilité.",
           aboutP2: "Notre expérience pratique couvre plus de deux décennies en audit interne, contrôle financier, conformité fiscale (ZATCA / TVA), comptabilité analytique, évaluation des risques et conception des contrôles internes. Nous avons travaillé avec des organisations industrielles, de BTP, commerciales, bancaires et de change — ce qui se reflète dans nos packs d'audit sectoriels.",
           aboutP3: "Nous ne vendons pas de « promesses » ; nous vendons <strong>une méthode documentée</strong> : modèles Excel/CSV déterministes, packs d'audit sectoriels et un diagnostic Audit Sprint en 5–7 jours. Ce que nous ne fournissons pas : pas d'opinion professionnelle, pas de certificat de conformité, et pas de remplacement d'un auditeur externe, d'un conseil juridique ou d'un ingénieur. Nos outils organisent le travail ; le jugement technique reste à ses propriétaires.",
           aboutValues: "<strong>Nos trois valeurs :</strong> (1) <strong>Transparence</strong> — nous déclarons le périmètre et les limites avant tout engagement ; (2) <strong>Confidentialité</strong> — les données clients restent locales ; (3) <strong>Déterminisme</strong> — chaque étape est traçable via un journal append-only.",
@@ -855,7 +664,7 @@
         const dict = DICT[lang];
         document.documentElement.lang = lang;
         document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-        document.title = dict.pageTitle || "VeriLedger Assurance";
+        document.title = dict.pageTitle || "Aman — VeriLedger Assurance";
         document.querySelectorAll("[data-i18n]").forEach(el => {
           const k = el.dataset.i18n;
           if (dict[k]) el.innerHTML = dict[k];
@@ -875,11 +684,7 @@
       function closeDrawer() { backdrop.hidden = true; drawer.hidden = true; openBtn.setAttribute("aria-expanded", "false"); }
 
       document.querySelectorAll("[data-route]").forEach(el => {
-        el.addEventListener("click", e => {
-          e.preventDefault();
-          showRoute(el.dataset.route, true);
-          closeDrawer();
-        });
+        el.addEventListener("click", e => { e.preventDefault(); showRoute(el.dataset.route, true); closeDrawer(); });
       });
       window.addEventListener("hashchange", () => showRoute(location.hash.replace("#", ""), false));
       openBtn.addEventListener("click", openDrawer);
@@ -894,4 +699,4 @@
     })();
   </script>
 </body>
-</html>
+</html> 
