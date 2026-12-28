@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8" />
@@ -157,17 +157,28 @@ textarea{min-height:70px;resize:vertical;}
     <table>
       <tr><th data-i18n="fPayment">طريقة الدفع المفضلة</th><td>
         <select name="payment">
-          <option data-i18n="payBank">تحويل بنكي</option>
-          <option>PayPal</option>
-          <option>Wise</option>
-          <option>Payoneer</option>
-          <option data-i18n="payCard">بطاقة ائتمان (لاحقاً)</option>
+          <option data-i18n="payWU">Western Union</option>
+          <option data-i18n="payRia">Ria Money Transfer</option>
+          <option data-i18n="payBank">تحويل بنكي (الكريمي)</option>
+          <option data-i18n="payCash">نقداً (محلي)</option>
           <option data-i18n="optOther">أخرى</option>
         </select>
       </td></tr>
+      <tr><th data-i18n="fPayRef">رقم عملية الدفع (MTCN / Ria Ref) *</th><td><input required name="payment_ref" placeholder="MTCN أو رقم مرجع Ria"></td></tr>
       <tr><th data-i18n="fDeliveryEmail">بريد التسليم *</th><td><input type="email" required name="delivery_email"></td></tr>
       <tr><th data-i18n="fNotes">ملاحظات</th><td><textarea name="notes"></textarea></td></tr>
     </table>
+
+    <div class="sec" data-i18n="payInstructions">تعليمات الدفع</div>
+    <div class="note" style="background:#E0F2FE;border-inline-start-color:#0284C7;" data-i18n="payInstrBody">
+      <strong>لإتمام الدفع:</strong><br>
+      1. أرسل المبلغ عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى:<br>
+      &nbsp;&nbsp;• الاسم: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>
+      &nbsp;&nbsp;• الدولة: اليمن<br>
+      &nbsp;&nbsp;• رقم الحساب (Ria): [أضف رقم حسابك في الكريمي]<br>
+      2. بعد الإرسال، أدخل <strong>رقم العملية (MTCN أو Ria Ref)</strong> في الحقل أعلاه.<br>
+      3. سنتحقق من الدفع ونرسل القالب خلال 24 ساعة.
+    </div>
 
     <div class="note" data-i18n="note">
       <strong>ملاحظات:</strong> القالب يُسلّم بعد تأكيد الدفع. التحديثات مجانية لمدة 12 شهراً. سياسة الاسترداد: 7 أيام إن لم يُسلّم الملف. الحزم تشمل خصماً تراكمياً وأولوية وصول للإصدارات الجديدة.
@@ -198,7 +209,10 @@ const DICT = {
     scopePrice: "حسب النطاق",
     s3: "3. الدفع والتسليم",
     fPayment: "طريقة الدفع المفضلة",
-    payBank: "تحويل بنكي", payCard: "بطاقة ائتمان (لاحقاً)",
+    payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "تحويل بنكي (الكريمي)", payCash: "نقداً (محلي)",
+    fPayRef: "رقم عملية الدفع (MTCN / Ria Ref) *",
+    payInstructions: "تعليمات الدفع",
+    payInstrBody: "<strong>لإتمام الدفع:</strong><br>1. أرسل المبلغ عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى:<br>&nbsp;&nbsp;• الاسم: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• الدولة: اليمن<br>&nbsp;&nbsp;• رقم الحساب (Ria): [أضف رقم حسابك في الكريمي]<br>2. بعد الإرسال، أدخل <strong>رقم العملية (MTCN أو Ria Ref)</strong> في الحقل أعلاه.<br>3. سنتحقق من الدفع ونرسل القالب خلال 24 ساعة.",
     fDeliveryEmail: "بريد التسليم *", fNotes: "ملاحظات",
     note: "<strong>ملاحظات:</strong> القالب يُسلّم بعد تأكيد الدفع. التحديثات مجانية لمدة 12 شهراً. سياسة الاسترداد: 7 أيام إن لم يُسلّم الملف. الحزم تشمل خصماً تراكمياً وأولوية وصول للإصدارات الجديدة.",
     submit: "إرسال طلب القالب",
@@ -224,7 +238,10 @@ const DICT = {
     scopePrice: "Scoped by Engagement",
     s3: "3. Payment & Delivery",
     fPayment: "Preferred Payment Method",
-    payBank: "Bank Transfer", payCard: "Credit Card (later)",
+    payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "Bank Transfer (Al-Kuraimi)", payCash: "Cash (Local)",
+    fPayRef: "Payment Reference (MTCN / Ria Ref) *",
+    payInstructions: "Payment Instructions",
+    payInstrBody: "<strong>To complete payment:</strong><br>1. Send the amount via <strong>Western Union</strong> or <strong>Ria Money Transfer</strong> to:<br>&nbsp;&nbsp;• Name: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Country: Yemen<br>&nbsp;&nbsp;• Account (Ria): [Add your Al-Kuraimi account number]<br>2. After sending, enter the <strong>MTCN / Ria Reference</strong> in the field above.<br>3. We will verify payment and send the template within 24 hours.",
     fDeliveryEmail: "Delivery Email *", fNotes: "Notes",
     note: "<strong>Notes:</strong> Template is delivered after payment confirmation. Updates are free for 12 months. Refund Policy: 7 days if the file is not delivered. Bundles include cumulative discount and priority access to new releases.",
     submit: "Submit Template Order",
@@ -250,7 +267,10 @@ const DICT = {
     scopePrice: "Selon périmètre",
     s3: "3. Paiement et livraison",
     fPayment: "Mode de paiement préféré",
-    payBank: "Virement bancaire", payCard: "Carte de crédit (plus tard)",
+    payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "Virement bancaire (Al-Kuraimi)", payCash: "Espèces (local)",
+    fPayRef: "Référence de paiement (MTCN / Ria Ref) *",
+    payInstructions: "Instructions de paiement",
+    payInstrBody: "<strong>Pour finaliser le paiement :</strong><br>1. Envoyez le montant via <strong>Western Union</strong> ou <strong>Ria Money Transfer</strong> à :<br>&nbsp;&nbsp;• Nom : <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Pays : Yémen<br>&nbsp;&nbsp;• Compte (Ria) : [Ajoutez votre numéro de compte Al-Kuraimi]<br>2. Après l'envoi, saisissez la <strong>référence MTCN / Ria</strong> dans le champ ci-dessus.<br>3. Nous vérifierons le paiement et enverrons le modèle sous 24 heures.",
     fDeliveryEmail: "E-mail de livraison *", fNotes: "Notes",
     note: "<strong>Notes :</strong> Le modèle est livré après confirmation du paiement. Mises à jour gratuites pendant 12 mois. Politique de remboursement : 7 jours si le fichier n'est pas livré. Les packs incluent une remise cumulée et un accès prioritaire aux nouvelles versions.",
     submit: "Envoyer la commande",
@@ -379,4 +399,4 @@ document.getElementById("tplForm").addEventListener("submit", async function (e)
 applyLang(currentLang);
 </script>
 </body>
-</html>
+</html> 
