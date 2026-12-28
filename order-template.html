@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8" />
@@ -84,7 +84,6 @@ textarea{min-height:70px;resize:vertical;}
       <tr><th data-i18n="fTemplate">القالب أو الحزمة المطلوبة *</th><td>
         <select required name="template_name" id="templateSelect">
           <option value="" data-price="0">— اختر —</option>
-
           <optgroup label="Level 1 — Operational Red Flags">
             <option data-price="59">P2P Red-Flag Tracker — $59</option>
             <option data-price="59">Sales & AR Red-Flag Tracker — $59</option>
@@ -92,7 +91,6 @@ textarea{min-height:70px;resize:vertical;}
             <option data-price="89">ZATCA / VAT Reconciliation Pack — $89</option>
             <option data-price="189">Level 1 Bundle (4 templates) — $189</option>
           </optgroup>
-
           <optgroup label="Level 2 — Control & Governance">
             <option data-price="69">Payroll & Commission Control Pack — $69</option>
             <option data-price="59">AR Aging & Credit Limit Sentinel — $59</option>
@@ -100,25 +98,21 @@ textarea{min-height:70px;resize:vertical;}
             <option data-price="79">Fixed Assets & CapEx Register — $79</option>
             <option data-price="219">Level 2 Bundle (4 templates) — $219</option>
           </optgroup>
-
           <optgroup label="Level 3 — Specialized & Sector">
             <option data-price="119">Fraud Investigation & Evidence Log — $119</option>
             <option data-price="79">Subcontractor & Guarantee Tracker — $79</option>
             <option data-price="49">Petty Cash & Advance Settlement Log — $49</option>
             <option data-price="179">Level 3 Bundle (3 templates) — $179</option>
           </optgroup>
-
           <optgroup label="Level 4 — Leadership Series">
             <option data-price="99">Internal Audit Report & Action Plan — $99</option>
             <option data-price="129">Risk-Based Annual Audit Plan — $129</option>
             <option data-price="79">Findings & Remediation Tracker — $79</option>
             <option data-price="229">Leadership Bundle (3 templates) — $229</option>
           </optgroup>
-
           <optgroup label="Full Digital Bundle">
             <option data-price="549">Full Digital Bundle (14 templates) — $549 (instead of $1,136)</option>
           </optgroup>
-
           <optgroup label="Sector Audit Packs" data-i18n-label="optSector">
             <option data-price="79">حقيبة تدقيق المقاولات — $79</option>
             <option data-price="0">حقيبة تدقيق المنشآت الصناعية — حسب النطاق</option>
@@ -127,14 +121,12 @@ textarea{min-height:70px;resize:vertical;}
           </optgroup>
         </select>
       </td></tr>
-
       <tr><th data-i18n="fFileType">نوع الملف</th><td>
         <select name="file_type">
           <option>Excel</option><option>CSV</option><option>PDF</option><option>ZIP</option>
           <option data-i18n="optOther">أخرى</option>
         </select>
       </td></tr>
-
       <tr><th data-i18n="fLicense">عدد التراخيص / النسخ</th><td>
         <select name="license">
           <option data-i18n="licSingle">نسخة واحدة</option>
@@ -142,13 +134,11 @@ textarea{min-height:70px;resize:vertical;}
           <option data-i18n="licEnt">ترخيص مؤسسي</option>
         </select>
       </td></tr>
-
       <tr><th data-i18n="fCustom">هل تريد تخصيص؟</th><td>
         <label><input type="radio" name="custom" value="no" checked style="width:auto"> <span data-i18n="no">لا</span></label>
         <label style="margin-inline-start:14px"><input type="radio" name="custom" value="yes" style="width:auto"> <span data-i18n="yes">نعم</span></label>
       </td></tr>
       <tr><th data-i18n="fCustomDetails">تفاصيل التخصيص</th><td><textarea name="custom_details"></textarea></td></tr>
-
       <tr><th data-i18n="fPrice">السعر الرسمي</th><td><input readonly id="price" name="price" value="0"> <span id="priceUnit" data-i18n="usd">دولار أمريكي</span></td></tr>
       <tr class="total"><th data-i18n="fTotal">الإجمالي</th><td><input readonly id="total" name="total" value="0"> <span id="totalUnit" data-i18n="usd">دولار أمريكي</span></td></tr>
     </table>
@@ -170,15 +160,7 @@ textarea{min-height:70px;resize:vertical;}
     </table>
 
     <div class="sec" data-i18n="payInstructions">تعليمات الدفع</div>
-    <div class="note" style="background:#E0F2FE;border-inline-start-color:#0284C7;" data-i18n="payInstrBody">
-      <strong>لإتمام الدفع:</strong><br>
-      1. أرسل المبلغ عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى:<br>
-      &nbsp;&nbsp;• الاسم: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>
-      &nbsp;&nbsp;• الدولة: اليمن<br>
-      &nbsp;&nbsp;• رقم الحساب (Ria): [أضف رقم حسابك في الكريمي]<br>
-      2. بعد الإرسال، أدخل <strong>رقم العملية (MTCN أو Ria Ref)</strong> في الحقل أعلاه.<br>
-      3. سنتحقق من الدفع ونرسل القالب خلال 24 ساعة.
-    </div>
+    <div class="note" style="background:#E0F2FE;border-inline-start-color:#0284C7;" data-i18n="payInstrBody"></div>
 
     <div class="note" data-i18n="note">
       <strong>ملاحظات:</strong> القالب يُسلّم بعد تأكيد الدفع. التحديثات مجانية لمدة 12 شهراً. سياسة الاسترداد: 7 أيام إن لم يُسلّم الملف. الحزم تشمل خصماً تراكمياً وأولوية وصول للإصدارات الجديدة.
@@ -212,12 +194,12 @@ const DICT = {
     payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "تحويل بنكي (الكريمي)", payCash: "نقداً (محلي)",
     fPayRef: "رقم عملية الدفع (MTCN / Ria Ref) *",
     payInstructions: "تعليمات الدفع",
-    payInstrBody: "<strong>لإتمام الدفع:</strong><br>1. أرسل المبلغ عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى:<br>&nbsp;&nbsp;• الاسم: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• الدولة: اليمن<br>&nbsp;&nbsp;• رقم الحساب (Ria): [أضف رقم حسابك في الكريمي]<br>2. بعد الإرسال، أدخل <strong>رقم العملية (MTCN أو Ria Ref)</strong> في الحقل أعلاه.<br>3. سنتحقق من الدفع ونرسل القالب خلال 24 ساعة.",
+    payInstrBody: "<strong>لإتمام الدفع:</strong><br>1. أرسل المبلغ عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى:<br>&nbsp;&nbsp;• الاسم: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• الدولة: اليمن<br>&nbsp;&nbsp;• المدينة: عدن (فرع بنك الكريمي)<br>2. بعد الإرسال، أدخل <strong>رقم العملية (MTCN أو Ria Ref)</strong> في الحقل أعلاه.<br>3. سنتحقق من الدفع ونرسل القالب خلال 24 ساعة.",
     fDeliveryEmail: "بريد التسليم *", fNotes: "ملاحظات",
     note: "<strong>ملاحظات:</strong> القالب يُسلّم بعد تأكيد الدفع. التحديثات مجانية لمدة 12 شهراً. سياسة الاسترداد: 7 أيام إن لم يُسلّم الملف. الحزم تشمل خصماً تراكمياً وأولوية وصول للإصدارات الجديدة.",
     submit: "إرسال طلب القالب",
     sending: "جارٍ الإرسال...", openedMail: "تم فتح البريد...",
-    success: "✅ تم إرسال طلب القالب بنجاح. سنراسلك للدفع.",
+    success: "✅ تم إرسال طلب القالب بنجاح. سنتحقق من الدفع ونرسل القالب.",
     fail: "❌ فشل الإرسال: ", connErr: "❌ خطأ في الاتصال"
   },
   en: {
@@ -241,12 +223,12 @@ const DICT = {
     payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "Bank Transfer (Al-Kuraimi)", payCash: "Cash (Local)",
     fPayRef: "Payment Reference (MTCN / Ria Ref) *",
     payInstructions: "Payment Instructions",
-    payInstrBody: "<strong>To complete payment:</strong><br>1. Send the amount via <strong>Western Union</strong> or <strong>Ria Money Transfer</strong> to:<br>&nbsp;&nbsp;• Name: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Country: Yemen<br>&nbsp;&nbsp;• Account (Ria): [Add your Al-Kuraimi account number]<br>2. After sending, enter the <strong>MTCN / Ria Reference</strong> in the field above.<br>3. We will verify payment and send the template within 24 hours.",
+    payInstrBody: "<strong>To complete payment:</strong><br>1. Send the amount via <strong>Western Union</strong> or <strong>Ria Money Transfer</strong> to:<br>&nbsp;&nbsp;• Name: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Country: Yemen<br>&nbsp;&nbsp;• City: Aden (Al-Kuraimi Bank branch)<br>2. After sending, enter the <strong>MTCN / Ria Reference</strong> in the field above.<br>3. We will verify payment and send the template within 24 hours.",
     fDeliveryEmail: "Delivery Email *", fNotes: "Notes",
     note: "<strong>Notes:</strong> Template is delivered after payment confirmation. Updates are free for 12 months. Refund Policy: 7 days if the file is not delivered. Bundles include cumulative discount and priority access to new releases.",
     submit: "Submit Template Order",
     sending: "Sending...", openedMail: "Mail client opened...",
-    success: "✅ Template order sent successfully. We will contact you for payment.",
+    success: "✅ Template order sent successfully. We will verify payment and send the template.",
     fail: "❌ Send failed: ", connErr: "❌ Connection error"
   },
   fr: {
@@ -270,12 +252,12 @@ const DICT = {
     payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "Virement bancaire (Al-Kuraimi)", payCash: "Espèces (local)",
     fPayRef: "Référence de paiement (MTCN / Ria Ref) *",
     payInstructions: "Instructions de paiement",
-    payInstrBody: "<strong>Pour finaliser le paiement :</strong><br>1. Envoyez le montant via <strong>Western Union</strong> ou <strong>Ria Money Transfer</strong> à :<br>&nbsp;&nbsp;• Nom : <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Pays : Yémen<br>&nbsp;&nbsp;• Compte (Ria) : [Ajoutez votre numéro de compte Al-Kuraimi]<br>2. Après l'envoi, saisissez la <strong>référence MTCN / Ria</strong> dans le champ ci-dessus.<br>3. Nous vérifierons le paiement et enverrons le modèle sous 24 heures.",
+    payInstrBody: "<strong>Pour finaliser le paiement :</strong><br>1. Envoyez le montant via <strong>Western Union</strong> ou <strong>Ria Money Transfer</strong> à :<br>&nbsp;&nbsp;• Nom : <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Pays : Yémen<br>&nbsp;&nbsp;• Ville : Aden (agence Al-Kuraimi)<br>2. Après l'envoi, saisissez la <strong>référence MTCN / Ria</strong> dans le champ ci-dessus.<br>3. Nous vérifierons le paiement et enverrons le modèle sous 24 heures.",
     fDeliveryEmail: "E-mail de livraison *", fNotes: "Notes",
     note: "<strong>Notes :</strong> Le modèle est livré après confirmation du paiement. Mises à jour gratuites pendant 12 mois. Politique de remboursement : 7 jours si le fichier n'est pas livré. Les packs incluent une remise cumulée et un accès prioritaire aux nouvelles versions.",
     submit: "Envoyer la commande",
     sending: "Envoi en cours...", openedMail: "Messagerie ouverte...",
-    success: "✅ Commande envoyée avec succès. Nous vous contacterons pour le paiement.",
+    success: "✅ Commande envoyée avec succès. Nous vérifierons le paiement et enverrons le modèle.",
     fail: "❌ Échec de l'envoi : ", connErr: "❌ Erreur de connexion"
   }
 };
@@ -303,7 +285,6 @@ function applyLang(lang) {
   if (lf) lf.value = lang;
   updatePrice();
 }
-
 document.querySelectorAll(".lang-switch button").forEach(btn =>
   btn.addEventListener("click", () => applyLang(btn.dataset.lang))
 );
@@ -347,10 +328,7 @@ function updatePrice() {
     if (match) sel.value = match.value || match.textContent;
     if (price) {
       const p = parseFloat(price);
-      if (!isNaN(p) && p > 0) {
-        priceEl.value = p;
-        totalEl.value = p;
-      }
+      if (!isNaN(p) && p > 0) { priceEl.value = p; totalEl.value = p; }
     }
   }
 })();
@@ -399,4 +377,4 @@ document.getElementById("tplForm").addEventListener("submit", async function (e)
 applyLang(currentLang);
 </script>
 </body>
-</html> 
+</html>
