@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>طلب خدمة تدقيق — VeriLedger Assurance</title>
+<title>طلب خدمة تدقيق — Aman — VeriLedger Assurance</title>
 <style>
 :root{--navy:#0F172A;--slate:#334155;--muted:#64748B;--sky:#0284C7;--sky-dark:#0369A1;--gold:#D97706;--bg:#F8FAFC;--border:#E2E8F0;}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
@@ -53,10 +53,11 @@ textarea{min-height:70px;resize:vertical;}
 
   <form id="auditForm">
     <input type="hidden" name="access_key" value="d6cfc769-a733-4847-8a59-85a4ac017436" />
-    <input type="hidden" name="subject" value="New Audit Service Order — VeriLedger Assurance" />
-    <input type="hidden" name="from_name" value="VeriLedger Assurance" />
+    <input type="hidden" name="subject" value="New Audit Service Order — Aman — VeriLedger Assurance" />
+    <input type="hidden" name="from_name" value="Aman — VeriLedger Assurance" />
     <input type="hidden" name="form_type" value="audit_service" />
     <input type="hidden" name="lang" id="formLang" value="ar" />
+    <input type="hidden" name="redirect" value="https://esamalgaradi.github.io/veriledger-assurance/thank-you.html" />
 
     <div class="sec" data-i18n="s1">1. بيانات العميل / الجهة</div>
     <table>
@@ -74,7 +75,6 @@ textarea{min-height:70px;resize:vertical;}
       <tr><th data-i18n="fService">نوع الخدمة *</th><td>
         <select required name="service_type" id="auditType">
           <option value="" data-price="0">— اختر —</option>
-
           <optgroup label="Single-Axis Audit">
             <option data-price="349">1. التدقيق والامتثال — من $349</option>
             <option data-price="349">2. الحوكمة — من $349</option>
@@ -82,7 +82,6 @@ textarea{min-height:70px;resize:vertical;}
             <option data-price="449">4. الضوابط الرقابية — من $449</option>
             <option data-price="449">5. محاسبة التكاليف — من $449</option>
           </optgroup>
-
           <optgroup label="Comprehensive Packages">
             <option data-price="1290">حزمة التدقيق الداخلي الشامل (5 محاور + تقرير تنفيذي) — من $1,290</option>
             <option data-price="1200">اشتراك Retainer شهري (3 أيام عمل/شهر) — من $1,200/شهر</option>
@@ -171,8 +170,7 @@ const DICT = {
     fEmail: "البريد الإلكتروني *", fPhone: "رقم الهاتف / واتساب *",
     fLocation: "الدولة / المدينة *", fVat: "الرقم الضريبي (إن وجد)",
     s2: "2. نوع الخدمة والنطاق",
-    fService: "نوع الخدمة *",
-    fSector: "القطاع *",
+    fService: "نوع الخدمة *", fSector: "القطاع *",
     secInd: "صناعي", secCon: "مقاولات / إنشاءات", secCom: "تجاري / تجزئة",
     secBank: "مصارف / صرافة", secSrv: "خدمات", secGov: "حكومي / غير ربحي", optOther: "أخرى",
     fPeriod: "الفترة المشمولة", from: "من", to: "إلى",
@@ -183,9 +181,7 @@ const DICT = {
     s3: "3. متطلبات إضافية واتفاقية السرية",
     fNda: "هل تحتاج NDA؟", yes: "نعم (موصى به)", no: "لا",
     fMode: "طريقة العمل",
-    modeLocal: "Local-First (داخل بيئة العميل)",
-    modeMix: "مختلط (جزئي عن بُعد)",
-    modeRemote: "عن بُعد بالكامل",
+    modeLocal: "Local-First (داخل بيئة العميل)", modeMix: "مختلط (جزئي عن بُعد)", modeRemote: "عن بُعد بالكامل",
     fDelivery: "مدة التسليم المطلوبة",
     d3: "3 أيام", d1w: "أسبوع", d2w: "أسبوعان", d46w: "4-6 أسابيع (حزمة شاملة)", dAgree: "حسب الاتفاق",
     fNotes: "ملاحظات", notesPh: "ملاحظات دون بيانات سرية",
@@ -203,8 +199,7 @@ const DICT = {
     fEmail: "Email Address *", fPhone: "Phone / WhatsApp *",
     fLocation: "Country / City *", fVat: "Tax Number (if any)",
     s2: "2. Service Type and Scope",
-    fService: "Service Type *",
-    fSector: "Sector *",
+    fService: "Service Type *", fSector: "Sector *",
     secInd: "Industrial", secCon: "Contracting / Construction", secCom: "Commercial / Retail",
     secBank: "Banking / FX", secSrv: "Services", secGov: "Government / Non-profit", optOther: "Other",
     fPeriod: "Covered Period", from: "From", to: "To",
@@ -215,9 +210,7 @@ const DICT = {
     s3: "3. Additional Requirements & NDA",
     fNda: "Need an NDA?", yes: "Yes (recommended)", no: "No",
     fMode: "Working Mode",
-    modeLocal: "Local-First (inside client environment)",
-    modeMix: "Hybrid (partially remote)",
-    modeRemote: "Fully Remote",
+    modeLocal: "Local-First (inside client environment)", modeMix: "Hybrid (partially remote)", modeRemote: "Fully Remote",
     fDelivery: "Required Delivery Time",
     d3: "3 days", d1w: "1 week", d2w: "2 weeks", d46w: "4-6 weeks (comprehensive package)", dAgree: "Per agreement",
     fNotes: "Notes", notesPh: "Notes without confidential data",
@@ -235,8 +228,7 @@ const DICT = {
     fEmail: "Adresse e-mail *", fPhone: "Téléphone / WhatsApp *",
     fLocation: "Pays / Ville *", fVat: "Numéro fiscal (le cas échéant)",
     s2: "2. Type de service et périmètre",
-    fService: "Type de service *",
-    fSector: "Secteur *",
+    fService: "Type de service *", fSector: "Secteur *",
     secInd: "Industriel", secCon: "BTP / Construction", secCom: "Commercial / Retail",
     secBank: "Banque / Change", secSrv: "Services", secGov: "Public / à but non lucratif", optOther: "Autre",
     fPeriod: "Période couverte", from: "Du", to: "Au",
@@ -247,9 +239,7 @@ const DICT = {
     s3: "3. Exigences supplémentaires et NDA",
     fNda: "Besoin d'un NDA ?", yes: "Oui (recommandé)", no: "Non",
     fMode: "Mode de travail",
-    modeLocal: "Local-First (dans l'environnement client)",
-    modeMix: "Hybride (partiellement à distance)",
-    modeRemote: "Entièrement à distance",
+    modeLocal: "Local-First (dans l'environnement client)", modeMix: "Hybride (partiellement à distance)", modeRemote: "Entièrement à distance",
     fDelivery: "Délai de livraison requis",
     d3: "3 jours", d1w: "1 semaine", d2w: "2 semaines", d46w: "4-6 semaines (forfait complet)", dAgree: "Selon accord",
     fNotes: "Notes", notesPh: "Notes sans données confidentielles",
@@ -268,7 +258,7 @@ function applyLang(lang) {
   localStorage.setItem("vl_lang", lang);
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  document.title = DICT[lang].title + " — VeriLedger Assurance";
+  document.title = DICT[lang].title + " — Aman — VeriLedger Assurance";
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const k = el.dataset.i18n;
     if (DICT[lang][k]) el.innerHTML = DICT[lang][k];
@@ -287,7 +277,6 @@ document.querySelectorAll(".lang-switch button").forEach(btn =>
   btn.addEventListener("click", () => applyLang(btn.dataset.lang))
 );
 
-/* Prefill + Price */
 const sel = document.getElementById("auditType");
 const priceEl = document.getElementById("price");
 const totalEl = document.getElementById("total");
@@ -315,10 +304,7 @@ function updatePrice() {
     if (match) sel.value = match.value || match.textContent;
     if (price) {
       const p = parseFloat(price);
-      if (!isNaN(p) && p > 0) {
-        priceEl.value = p;
-        totalEl.value = p;
-      }
+      if (!isNaN(p) && p > 0) { priceEl.value = p; totalEl.value = p; }
     }
   }
 })();
@@ -326,7 +312,6 @@ function updatePrice() {
 sel.addEventListener("change", updatePrice);
 updatePrice();
 
-/* Submit */
 document.getElementById("auditForm").addEventListener("submit", async function (e) {
   e.preventDefault();
   const form = e.target;
