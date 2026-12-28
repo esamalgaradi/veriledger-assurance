@@ -88,7 +88,6 @@ textarea{min-height:70px;resize:vertical;}
           </optgroup>
         </select>
       </td></tr>
-
       <tr><th data-i18n="fSector">القطاع *</th><td>
         <select required name="sector">
           <option data-i18n="secInd">صناعي</option>
@@ -100,12 +99,10 @@ textarea{min-height:70px;resize:vertical;}
           <option data-i18n="optOther">أخرى</option>
         </select>
       </td></tr>
-
       <tr><th data-i18n="fPeriod">الفترة المشمولة</th><td>
         <span data-i18n="from">من</span> <input type="date" name="period_from" style="width:46%;display:inline-block;">
         <span data-i18n="to">إلى</span> <input type="date" name="period_to" style="width:46%;display:inline-block;">
       </td></tr>
-
       <tr><th data-i18n="fSize">حجم العمل</th><td>
         <select name="size">
           <option data-i18n="szS">صغير (أقل من 50 معاملة)</option>
@@ -113,7 +110,6 @@ textarea{min-height:70px;resize:vertical;}
           <option data-i18n="szL">كبير (أكثر من 200)</option>
         </select>
       </td></tr>
-
       <tr><th data-i18n="fDocs">المستندات المتوفرة</th><td>
         <label><input type="checkbox" name="docs[]" value="كشف حساب" style="width:auto"> <span data-i18n="docBank">كشف حساب</span></label>
         <label style="margin-inline-start:10px"><input type="checkbox" name="docs[]" value="فواتير" style="width:auto"> <span data-i18n="docInv">فواتير</span></label>
@@ -121,7 +117,6 @@ textarea{min-height:70px;resize:vertical;}
         <label style="margin-inline-start:10px"><input type="checkbox" name="docs[]" value="إيصالات" style="width:auto"> <span data-i18n="docRec">إيصالات</span></label>
         <label style="margin-inline-start:10px"><input type="checkbox" name="docs[]" value="سجلات محاسبية" style="width:auto"> <span data-i18n="docLedger">سجلات محاسبية</span></label>
       </td></tr>
-
       <tr><th data-i18n="fPrice">السعر التقديري</th><td><input readonly id="price" name="price" value="0"> <span data-i18n="usd">دولار أمريكي</span></td></tr>
       <tr class="total"><th data-i18n="fTotal">الإجمالي</th><td><input readonly id="total" name="total" value="0"> <span data-i18n="usd">دولار أمريكي</span></td></tr>
     </table>
@@ -151,9 +146,6 @@ textarea{min-height:70px;resize:vertical;}
       <tr><th data-i18n="fNotes">ملاحظات</th><td><textarea name="notes" data-i18n-ph="notesPh"></textarea></td></tr>
     </table>
 
-    <div class="sec" data-i18n="payInstructions">تعليمات الدفع</div>
-    <div class="note" style="background:#E0F2FE;border-inline-start-color:#0284C7;" data-i18n="payInstrBody"></div>
-
     <div class="sec" data-i18n="sPay">4. الدفع</div>
     <table>
       <tr><th data-i18n="fPayment">طريقة الدفع المفضلة</th><td>
@@ -166,6 +158,9 @@ textarea{min-height:70px;resize:vertical;}
       </td></tr>
       <tr><th data-i18n="fPayRef">رقم عملية الدفع (MTCN / Ria Ref) *</th><td><input required name="payment_ref" placeholder="MTCN أو رقم مرجع Ria"></td></tr>
     </table>
+
+    <div class="sec" data-i18n="payInstructions">تعليمات الدفع</div>
+    <div class="note" style="background:#E0F2FE;border-inline-start-color:#0284C7;" data-i18n="payInstrBody"></div>
 
     <div class="note" data-i18n="note">
       <strong>ملاحظات:</strong> الأسعار تقديرية وتُثبت بعد جلسة تحديد النطاق. خدمة التدقيق تتطلب توقيع NDA قبل البدء. الدفع: 50% مقدماً + 50% عند التسليم (أو حسب شروط العقد).
@@ -206,7 +201,7 @@ const DICT = {
     payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "تحويل بنكي (الكريمي)",
     fPayRef: "رقم عملية الدفع (MTCN / Ria Ref) *",
     payInstructions: "تعليمات الدفع",
-    payInstrBody: "<strong>لإتمام الدفع:</strong><br>1. أرسل المبلغ عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى:<br>&nbsp;&nbsp;• الاسم: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• الدولة: اليمن<br>&nbsp;&nbsp;• رقم الحساب (Ria): [أضف رقم حسابك في الكريمي]<br>2. بعد الإرسال، أدخل <strong>رقم العملية (MTCN أو Ria Ref)</strong> في الحقل أعلاه.<br>3. سنتحقق من الدفع ونرسل التقرير/الخدمة خلال 24 ساعة.",
+    payInstrBody: "<strong>لإتمام الدفع:</strong><br>1. أرسل المبلغ عبر <strong>Western Union</strong> أو <strong>Ria Money Transfer</strong> إلى:<br>&nbsp;&nbsp;• الاسم: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• الدولة: اليمن<br>&nbsp;&nbsp;• المدينة: عدن (فرع بنك الكريمي)<br>2. بعد الإرسال، أدخل <strong>رقم العملية (MTCN أو Ria Ref)</strong> في الحقل أعلاه.<br>3. سنتحقق من الدفع ونرسل التقرير/الخدمة خلال 24 ساعة.",
     note: "<strong>ملاحظات:</strong> الأسعار تقديرية وتُثبت بعد جلسة تحديد النطاق. خدمة التدقيق تتطلب توقيع NDA قبل البدء. الدفع: 50% مقدماً + 50% عند التسليم (أو حسب شروط العقد).",
     submit: "إرسال طلب التدقيق",
     sending: "جارٍ الإرسال...", openedMail: "تم فتح البريد...",
@@ -241,7 +236,7 @@ const DICT = {
     payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "Bank Transfer (Al-Kuraimi)",
     fPayRef: "Payment Reference (MTCN / Ria Ref) *",
     payInstructions: "Payment Instructions",
-    payInstrBody: "<strong>To complete payment:</strong><br>1. Send the amount via <strong>Western Union</strong> or <strong>Ria Money Transfer</strong> to:<br>&nbsp;&nbsp;• Name: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Country: Yemen<br>&nbsp;&nbsp;• Account (Ria): [Add your Al-Kuraimi account number]<br>2. After sending, enter the <strong>MTCN / Ria Reference</strong> in the field above.<br>3. We will verify payment and send the report/service within 24 hours.",
+    payInstrBody: "<strong>To complete payment:</strong><br>1. Send the amount via <strong>Western Union</strong> or <strong>Ria Money Transfer</strong> to:<br>&nbsp;&nbsp;• Name: <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Country: Yemen<br>&nbsp;&nbsp;• City: Aden (Al-Kuraimi Bank branch)<br>2. After sending, enter the <strong>MTCN / Ria Reference</strong> in the field above.<br>3. We will verify payment and send the report/service within 24 hours.",
     note: "<strong>Notes:</strong> Prices are estimates and are confirmed after the scoping session. Audit service requires signing an NDA before starting. Payment: 50% advance + 50% on delivery (or per contract terms).",
     submit: "Submit Audit Request",
     sending: "Sending...", openedMail: "Mail client opened...",
@@ -276,7 +271,7 @@ const DICT = {
     payWU: "Western Union", payRia: "Ria Money Transfer", payBank: "Virement bancaire (Al-Kuraimi)",
     fPayRef: "Référence de paiement (MTCN / Ria Ref) *",
     payInstructions: "Instructions de paiement",
-    payInstrBody: "<strong>Pour finaliser le paiement :</strong><br>1. Envoyez le montant via <strong>Western Union</strong> ou <strong>Ria Money Transfer</strong> à :<br>&nbsp;&nbsp;• Nom : <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Pays : Yémen<br>&nbsp;&nbsp;• Compte (Ria) : [Ajoutez votre numéro de compte Al-Kuraimi]<br>2. Après l'envoi, saisissez la <strong>référence MTCN / Ria</strong> dans le champ ci-dessus.<br>3. Nous vérifierons le paiement et enverrons le rapport/service sous 24 heures.",
+    payInstrBody: "<strong>Pour finaliser le paiement :</strong><br>1. Envoyez le montant via <strong>Western Union</strong> ou <strong>Ria Money Transfer</strong> à :<br>&nbsp;&nbsp;• Nom : <strong>ESAM Abdulrasheed Ahmed Farea Al GARADI</strong><br>&nbsp;&nbsp;• Pays : Yémen<br>&nbsp;&nbsp;• Ville : Aden (agence Al-Kuraimi)<br>2. Après l'envoi, saisissez la <strong>référence MTCN / Ria</strong> dans le champ ci-dessus.<br>3. Nous vérifierons le paiement et enverrons le rapport/service sous 24 heures.",
     note: "<strong>Notes :</strong> Les prix sont estimatifs et confirmés après la réunion de cadrage. Le service d'audit nécessite la signature d'un NDA avant le démarrage. Paiement : 50% d'avance + 50% à la livraison (ou selon les termes du contrat).",
     submit: "Envoyer la demande d'audit",
     sending: "Envoi en cours...", openedMail: "Messagerie ouverte...",
